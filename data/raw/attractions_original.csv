@@ -1,0 +1,1424 @@
+attraction_id,city_id,city_name,name,category,latitude,longitude,source
+node_414130093,RABAT,Rabat,Soundouss Hotel,hotel,33.9954437,-6.8509562,OpenStreetMap
+node_486077474,RABAT,Rabat,Riad Dar El Kebira,guest_house,34.028225,-6.8359388,OpenStreetMap
+node_516664650,RABAT,Rabat,Hôtel des Oudaias,hotel,34.0295641,-6.8371705,OpenStreetMap
+node_527903350,RABAT,Rabat,Helnan Chellah,hotel,34.0142801,-6.8317277,OpenStreetMap
+node_527903393,RABAT,Rabat,Hôtel La Tour Hassan,hotel,34.0196347,-6.8298442,OpenStreetMap
+node_527903400,RABAT,Rabat,Hôtel Rabat,hotel,34.0205362,-6.8298919,OpenStreetMap
+node_528061362,RABAT,Rabat,Villa Mandarine,hotel,33.9648683,-6.8477025,OpenStreetMap
+node_896424882,RABAT,Rabat,Bab Chellah,city_gate,34.0261704,-6.8273077,OpenStreetMap
+node_898163094,RABAT,Rabat,Unnamed OSM place,city_gate,34.0336281,-6.8199432,OpenStreetMap
+node_954684018,RABAT,Rabat,Riad The Repose,guest_house,34.0393113,-6.8258466,OpenStreetMap
+node_1151736192,RABAT,Rabat,Le Diwan,hotel,34.0175741,-6.8279059,OpenStreetMap
+node_1259440479,RABAT,Rabat,Majliss,hotel,34.0164825,-6.8366638,OpenStreetMap
+node_1324037779,RABAT,Rabat,Hôtel Majestic,hotel,34.0212872,-6.8394443,OpenStreetMap
+node_1324308895,RABAT,Rabat,Palais Royal Dar Al Makhzen القصر الملكى دار المخزن,monument,34.0055618,-6.8349918,OpenStreetMap
+node_1326338325,RABAT,Rabat,Unnamed OSM place,viewpoint,34.0084042,-6.8205078,OpenStreetMap
+node_1653197189,RABAT,Rabat,Unnamed OSM place,city_gate,34.0132071,-6.837676,OpenStreetMap
+node_1653197306,RABAT,Rabat,Bab Bouiba,city_gate,34.0227586,-6.8371149,OpenStreetMap
+node_1653197315,RABAT,Rabat,Bab Chellah,city_gate,34.0241417,-6.8330843,OpenStreetMap
+node_1653197321,RABAT,Rabat,Bab Mellah,city_gate,34.024959,-6.830814,OpenStreetMap
+node_1714424278,RABAT,Rabat,Bab El Bahr,city_gate,34.0309266,-6.8364711,OpenStreetMap
+node_1714424309,RABAT,Rabat,Petite Porte des Oudaîa,city_gate,34.0304082,-6.8360658,OpenStreetMap
+node_1716033461,RABAT,Rabat,Unnamed OSM place,city_gate,34.0063466,-6.8266223,OpenStreetMap
+node_1716033492,RABAT,Rabat,Unnamed OSM place,city_gate,34.0064132,-6.8265408,OpenStreetMap
+node_1718427413,RABAT,Rabat,Unnamed OSM place,city_gate,34.0130299,-6.8376319,OpenStreetMap
+node_1719030425,RABAT,Rabat,Hôtel Yasmine,hotel,34.0204173,-6.828931,OpenStreetMap
+node_1761182097,RABAT,Rabat,Le Laboratoire Conception et Systèmes (LCS),wayside_cross,34.008242,-6.8382604,OpenStreetMap
+node_1811888412,RABAT,Rabat,Hotel Mercure Sherazade,hotel,34.0192103,-6.8228848,OpenStreetMap
+node_2122738367,RABAT,Rabat,Le Pietri,hotel,34.0162377,-6.8322101,OpenStreetMap
+node_2188618193,RABAT,Rabat,Dar Zahra,guest_house,34.0398153,-6.8265401,OpenStreetMap
+node_2226826932,RABAT,Rabat,Hotel Golden Tulip,hotel,34.0257722,-6.8260428,OpenStreetMap
+node_2430191163,RABAT,Rabat,Mihad Hotel,hotel,33.9968005,-6.8458387,OpenStreetMap
+node_2430191199,RABAT,Rabat,Hôtel Atlantic,hotel,33.9965337,-6.8474374,OpenStreetMap
+node_2550854382,RABAT,Rabat,Sidi Moussa,monument,34.059699,-6.8175426,OpenStreetMap
+node_2550854393,RABAT,Rabat,Kasbat Genaoua,museum,34.062347,-6.8131988,OpenStreetMap
+node_2585574489,RABAT,Rabat,Hôtel Rihab,hotel,34.0206863,-6.8271917,OpenStreetMap
+node_2626897161,RABAT,Rabat,Riad Dar Zour,guest_house,34.0224986,-6.838039,OpenStreetMap
+node_2638858662,RABAT,Rabat,Singe magot,attraction,33.9548298,-6.895151,OpenStreetMap
+node_2833767732,RABAT,Rabat,Unnamed OSM place,city_gate,34.0335156,-6.8200113,OpenStreetMap
+node_2833767733,RABAT,Rabat,Unnamed OSM place,city_gate,34.034412,-6.8194584,OpenStreetMap
+node_2833767734,RABAT,Rabat,Unnamed OSM place,information,34.0352448,-6.8240558,OpenStreetMap
+node_2833767740,RABAT,Rabat,Unnamed OSM place,city_gate,34.0363385,-6.8181367,OpenStreetMap
+node_2833767743,RABAT,Rabat,Unnamed OSM place,city_gate,34.0365949,-6.8179471,OpenStreetMap
+node_2872447275,RABAT,Rabat,Unnamed OSM place,viewpoint,34.0305068,-6.8350657,OpenStreetMap
+node_2872447276,RABAT,Rabat,Unnamed OSM place,viewpoint,34.0304784,-6.8347275,OpenStreetMap
+node_2872447278,RABAT,Rabat,Unnamed OSM place,viewpoint,34.0330578,-6.835628,OpenStreetMap
+node_2872447279,RABAT,Rabat,Plateforme du Sémaphore,viewpoint,34.0331183,-6.8353402,OpenStreetMap
+node_2872793911,RABAT,Rabat,Dar El Baraka,guest_house,34.032489,-6.8351697,OpenStreetMap
+node_2877907737,RABAT,Rabat,Dar Zouina,guest_house,34.0326592,-6.8355849,OpenStreetMap
+node_2923432485,RABAT,Rabat,Mouflon à manchettes,attraction,33.9543784,-6.8946533,OpenStreetMap
+node_2923432972,RABAT,Rabat,Ferme pédagogique,attraction,33.9542402,-6.8935365,OpenStreetMap
+node_2923434404,RABAT,Rabat,Cyhnes noirs,attraction,33.9540752,-6.8924522,OpenStreetMap
+node_2923434405,RABAT,Rabat,Canard,attraction,33.9538101,-6.892511,OpenStreetMap
+node_2923435016,RABAT,Rabat,Chimpanzé,attraction,33.9521982,-6.894288,OpenStreetMap
+node_3101177810,RABAT,Rabat,Hôtel Renaissance,guest_house,34.0248612,-6.8383963,OpenStreetMap
+node_3118154627,RABAT,Rabat,Hôtel Malak,hotel,34.0225205,-6.8315281,OpenStreetMap
+node_3202510603,RABAT,Rabat,Le Musée de la Monnaie de Bank Al-Maghrib,museum,34.0194224,-6.8351781,OpenStreetMap
+node_3310614468,RABAT,Rabat,Dar May,chalet,34.030687,-6.8354433,OpenStreetMap
+node_3410415535,RABAT,Rabat,Capitol,hotel,34.0213311,-6.8365261,OpenStreetMap
+node_3410415538,RABAT,Rabat,Splendide,hotel,34.0209254,-6.8369941,OpenStreetMap
+node_3410436675,RABAT,Rabat,Royal Hôtel,hotel,34.0207014,-6.8355057,OpenStreetMap
+node_3434912303,RABAT,Rabat,Malak,hotel,34.0219561,-6.8308735,OpenStreetMap
+node_3436795403,RABAT,Rabat,Dar Mariam,guest_house,33.9728187,-6.855294,OpenStreetMap
+node_3436991239,RABAT,Rabat,Hôtel de France,hotel,34.0226818,-6.8395168,OpenStreetMap
+node_3437027284,RABAT,Rabat,Hôtel d'Alger,hotel,34.0227911,-6.8393318,OpenStreetMap
+node_3437027285,RABAT,Rabat,Hôtel du Marché,hotel,34.0233104,-6.8391398,OpenStreetMap
+node_3437027286,RABAT,Rabat,Hôtel Assaada,hotel,34.0228632,-6.8390685,OpenStreetMap
+node_3437027287,RABAT,Rabat,Hôtel des Voyageurs,hotel,34.0229712,-6.8386968,OpenStreetMap
+node_3705812346,RABAT,Rabat,Hôtel Afrique,hotel,34.020697,-6.8424711,OpenStreetMap
+node_3705812347,RABAT,Rabat,Hôtel Dakar,hotel,34.0211283,-6.8428708,OpenStreetMap
+node_3772969802,RABAT,Rabat,Hôtel Bélère,hotel,34.0145275,-6.8363635,OpenStreetMap
+node_3801930662,RABAT,Rabat,Berlin,hotel,34.0213879,-6.8374809,OpenStreetMap
+node_3980286198,RABAT,Rabat,Hôtel Texuda,hotel,34.0228794,-6.8461415,OpenStreetMap
+node_4189950299,RABAT,Rabat,Hôtel Gaulois,hotel,34.0210045,-6.8378024,OpenStreetMap
+node_4215809998,RABAT,Rabat,Riad Meftaha,guest_house,34.0255078,-6.8425298,OpenStreetMap
+node_4359144394,RABAT,Rabat,Al Yabrouh,guest_house,33.9570245,-6.8570718,OpenStreetMap
+node_4359326795,RABAT,Rabat,Al laymoune,guest_house,33.9566384,-6.8565576,OpenStreetMap
+node_4359368489,RABAT,Rabat,Athuya,guest_house,33.956175,-6.8583089,OpenStreetMap
+node_4528921091,RABAT,Rabat,فاطمة المسكينية,hotel,33.9697533,-6.8914096,OpenStreetMap
+node_4540122812,RABAT,Rabat,Riad à la Belle Etoile,guest_house,34.0362264,-6.8256745,OpenStreetMap
+node_4598927090,RABAT,Rabat,Riad Dar Lina Ryad,guest_house,34.0270198,-6.8355936,OpenStreetMap
+node_4654009692,RABAT,Rabat,Ahmed cousin Boudra,guest_house,34.0282123,-6.8051126,OpenStreetMap
+node_4792445702,RABAT,Rabat,Ifriquia,hotel,34.0206585,-6.8425567,OpenStreetMap
+node_4918746221,RABAT,Rabat,Annakhil,hotel,34.0174483,-6.8254135,OpenStreetMap
+node_4929214022,RABAT,Rabat,Unnamed OSM place,attraction,34.0223189,-6.822347,OpenStreetMap
+node_4968899824,RABAT,Rabat,Riad Marlinea,guest_house,34.0400633,-6.8262043,OpenStreetMap
+node_4975966340,RABAT,Rabat,Addax,attraction,33.9547468,-6.8958903,OpenStreetMap
+node_4975966341,RABAT,Rabat,Autruche,attraction,33.9540206,-6.8960766,OpenStreetMap
+node_4975966342,RABAT,Rabat,Babouin,attraction,33.9535554,-6.8959469,OpenStreetMap
+node_4975966343,RABAT,Rabat,Buffle,attraction,33.9517575,-6.8949987,OpenStreetMap
+node_4975966344,RABAT,Rabat,Canards,attraction,33.9527022,-6.8945498,OpenStreetMap
+node_4975966345,RABAT,Rabat,Cerf,attraction,33.9535388,-6.893638,OpenStreetMap
+node_4975966346,RABAT,Rabat,Chévre,attraction,33.9539944,-6.8917743,OpenStreetMap
+node_4975966347,RABAT,Rabat,Cobe lechwé,attraction,33.9530903,-6.8951634,OpenStreetMap
+node_4975966348,RABAT,Rabat,Crocodile,attraction,33.9524377,-6.8950501,OpenStreetMap
+node_4975966349,RABAT,Rabat,Daim européen,attraction,33.9541658,-6.8920096,OpenStreetMap
+node_4975966350,RABAT,Rabat,Dromadaire,attraction,33.9534562,-6.8930058,OpenStreetMap
+node_4975966351,RABAT,Rabat,Eléphant,attraction,33.9514316,-6.8970696,OpenStreetMap
+node_4975966352,RABAT,Rabat,Fennec,attraction,33.954307,-6.8961404,OpenStreetMap
+node_4975966353,RABAT,Rabat,Flamant rose,attraction,33.9533256,-6.8942073,OpenStreetMap
+node_4975966354,RABAT,Rabat,Girafe,attraction,33.9521285,-6.8982571,OpenStreetMap
+node_4975966355,RABAT,Rabat,Guépard,attraction,33.9548198,-6.8963235,OpenStreetMap
+node_4975966356,RABAT,Rabat,Hippopotame,attraction,33.9526082,-6.8948225,OpenStreetMap
+node_4975966357,RABAT,Rabat,Lion de l'Atlas,attraction,33.9529822,-6.8985694,OpenStreetMap
+node_4975966358,RABAT,Rabat,Loutre,attraction,33.9529389,-6.894359,OpenStreetMap
+node_4975966359,RABAT,Rabat,Lycaon,attraction,33.9530321,-6.8959835,OpenStreetMap
+node_4975966360,RABAT,Rabat,Lémur catta,attraction,33.9531908,-6.8979583,OpenStreetMap
+node_4975966361,RABAT,Rabat,Oryx algazelle,attraction,33.9544044,-6.8969244,OpenStreetMap
+node_4975966362,RABAT,Rabat,Oryx beisa,attraction,33.9530064,-6.8976073,OpenStreetMap
+node_4975966363,RABAT,Rabat,Patas,attraction,33.9518564,-6.8935445,OpenStreetMap
+node_4975966364,RABAT,Rabat,Perruche,attraction,33.9538316,-6.893204,OpenStreetMap
+node_4975966365,RABAT,Rabat,Perruche,attraction,33.9541964,-6.8928214,OpenStreetMap
+node_4975966366,RABAT,Rabat,Poney,attraction,33.9533249,-6.8927925,OpenStreetMap
+node_4975966367,RABAT,Rabat,Potamochére,attraction,33.9526066,-6.8939965,OpenStreetMap
+node_4975966368,RABAT,Rabat,Pélican,attraction,33.9523227,-6.8952085,OpenStreetMap
+node_4975966369,RABAT,Rabat,Rapaces,attraction,33.9517607,-6.8966622,OpenStreetMap
+node_4975966370,RABAT,Rabat,Rhinocéros,attraction,33.9539812,-6.897439,OpenStreetMap
+node_4975966371,RABAT,Rabat,Serval,attraction,33.9531685,-6.8932641,OpenStreetMap
+node_4975966372,RABAT,Rabat,Tortue grecque,attraction,33.9543836,-6.8962262,OpenStreetMap
+node_4975966373,RABAT,Rabat,Tortue géant,attraction,33.9532674,-6.8960571,OpenStreetMap
+node_4975966374,RABAT,Rabat,Vari Roux,attraction,33.9529824,-6.8939404,OpenStreetMap
+node_4975966375,RABAT,Rabat,Vari Roux,attraction,33.953142,-6.8938821,OpenStreetMap
+node_4975966376,RABAT,Rabat,Vautours,attraction,33.9518975,-6.8964686,OpenStreetMap
+node_4975966378,RABAT,Rabat,Watussi,attraction,33.9532435,-6.8968332,OpenStreetMap
+node_4975966379,RABAT,Rabat,Zébre,attraction,33.9530939,-6.8971542,OpenStreetMap
+node_4975967452,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9516815,-6.8971531,OpenStreetMap
+node_4975967462,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9516961,-6.8972983,OpenStreetMap
+node_4975967500,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9517399,-6.8974632,OpenStreetMap
+node_4975967701,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9518581,-6.8937394,OpenStreetMap
+node_4975967820,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9519711,-6.8947093,OpenStreetMap
+node_4975967823,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9519727,-6.8940657,OpenStreetMap
+node_4975967869,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9520044,-6.8977117,OpenStreetMap
+node_4975967892,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9520228,-6.8936704,OpenStreetMap
+node_4975967894,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9520233,-6.8952038,OpenStreetMap
+node_4975968046,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9521451,-6.8939404,OpenStreetMap
+node_4975968058,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9521538,-6.8953484,OpenStreetMap
+node_4975968244,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9522306,-6.8979492,OpenStreetMap
+node_4975968358,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9523508,-6.8954781,OpenStreetMap
+node_4975968401,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9523875,-6.8983715,OpenStreetMap
+node_4975968600,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9524755,-6.8949869,OpenStreetMap
+node_4975968768,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9525223,-6.8955485,OpenStreetMap
+node_4975968818,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9525503,-6.8981631,OpenStreetMap
+node_4975969087,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9526034,-6.8939464,OpenStreetMap
+node_4975969696,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9527257,-6.8984418,OpenStreetMap
+node_4975969709,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9527314,-6.8948692,OpenStreetMap
+node_4975969840,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9527555,-6.8968727,OpenStreetMap
+node_4975969853,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9527631,-6.895377,OpenStreetMap
+node_4975969927,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9528135,-6.8946394,OpenStreetMap
+node_4975970143,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9529063,-6.8983473,OpenStreetMap
+node_4975970161,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9529229,-6.8963213,OpenStreetMap
+node_4975970199,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9529668,-6.8944794,OpenStreetMap
+node_4975970346,RABAT,Rabat,Unnamed OSM place,viewpoint,33.953009,-6.8937754,OpenStreetMap
+node_4975970437,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9530789,-6.8965313,OpenStreetMap
+node_4975970452,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9530978,-6.8983099,OpenStreetMap
+node_4975970499,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9531461,-6.8945611,OpenStreetMap
+node_4975970544,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9531984,-6.8961701,OpenStreetMap
+node_4975970649,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9532877,-6.8958787,OpenStreetMap
+node_4975970696,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9533211,-6.8935678,OpenStreetMap
+node_4975970703,RABAT,Rabat,Unnamed OSM place,viewpoint,33.953324,-6.8943665,OpenStreetMap
+node_4975970839,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9533568,-6.8979646,OpenStreetMap
+node_4975970909,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9534163,-6.8958215,OpenStreetMap
+node_4975970973,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9534812,-6.8938614,OpenStreetMap
+node_4975971028,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9535294,-6.8956665,OpenStreetMap
+node_4975971042,RABAT,Rabat,Unnamed OSM place,picnic_site,33.9535459,-6.8952927,OpenStreetMap
+node_4975971090,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9535919,-6.8972383,OpenStreetMap
+node_4975971187,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9536672,-6.8975058,OpenStreetMap
+node_4975971190,RABAT,Rabat,Unnamed OSM place,viewpoint,33.953669,-6.8977601,OpenStreetMap
+node_4975971354,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9537805,-6.8970806,OpenStreetMap
+node_4975971896,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9540242,-6.8955752,OpenStreetMap
+node_4975972030,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9541529,-6.8946917,OpenStreetMap
+node_4975972038,RABAT,Rabat,Unnamed OSM place,picnic_site,33.9541574,-6.8951249,OpenStreetMap
+node_4975972039,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9541581,-6.8967584,OpenStreetMap
+node_4975972152,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9542486,-6.8958303,OpenStreetMap
+node_4975972204,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9542851,-6.8963603,OpenStreetMap
+node_4975972402,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9544048,-6.8955128,OpenStreetMap
+node_4975972624,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9545006,-6.8960343,OpenStreetMap
+node_4975972656,RABAT,Rabat,Unnamed OSM place,viewpoint,33.954532,-6.8965901,OpenStreetMap
+node_4975972705,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9545786,-6.894813,OpenStreetMap
+node_4975972757,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9546392,-6.8954669,OpenStreetMap
+node_4975972794,RABAT,Rabat,Unnamed OSM place,viewpoint,33.9546757,-6.8963345,OpenStreetMap
+node_4975972954,RABAT,Rabat,Unnamed OSM place,museum,33.9553595,-6.8946829,OpenStreetMap
+node_5042469923,RABAT,Rabat,Chellah,archaeological_site,34.0063743,-6.8207822,OpenStreetMap
+node_5044928725,RABAT,Rabat,Mess Off Rabat,hotel,34.0126979,-6.8315132,OpenStreetMap
+node_5075075921,RABAT,Rabat,salima Home,guest_house,34.0657699,-6.7991905,OpenStreetMap
+node_5139965921,RABAT,Rabat,rent-inn,hotel,33.9951481,-6.8496665,OpenStreetMap
+node_5154645133,RABAT,Rabat,Unnamed OSM place,hotel,34.025442,-6.8380137,OpenStreetMap
+node_5210546025,RABAT,Rabat,دار نادية سلا,museum,34.0759137,-6.7960168,OpenStreetMap
+node_5337305522,RABAT,Rabat,Hôtel Dorhmi,hotel,34.0231296,-6.8381372,OpenStreetMap
+node_5337666822,RABAT,Rabat,Hôtel Dorhmi,hotel,34.0227411,-6.8381122,OpenStreetMap
+node_5397690323,RABAT,Rabat,Unnamed OSM place,apartment,33.9878187,-6.8474824,OpenStreetMap
+node_5702711430,RABAT,Rabat,Dar Rhyzlene,guest_house,34.0320238,-6.8353976,OpenStreetMap
+node_5767000084,RABAT,Rabat,Unnamed OSM place,hotel,34.0184273,-6.8355399,OpenStreetMap
+node_5782839884,RABAT,Rabat,Smarts Hotel,hotel,34.0029059,-6.850626,OpenStreetMap
+node_5904468831,RABAT,Rabat,Riad Dar Dar,guest_house,34.0263116,-6.8367506,OpenStreetMap
+node_5941333485,RABAT,Rabat,Dar Yanis,guest_house,34.0249892,-6.8404597,OpenStreetMap
+node_5983119685,RABAT,Rabat,Unnamed OSM place,guest_house,34.0288265,-6.8373089,OpenStreetMap
+node_5988951086,RABAT,Rabat,Unnamed OSM place,artwork,34.022141,-6.8252202,OpenStreetMap
+node_5988969886,RABAT,Rabat,Unnamed OSM place,artwork,34.0160019,-6.8302657,OpenStreetMap
+node_6116237522,RABAT,Rabat,Riad Dar El Ghali,guest_house,34.0272396,-6.833556,OpenStreetMap
+node_6234302585,RABAT,Rabat,studio anime,guest_house,34.0239339,-6.8378049,OpenStreetMap
+node_6316910585,RABAT,Rabat,Ahlan Carolina,guest_house,34.0260734,-6.8358704,OpenStreetMap
+node_6349962885,RABAT,Rabat,Appartement Amine,guest_house,34.0240974,-6.8377031,OpenStreetMap
+node_6483829985,RABAT,Rabat,Unnamed OSM place,hotel,34.0171757,-6.8342002,OpenStreetMap
+node_6491257185,RABAT,Rabat,Unnamed OSM place,attraction,34.0409143,-6.7815799,OpenStreetMap
+node_6506075665,RABAT,Rabat,Dar Aida,guest_house,34.0268262,-6.8351645,OpenStreetMap
+node_6693613985,RABAT,Rabat,Alsace,hotel,34.0202309,-6.8413174,OpenStreetMap
+node_6743197385,RABAT,Rabat,فندق الشعب,hotel,34.0228005,-6.8373844,OpenStreetMap
+node_6755388786,RABAT,Rabat,margafrique,artwork,34.0191278,-6.7961669,OpenStreetMap
+node_6808029559,RABAT,Rabat,Unnamed OSM place,city_gate,34.0130617,-6.8376399,OpenStreetMap
+node_6856066286,RABAT,Rabat,Postal Museum,attraction,34.014865,-6.834712,OpenStreetMap
+node_6967692120,RABAT,Rabat,Unnamed OSM place,city_gate,34.0064481,-6.8264982,OpenStreetMap
+node_6967692121,RABAT,Rabat,Unnamed OSM place,city_gate,34.0063799,-6.8265815,OpenStreetMap
+node_7011974887,RABAT,Rabat,Unnamed OSM place,hostel,34.0232478,-6.8376717,OpenStreetMap
+node_7026900485,RABAT,Rabat,Souaada,apartment,34.0638725,-6.7758373,OpenStreetMap
+node_7067180385,RABAT,Rabat,hostal,motel,34.0234372,-6.8377521,OpenStreetMap
+node_7083126586,RABAT,Rabat,Unnamed OSM place,guest_house,34.0244826,-6.8391341,OpenStreetMap
+node_7223498585,RABAT,Rabat,Kayezer,hotel,34.023315,-6.8376611,OpenStreetMap
+node_7418962485,RABAT,Rabat,Unnamed OSM place,zoo,33.9527087,-6.8947367,OpenStreetMap
+node_7730905485,RABAT,Rabat,صومعة الحسن,viewpoint,34.0241317,-6.8227816,OpenStreetMap
+node_7813398091,RABAT,Rabat,Unnamed OSM place,attraction,34.0365823,-6.7942033,OpenStreetMap
+node_8179111121,RABAT,Rabat,Gardenia,hotel,33.9962447,-6.8474921,OpenStreetMap
+node_8185070574,RABAT,Rabat,Service des mines Salé,apartment,34.0388217,-6.8084385,OpenStreetMap
+node_8910909282,RABAT,Rabat,Dar El Idrissi,hotel,34.0242119,-6.8366599,OpenStreetMap
+node_9211113117,RABAT,Rabat,Unnamed OSM place,hotel,34.0236838,-6.8381891,OpenStreetMap
+node_9575357717,RABAT,Rabat,Euphoriad,hotel,34.0274413,-6.8390849,OpenStreetMap
+node_9867855017,RABAT,Rabat,Résidence du roi du Maroc,castle,34.0311109,-6.7394366,OpenStreetMap
+node_10080535295,RABAT,Rabat,Craft complex,gallery,34.0292079,-6.8349059,OpenStreetMap
+node_10090635444,RABAT,Rabat,Bab Maalga,city_gate,34.0384072,-6.828712,OpenStreetMap
+node_10090635574,RABAT,Rabat,Museum of Ceramics,museum,34.0426731,-6.8322073,OpenStreetMap
+node_10171363917,RABAT,Rabat,Hôtel Eljadid,hotel,34.0251617,-6.8388653,OpenStreetMap
+node_10290615909,RABAT,Rabat,Poupées du Monde,museum,34.0265096,-6.8354982,OpenStreetMap
+node_10555619509,RABAT,Rabat,Unnamed OSM place,hotel,34.0232198,-6.8366739,OpenStreetMap
+node_10574982841,RABAT,Rabat,Musée national de la photographie,museum,34.0249417,-6.8510319,OpenStreetMap
+node_10882965206,RABAT,Rabat,Unnamed OSM place,hotel,34.0279467,-6.838679,OpenStreetMap
+node_10890176705,RABAT,Rabat,Unnamed OSM place,attraction,34.0096914,-6.8303222,OpenStreetMap
+node_11055502936,RABAT,Rabat,Ubay Hôtel,hotel,34.01303,-6.8297476,OpenStreetMap
+node_11055502937,RABAT,Rabat,Bab Zaer باب زعير,city_gate,34.0064157,-6.8265919,OpenStreetMap
+node_11055502940,RABAT,Rabat,Muséum National d'Histoire Naturelle - Institut Scientifique,museum,34.0062816,-6.8387658,OpenStreetMap
+node_11055502941,RABAT,Rabat,Musée des Instruments de Géophysique et de Météorologie du Maroc,museum,34.0061164,-6.8388251,OpenStreetMap
+node_11248915137,RABAT,Rabat,Unnamed OSM place,hostel,34.0263781,-6.8344242,OpenStreetMap
+node_11297543969,RABAT,Rabat,Unnamed OSM place,hotel,34.0178023,-6.8327694,OpenStreetMap
+node_11384095669,RABAT,Rabat,Flower Town Hotel & Spa,hotel,33.9936679,-6.8488217,OpenStreetMap
+node_11418042270,RABAT,Rabat,Auberge de Jeunes,hostel,34.0236092,-6.8413664,OpenStreetMap
+node_11471587069,RABAT,Rabat,Unnamed OSM place,hotel,34.0272381,-6.8371245,OpenStreetMap
+node_11474149469,RABAT,Rabat,Unnamed OSM place,hotel,34.0266933,-6.8380372,OpenStreetMap
+node_11738383072,RABAT,Rabat,Unnamed OSM place,viewpoint,34.0260543,-6.8059321,OpenStreetMap
+node_11738383073,RABAT,Rabat,Unnamed OSM place,viewpoint,34.0241446,-6.8212886,OpenStreetMap
+node_11752243869,RABAT,Rabat,Unnamed OSM place,hotel,34.0293234,-6.8368208,OpenStreetMap
+node_11862184965,RABAT,Rabat,Unnamed OSM place,city_gate,34.0064677,-6.8264743,OpenStreetMap
+node_11862184966,RABAT,Rabat,Unnamed OSM place,city_gate,34.0062852,-6.8266972,OpenStreetMap
+node_11868823711,RABAT,Rabat,Unnamed OSM place,city_gate,34.0344523,-6.8194309,OpenStreetMap
+node_11868823712,RABAT,Rabat,Unnamed OSM place,city_gate,34.0343743,-6.819482,OpenStreetMap
+node_11868823715,RABAT,Rabat,Unnamed OSM place,city_gate,34.0336645,-6.8199211,OpenStreetMap
+node_11869002640,RABAT,Rabat,Unnamed OSM place,city_gate,34.0063067,-6.826671,OpenStreetMap
+node_11874104994,RABAT,Rabat,Unnamed OSM place,city_gate,34.0131397,-6.8376594,OpenStreetMap
+node_11883860369,RABAT,Rabat,Unnamed OSM place,apartment,34.0787481,-6.7840674,OpenStreetMap
+node_12108208747,RABAT,Rabat,Dar el Yacout,hostel,34.0275803,-6.8387906,OpenStreetMap
+node_12108216094,RABAT,Rabat,Dar Ibrahim,hostel,34.0257234,-6.8407763,OpenStreetMap
+node_12170367601,RABAT,Rabat,Unnamed OSM place,museum,34.0379142,-6.8245664,OpenStreetMap
+node_12213510047,RABAT,Rabat,Villa Des Ambassadors,hotel,33.9439585,-6.8214299,OpenStreetMap
+node_12213510048,RABAT,Rabat,STORY Rabat Boutique Hôtel & Spa,hotel,33.9436557,-6.8157356,OpenStreetMap
+node_12345590501,RABAT,Rabat,Hôtel Mamounia,hotel,34.0209102,-6.8391457,OpenStreetMap
+node_12367693891,RABAT,Rabat,Riad Marhaba,hotel,34.0273271,-6.8369069,OpenStreetMap
+node_12369436325,RABAT,Rabat,socle de statue pour Quinto Antonio Tranquillo Saturnino,memorial,34.007117,-6.8207174,OpenStreetMap
+node_12369436326,RABAT,Rabat,socle de statue pour Lucio Minicio Marci,memorial,34.007514,-6.8201651,OpenStreetMap
+node_12458863855,RABAT,Rabat,Mur Défensif,information,34.0312209,-6.8372639,OpenStreetMap
+node_12458863856,RABAT,Rabat,Le site archéologique de Ribat Tachfine,information,34.0308348,-6.8368313,OpenStreetMap
+node_12458863857,RABAT,Rabat,L'entrepôt,information,34.0309404,-6.8369065,OpenStreetMap
+node_12458863858,RABAT,Rabat,La grande porte et les tours de flanquement,information,34.0309014,-6.8371772,OpenStreetMap
+node_12458863859,RABAT,Rabat,Fortin almoravide de Tachfine,information,34.0311739,-6.8370746,OpenStreetMap
+node_12458863860,RABAT,Rabat,Objets archéologiques,information,34.0311248,-6.8374868,OpenStreetMap
+node_12458863861,RABAT,Rabat,Unnamed OSM place,information,34.0314511,-6.8371332,OpenStreetMap
+node_12530284001,RABAT,Rabat,Unnamed OSM place,hostel,34.0265014,-6.8344561,OpenStreetMap
+node_12531488302,RABAT,Rabat,Unnamed OSM place,hostel,34.0266073,-6.8338849,OpenStreetMap
+node_12558636985,RABAT,Rabat,Sidi Mouhammad al Ghazi,tomb,34.0237305,-6.8378184,OpenStreetMap
+node_12558636990,RABAT,Rabat,Unnamed OSM place,tomb,34.0237559,-6.8394281,OpenStreetMap
+node_12558636991,RABAT,Rabat,Sidi Ahmad bin Abdelkader,tomb,34.0288259,-6.8369949,OpenStreetMap
+node_12558636992,RABAT,Rabat,Sidi Ahmed bin Amar,tomb,34.0397726,-6.8275677,OpenStreetMap
+node_12558637018,RABAT,Rabat,Sidi Ahmed Hajjî,tomb,34.0384355,-6.821312,OpenStreetMap
+node_12558814765,RABAT,Rabat,Unnamed OSM place,tomb,34.0396489,-6.827446,OpenStreetMap
+node_12558814766,RABAT,Rabat,Sidi Abdallah bin Hassoun,tomb,34.0403112,-6.8281962,OpenStreetMap
+node_12558814767,RABAT,Rabat,Sidi al Kharâz,tomb,34.0400521,-6.8280014,OpenStreetMap
+node_12582104404,RABAT,Rabat,Unnamed OSM place,viewpoint,34.0249792,-6.8220545,OpenStreetMap
+node_12590445901,RABAT,Rabat,Hello Park,theme_park,34.0006442,-6.8566995,OpenStreetMap
+node_12603935602,RABAT,Rabat,Riad Dar Nawfal,guest_house,34.0418993,-6.8250385,OpenStreetMap
+node_12605379590,RABAT,Rabat,Riad Kalaa 2,hotel,34.02728,-6.8368537,OpenStreetMap
+node_12631703913,RABAT,Rabat,Onomo Rabat Terminus,hotel,34.015983,-6.835358,OpenStreetMap
+node_12736451226,RABAT,Rabat,Street Art,artwork,34.0223229,-6.8286024,OpenStreetMap
+node_12736460457,RABAT,Rabat,Street Art,artwork,34.0206545,-6.8267503,OpenStreetMap
+node_12791644902,RABAT,Rabat,Espace Rivages,gallery,33.9900636,-6.8512076,OpenStreetMap
+node_12830259201,RABAT,Rabat,Riad Louane,hotel,34.0271657,-6.836479,OpenStreetMap
+node_12841546636,RABAT,Rabat,Riad dar Mayssanne,hotel,34.0270043,-6.8397374,OpenStreetMap
+node_13123153442,RABAT,Rabat,Hotel Parisien,hotel,34.0160771,-6.8318446,OpenStreetMap
+node_13178147201,RABAT,Rabat,Villa des Arts,gallery,34.0127647,-6.8306384,OpenStreetMap
+node_13191492248,RABAT,Rabat,Four Seasons Hotel Rabat at Kasr Al Bahr,hotel,34.0206634,-6.8545618,OpenStreetMap
+node_13266993302,RABAT,Rabat,Jbara 2,hotel,34.0246975,-6.8381118,OpenStreetMap
+node_13268124905,RABAT,Rabat,Unnamed OSM place,city_gate,34.0061926,-6.8202853,OpenStreetMap
+node_13268124910,RABAT,Rabat,Unnamed OSM place,viewpoint,34.0072763,-6.8192928,OpenStreetMap
+node_13268124930,RABAT,Rabat,Unnamed OSM place,viewpoint,34.0069443,-6.8220182,OpenStreetMap
+node_13268124947,RABAT,Rabat,Unnamed OSM place,tomb,34.0064548,-6.8203602,OpenStreetMap
+node_13268124950,RABAT,Rabat,Unnamed OSM place,tomb,34.0066424,-6.8202779,OpenStreetMap
+node_13305071725,RABAT,Rabat,Unnamed OSM place,hotel,34.0269863,-6.8409554,OpenStreetMap
+node_13310352101,RABAT,Rabat,Riad El Wazania,guest_house,34.0248444,-6.8379141,OpenStreetMap
+node_13313654503,RABAT,Rabat,Riad Safia,hotel,34.0258748,-6.839598,OpenStreetMap
+node_13314335327,RABAT,Rabat,Riad Dar Karima,hotel,34.0263531,-6.8398269,OpenStreetMap
+node_13314335328,RABAT,Rabat,Riad Zyo,hotel,34.026076,-6.840564,OpenStreetMap
+node_13314335329,RABAT,Rabat,Riad Amaris,hotel,34.0251096,-6.840177,OpenStreetMap
+node_13314335330,RABAT,Rabat,Riad Dar Soufa,hotel,34.0242412,-6.8396292,OpenStreetMap
+node_13374374557,RABAT,Rabat,Mausolée Mohammed V ضريح محمد الخامس,museum,34.0225258,-6.821335,OpenStreetMap
+node_13374374558,RABAT,Rabat,Tombeau de Hassan II ضريح الحسن الثاني,tomb,34.0226239,-6.8215289,OpenStreetMap
+node_13374374559,RABAT,Rabat,Tombeau de Moulay Abdellah ضريح الحسن الثاني,tomb,34.0226937,-6.8213287,OpenStreetMap
+node_13619003744,RABAT,Rabat,Riad Jbara,guest_house,34.0268339,-6.8358321,OpenStreetMap
+node_13621194347,RABAT,Rabat,Casa Indigo,hotel,34.0273712,-6.837438,OpenStreetMap
+node_13630526273,RABAT,Rabat,Musée Mohammed VI d'art moderne et contemporain متحف محمد السادس للفن الحديث والمعاصر,museum,34.0152309,-6.8328811,OpenStreetMap
+node_13671725544,RABAT,Rabat,Unnamed OSM place,zoo,34.0226215,-6.8357059,OpenStreetMap
+node_13675739101,RABAT,Rabat,Stayhere Agdal 2,hotel,34.0075563,-6.8497666,OpenStreetMap
+node_13685705701,RABAT,Rabat,Unnamed OSM place,guest_house,34.0249339,-6.8403009,OpenStreetMap
+node_13739122801,RABAT,Rabat,Jardin Zoologique de Rabat,zoo,33.9553042,-6.8943648,OpenStreetMap
+node_13815619528,RABAT,Rabat,Riad Palais d'Or,guest_house,34.0266408,-6.8350684,OpenStreetMap
+node_13820473602,RABAT,Rabat,Résidence Dyar Al Mansour,hotel,33.99964,-6.874483,OpenStreetMap
+node_13820543005,RABAT,Rabat,Appartement à louer location journalière,hotel,33.990075,-6.883558,OpenStreetMap
+node_13825985202,RABAT,Rabat,Maison wlad benhaddouch,hotel,33.975078,-6.882833,OpenStreetMap
+node_13842483601,RABAT,Rabat,Cozy Haven Appartements,hotel,33.9424611,-6.8885922,OpenStreetMap
+node_13859159301,RABAT,Rabat,Dar Ribati,guest_house,34.040244,-6.8246666,OpenStreetMap
+node_13973455702,RABAT,Rabat,Unnamed OSM place,picnic_site,34.0459539,-6.7788191,OpenStreetMap
+node_13987936501,RABAT,Rabat,Dar Saba,hotel,34.0263232,-6.8336506,OpenStreetMap
+node_14002415201,RABAT,Rabat,Unnamed OSM place,hotel,34.0270802,-6.8371458,OpenStreetMap
+node_14116383601,RABAT,Rabat,Riad Ba Brahim,hotel,34.0274233,-6.8380532,OpenStreetMap
+node_14143092562,RABAT,Rabat,Unnamed OSM place,cannon,34.033169,-6.8357902,OpenStreetMap
+node_14143103530,RABAT,Rabat,Unnamed OSM place,cannon,34.0304167,-6.8359961,OpenStreetMap
+node_14143107817,RABAT,Rabat,Unnamed OSM place,cannon,34.0304568,-6.8360413,OpenStreetMap
+node_14143113125,RABAT,Rabat,Unnamed OSM place,cannon,34.0334315,-6.8353334,OpenStreetMap
+node_14143113126,RABAT,Rabat,Unnamed OSM place,cannon,34.0296691,-6.8348097,OpenStreetMap
+node_14143119394,RABAT,Rabat,Unnamed OSM place,cannon,34.0335306,-6.8353859,OpenStreetMap
+node_14143119395,RABAT,Rabat,Unnamed OSM place,cannon,34.0332802,-6.8357522,OpenStreetMap
+node_14143120074,RABAT,Rabat,Unnamed OSM place,cannon,34.0335104,-6.8353081,OpenStreetMap
+node_14143120557,RABAT,Rabat,Unnamed OSM place,cannon,34.0334225,-6.83558,OpenStreetMap
+node_14143126384,RABAT,Rabat,Unnamed OSM place,cannon,34.0295031,-6.8353758,OpenStreetMap
+node_14143127324,RABAT,Rabat,Unnamed OSM place,cannon,34.0294562,-6.835346,OpenStreetMap
+node_14143129507,RABAT,Rabat,Unnamed OSM place,cannon,34.0296447,-6.8348521,OpenStreetMap
+node_14143130007,RABAT,Rabat,Unnamed OSM place,cannon,34.033491,-6.8355026,OpenStreetMap
+node_14143138706,RABAT,Rabat,Unnamed OSM place,cannon,34.0299049,-6.8357356,OpenStreetMap
+node_14143139258,RABAT,Rabat,Unnamed OSM place,cannon,34.0333507,-6.8356667,OpenStreetMap
+node_14143139259,RABAT,Rabat,Unnamed OSM place,cannon,34.0299407,-6.8357661,OpenStreetMap
+node_14150016093,RABAT,Rabat,Agdotel,hotel,33.9953579,-6.8489066,OpenStreetMap
+node_14156044087,RABAT,Rabat,"L'ancien mâristan; ""Hôpital""",information,34.0379549,-6.8244289,OpenStreetMap
+node_14156048471,RABAT,Rabat,Unnamed OSM place,cannon,34.0463929,-6.829138,OpenStreetMap
+node_14156065261,RABAT,Rabat,Médersa mérinide,information,34.0399629,-6.8272542,OpenStreetMap
+node_14156074765,RABAT,Rabat,Mosquée Al Aadam de Salé,information,34.0400643,-6.8271961,OpenStreetMap
+node_14156079220,RABAT,Rabat,Unnamed OSM place,cannon,34.0452587,-6.8303437,OpenStreetMap
+node_14156082851,RABAT,Rabat,Unnamed OSM place,cannon,34.0446334,-6.83078,OpenStreetMap
+node_14156084234,RABAT,Rabat,Unnamed OSM place,information,34.0425283,-6.8312023,OpenStreetMap
+node_14156084728,RABAT,Rabat,Unnamed OSM place,cannon,34.046241,-6.8294671,OpenStreetMap
+node_14156091969,RABAT,Rabat,Unnamed OSM place,information,34.0404491,-6.8284628,OpenStreetMap
+node_14156091970,RABAT,Rabat,Unnamed OSM place,cannon,34.0426575,-6.8320697,OpenStreetMap
+node_14156097505,RABAT,Rabat,Unnamed OSM place,information,34.0331523,-6.8201826,OpenStreetMap
+node_14156101316,RABAT,Rabat,Unnamed OSM place,information,34.0374456,-6.8168213,OpenStreetMap
+node_14158012056,RABAT,Rabat,Rent Inn,hotel,33.9945418,-6.8479205,OpenStreetMap
+node_14159407973,RABAT,Rabat,Unnamed OSM place,cannon,34.0294857,-6.8352932,OpenStreetMap
+node_14159407974,RABAT,Rabat,Unnamed OSM place,cannon,34.0294612,-6.8353113,OpenStreetMap
+node_14169107497,RABAT,Rabat,Unnamed OSM place,anchor,34.0314018,-6.837271,OpenStreetMap
+node_14169107498,RABAT,Rabat,Unnamed OSM place,anchor,34.0314191,-6.8372486,OpenStreetMap
+node_14169107499,RABAT,Rabat,Unnamed OSM place,anchor,34.0314343,-6.837229,OpenStreetMap
+node_14169107500,RABAT,Rabat,Unnamed OSM place,anchor,34.0314473,-6.8372122,OpenStreetMap
+node_14169107501,RABAT,Rabat,Unnamed OSM place,anchor,34.0314607,-6.8371949,OpenStreetMap
+node_14174336351,RABAT,Rabat,Unnamed OSM place,locomotive,34.0037499,-6.8525195,OpenStreetMap
+node_14178340685,RABAT,Rabat,Unnamed OSM place,anchor,34.0286649,-6.83222,OpenStreetMap
+node_14178342622,RABAT,Rabat,Unnamed OSM place,anchor,34.0287686,-6.8322549,OpenStreetMap
+node_14185189404,RABAT,Rabat,Unnamed OSM place,information,34.0255511,-6.8251082,OpenStreetMap
+node_14185872827,RABAT,Rabat,Unnamed OSM place,industrial,33.9978677,-6.8525431,OpenStreetMap
+node_14185872828,RABAT,Rabat,Unnamed OSM place,industrial,33.9979717,-6.8524157,OpenStreetMap
+node_14208915001,RABAT,Rabat,AZ Hôtel Des Arts,hotel,34.0155571,-6.8335967,OpenStreetMap
+node_14225281213,RABAT,Rabat,Unnamed OSM place,cannon,34.0250401,-6.8512516,OpenStreetMap
+node_14225281214,RABAT,Rabat,Unnamed OSM place,cannon,34.025032,-6.8512626,OpenStreetMap
+node_14225281215,RABAT,Rabat,Unnamed OSM place,cannon,34.0250243,-6.8512731,OpenStreetMap
+node_14265316016,RABAT,Rabat,Unnamed OSM place,cannon,34.0077957,-6.853119,OpenStreetMap
+node_14265332082,RABAT,Rabat,Unnamed OSM place,cannon,34.0077557,-6.8530476,OpenStreetMap
+node_14281119201,RABAT,Rabat,Al-lnbiat Rabat حي الإنبعاث الرباط,artwork,33.9923796,-6.8118997,OpenStreetMap
+node_14281126701,RABAT,Rabat,Quartier Al-Inbiaat Rabat,artwork,33.9923796,-6.8118997,OpenStreetMap
+node_14293557137,RABAT,Rabat,Royal Kids,theme_park,33.9678941,-6.8294237,OpenStreetMap
+node_14320407006,RABAT,Rabat,Hotel Sid Al-Aidi,hotel,34.0232735,-6.8370594,OpenStreetMap
+node_14342824514,RABAT,Rabat,Musée des PTT,museum,34.0208668,-6.8276105,OpenStreetMap
+node_14362801456,RABAT,Rabat,Unnamed OSM place,vehicle,33.9893555,-6.8551791,OpenStreetMap
+node_14362801457,RABAT,Rabat,Unnamed OSM place,vehicle,33.9892376,-6.8552636,OpenStreetMap
+node_14362801458,RABAT,Rabat,Unnamed OSM place,vehicle,33.9897002,-6.8560293,OpenStreetMap
+node_14362801459,RABAT,Rabat,Unnamed OSM place,vehicle,33.9894611,-6.8556055,OpenStreetMap
+node_14362801460,RABAT,Rabat,Unnamed OSM place,vehicle,33.9893922,-6.8554942,OpenStreetMap
+node_14363332649,RABAT,Rabat,Waldorf Astoria Rabat Salé,hotel,34.0190866,-6.8050242,OpenStreetMap
+node_14380641203,RABAT,Rabat,Dayet Ifrah,hotel,34.0057416,-6.8503106,OpenStreetMap
+node_14381962526,RABAT,Rabat,Unnamed OSM place,machine,33.9891954,-6.855053,OpenStreetMap
+node_14381962528,RABAT,Rabat,Unnamed OSM place,machine,33.9894033,-6.8552957,OpenStreetMap
+node_14381962529,RABAT,Rabat,Unnamed OSM place,machine,33.9891915,-6.8552388,OpenStreetMap
+node_14381962530,RABAT,Rabat,Unnamed OSM place,machine,33.9896774,-6.8558925,OpenStreetMap
+node_14381962531,RABAT,Rabat,Unnamed OSM place,machine,33.9895556,-6.8556947,OpenStreetMap
+node_14384644561,RABAT,Rabat,Hilton,hotel,34.0081398,-6.8445323,OpenStreetMap
+node_14384644566,RABAT,Rabat,Hotel Farah,hotel,34.0256381,-6.8259445,OpenStreetMap
+node_14384644568,RABAT,Rabat,Rive Hotel,hotel,34.018103,-6.8252989,OpenStreetMap
+node_14392153167,RABAT,Rabat,Hôtel Taroudant,hotel,34.0248498,-6.8400618,OpenStreetMap
+node_14399485296,RABAT,Rabat,Gallerie Bab Rouah,gallery,34.0128025,-6.8376254,OpenStreetMap
+node_14402145804,RABAT,Rabat,Musée Barid Al-Maghrib,museum,34.0188919,-6.8368675,OpenStreetMap
+node_14404224480,RABAT,Rabat,Hotel le M Neo,hotel,33.9969162,-6.8506284,OpenStreetMap
+node_14448893992,RABAT,Rabat,Ikbal,gallery,34.0305039,-6.8276678,OpenStreetMap
+node_14448904491,RABAT,Rabat,Al'Mina,gallery,34.0309527,-6.8287696,OpenStreetMap
+node_14448906601,RABAT,Rabat,Zart Gallery,gallery,34.0306033,-6.8279218,OpenStreetMap
+way_42354863,RABAT,Rabat,Musée d'Histoire et des Civilisations متحف التاريخ و الحضارات,museum,34.0137649,-6.8315885,OpenStreetMap
+way_152606710,RABAT,Rabat,Unnamed OSM place,citywalls,34.0359097,-6.8255235,OpenStreetMap
+way_152606712,RABAT,Rabat,Unnamed OSM place,citywalls,34.0345654,-6.820768,OpenStreetMap
+way_152606728,RABAT,Rabat,Unnamed OSM place,citywalls,34.0420289,-6.8249067,OpenStreetMap
+way_152610832,RABAT,Rabat,حديقة الحيوانات بالرباط,zoo,33.9540212,-6.8962568,OpenStreetMap
+way_185209119,RABAT,Rabat,Dar Es Salam Palace,castle,33.9339944,-6.8373408,OpenStreetMap
+way_190237527,RABAT,Rabat,Nécropole du Chellah,archaeological_site,34.0070332,-6.8214634,OpenStreetMap
+way_234791690,RABAT,Rabat,Hotel Kellerman,hotel,33.9938464,-6.8485687,OpenStreetMap
+way_238315187,RABAT,Rabat,Sidi Ahmad bin Achir,tomb,34.0427666,-6.831629,OpenStreetMap
+way_253426261,RABAT,Rabat,Tour Hassan صومعة حسان,attraction,34.0241354,-6.8227883,OpenStreetMap
+way_256107715,RABAT,Rabat,Sofitel,hotel,33.9903667,-6.8372537,OpenStreetMap
+way_272546452,RABAT,Rabat,Place Bab Marrakech,ruins,34.0070164,-6.8481588,OpenStreetMap
+way_277429184,RABAT,Rabat,Site archéologique Ribat Tachfine,ruins,34.0311156,-6.8371045,OpenStreetMap
+way_278577671,RABAT,Rabat,Mausolée Mohammed V ضريح محمد الخامس,monument,34.0226604,-6.8214248,OpenStreetMap
+way_280437998,RABAT,Rabat,Bab Rouah,attraction,34.0128145,-6.8375683,OpenStreetMap
+way_280437999,RABAT,Rabat,Bab Soufara,attraction,34.0132836,-6.8352213,OpenStreetMap
+way_283167031,RABAT,Rabat,Borj Khanzira,yes,34.0333201,-6.8355174,OpenStreetMap
+way_283167034,RABAT,Rabat,Musée des Oudayas متحف الأوداية,museum,34.0304902,-6.8356986,OpenStreetMap
+way_332075980,RABAT,Rabat,سوفيتيل الرباط جاردين دو روزيس Sofitel Rabat Jardin Des Roses,hotel,33.9906553,-6.8370105,OpenStreetMap
+way_344071578,RABAT,Rabat,Hotel Oscar,hotel,34.0123518,-6.8493879,OpenStreetMap
+way_360958342,RABAT,Rabat,Hôtel Balima,hotel,34.0182139,-6.8352443,OpenStreetMap
+way_395168250,RABAT,Rabat,Unnamed OSM place,ship,34.0289735,-6.8323457,OpenStreetMap
+way_445697090,RABAT,Rabat,Le dawliz,hotel,34.028694,-6.8155373,OpenStreetMap
+way_484577994,RABAT,Rabat,Unnamed OSM place,artwork,34.0232163,-6.8221461,OpenStreetMap
+way_484577996,RABAT,Rabat,Unnamed OSM place,artwork,34.0228969,-6.8221473,OpenStreetMap
+way_484577997,RABAT,Rabat,Unnamed OSM place,artwork,34.0229515,-6.8220016,OpenStreetMap
+way_484578000,RABAT,Rabat,Unnamed OSM place,artwork,34.0227478,-6.8223698,OpenStreetMap
+way_484578002,RABAT,Rabat,Unnamed OSM place,artwork,34.0228777,-6.8223648,OpenStreetMap
+way_484578005,RABAT,Rabat,Unnamed OSM place,artwork,34.0232692,-6.8223496,OpenStreetMap
+way_484578007,RABAT,Rabat,Unnamed OSM place,artwork,34.023059,-6.8220592,OpenStreetMap
+way_484578010,RABAT,Rabat,Unnamed OSM place,artwork,34.0230043,-6.8222041,OpenStreetMap
+way_484578012,RABAT,Rabat,Unnamed OSM place,artwork,34.0230751,-6.8218393,OpenStreetMap
+way_484578013,RABAT,Rabat,Unnamed OSM place,artwork,34.023055,-6.8219028,OpenStreetMap
+way_484578015,RABAT,Rabat,Unnamed OSM place,artwork,34.0231691,-6.8226023,OpenStreetMap
+way_484578016,RABAT,Rabat,Unnamed OSM place,artwork,34.0232975,-6.8225962,OpenStreetMap
+way_484578018,RABAT,Rabat,Unnamed OSM place,artwork,34.0232371,-6.8219285,OpenStreetMap
+way_484578019,RABAT,Rabat,Unnamed OSM place,artwork,34.0233234,-6.8222047,OpenStreetMap
+way_484578020,RABAT,Rabat,Unnamed OSM place,artwork,34.0234261,-6.8222633,OpenStreetMap
+way_484578021,RABAT,Rabat,Unnamed OSM place,artwork,34.0227717,-6.8223063,OpenStreetMap
+way_484578022,RABAT,Rabat,Unnamed OSM place,artwork,34.0232186,-6.8224764,OpenStreetMap
+way_484578023,RABAT,Rabat,Unnamed OSM place,artwork,34.0230321,-6.8222968,OpenStreetMap
+way_484578024,RABAT,Rabat,Unnamed OSM place,artwork,34.0231606,-6.8224469,OpenStreetMap
+way_484578025,RABAT,Rabat,Unnamed OSM place,artwork,34.0232431,-6.8224111,OpenStreetMap
+way_484578026,RABAT,Rabat,Unnamed OSM place,artwork,34.0233469,-6.8221421,OpenStreetMap
+way_484578027,RABAT,Rabat,Unnamed OSM place,artwork,34.0230826,-6.8219949,OpenStreetMap
+way_484578028,RABAT,Rabat,Unnamed OSM place,artwork,34.0231891,-6.8220552,OpenStreetMap
+way_484578029,RABAT,Rabat,Unnamed OSM place,artwork,34.0234991,-6.8220739,OpenStreetMap
+way_484578030,RABAT,Rabat,Unnamed OSM place,artwork,34.0231948,-6.822539,OpenStreetMap
+way_484578031,RABAT,Rabat,Unnamed OSM place,artwork,34.0231407,-6.8221823,OpenStreetMap
+way_484578032,RABAT,Rabat,Unnamed OSM place,artwork,34.0229017,-6.8223011,OpenStreetMap
+way_484578033,RABAT,Rabat,Unnamed OSM place,artwork,34.0232395,-6.8220848,OpenStreetMap
+way_484578034,RABAT,Rabat,Unnamed OSM place,artwork,34.0234498,-6.8222007,OpenStreetMap
+way_484578035,RABAT,Rabat,Unnamed OSM place,artwork,34.0230126,-6.8225153,OpenStreetMap
+way_484578036,RABAT,Rabat,Unnamed OSM place,artwork,34.0232754,-6.8226605,OpenStreetMap
+way_484578037,RABAT,Rabat,Unnamed OSM place,artwork,34.0229512,-6.822177,OpenStreetMap
+way_484578038,RABAT,Rabat,Unnamed OSM place,artwork,34.0230848,-6.822325,OpenStreetMap
+way_484578039,RABAT,Rabat,Unnamed OSM place,artwork,34.0230055,-6.8220305,OpenStreetMap
+way_484578040,RABAT,Rabat,Unnamed OSM place,artwork,34.0231838,-6.8219003,OpenStreetMap
+way_484578041,RABAT,Rabat,Unnamed OSM place,artwork,34.0229271,-6.822239,OpenStreetMap
+way_484578042,RABAT,Rabat,Unnamed OSM place,artwork,34.023446,-6.8220443,OpenStreetMap
+way_484578043,RABAT,Rabat,Unnamed OSM place,artwork,34.023374,-6.8222344,OpenStreetMap
+way_484578044,RABAT,Rabat,Unnamed OSM place,artwork,34.0229493,-6.8218448,OpenStreetMap
+way_484578045,RABAT,Rabat,Unnamed OSM place,artwork,34.0232212,-6.8226312,OpenStreetMap
+way_484578046,RABAT,Rabat,Unnamed OSM place,artwork,34.0230598,-6.8223899,OpenStreetMap
+way_484578047,RABAT,Rabat,Unnamed OSM place,artwork,34.0228752,-6.8220347,OpenStreetMap
+way_484578048,RABAT,Rabat,Unnamed OSM place,artwork,34.0227981,-6.8222451,OpenStreetMap
+way_484578049,RABAT,Rabat,Unnamed OSM place,artwork,34.0228227,-6.8221814,OpenStreetMap
+way_484578050,RABAT,Rabat,Unnamed OSM place,artwork,34.0233206,-6.8223782,OpenStreetMap
+way_484578051,RABAT,Rabat,Unnamed OSM place,artwork,34.0233186,-6.8220509,OpenStreetMap
+way_484578052,RABAT,Rabat,Unnamed OSM place,artwork,34.0234213,-6.8221076,OpenStreetMap
+way_484578053,RABAT,Rabat,Unnamed OSM place,artwork,34.0232988,-6.8222682,OpenStreetMap
+way_484578054,RABAT,Rabat,Unnamed OSM place,artwork,34.0233701,-6.8220781,OpenStreetMap
+way_484578055,RABAT,Rabat,Unnamed OSM place,artwork,34.0233733,-6.8224077,OpenStreetMap
+way_484578056,RABAT,Rabat,Unnamed OSM place,artwork,34.0233992,-6.8221696,OpenStreetMap
+way_484578057,RABAT,Rabat,Unnamed OSM place,artwork,34.023288,-6.8219575,OpenStreetMap
+way_484578058,RABAT,Rabat,Unnamed OSM place,artwork,34.0229002,-6.8219711,OpenStreetMap
+way_484578059,RABAT,Rabat,Unnamed OSM place,artwork,34.0231921,-6.8222102,OpenStreetMap
+way_484578060,RABAT,Rabat,Unnamed OSM place,artwork,34.0231319,-6.8218691,OpenStreetMap
+way_484578061,RABAT,Rabat,Unnamed OSM place,artwork,34.0228483,-6.8222733,OpenStreetMap
+way_484578062,RABAT,Rabat,Unnamed OSM place,artwork,34.0231635,-6.8222916,OpenStreetMap
+way_484578063,RABAT,Rabat,Unnamed OSM place,artwork,34.0231657,-6.8221189,OpenStreetMap
+way_484578064,RABAT,Rabat,Unnamed OSM place,artwork,34.0230347,-6.8221244,OpenStreetMap
+way_484578065,RABAT,Rabat,Unnamed OSM place,artwork,34.0231358,-6.822025,OpenStreetMap
+way_484578066,RABAT,Rabat,Unnamed OSM place,artwork,34.0231169,-6.8225756,OpenStreetMap
+way_484578067,RABAT,Rabat,Unnamed OSM place,artwork,34.0233943,-6.8220158,OpenStreetMap
+way_484578068,RABAT,Rabat,Unnamed OSM place,artwork,34.0229535,-6.8223313,OpenStreetMap
+way_484578069,RABAT,Rabat,Unnamed OSM place,artwork,34.0233455,-6.8224697,OpenStreetMap
+way_484578070,RABAT,Rabat,Unnamed OSM place,artwork,34.023001,-6.8218731,OpenStreetMap
+way_484578071,RABAT,Rabat,Unnamed OSM place,artwork,34.0228025,-6.8223996,OpenStreetMap
+way_484578072,RABAT,Rabat,Unnamed OSM place,artwork,34.0232942,-6.822441,OpenStreetMap
+way_484578073,RABAT,Rabat,Unnamed OSM place,artwork,34.0234733,-6.8221359,OpenStreetMap
+way_484578074,RABAT,Rabat,Unnamed OSM place,artwork,34.022908,-6.8224597,OpenStreetMap
+way_484578075,RABAT,Rabat,Unnamed OSM place,artwork,34.0229598,-6.822487,OpenStreetMap
+way_484578076,RABAT,Rabat,Unnamed OSM place,artwork,34.023114,-6.8224172,OpenStreetMap
+way_484578077,RABAT,Rabat,Unnamed OSM place,artwork,34.0229783,-6.8219378,OpenStreetMap
+way_484578078,RABAT,Rabat,Unnamed OSM place,artwork,34.0228742,-6.8222106,OpenStreetMap
+way_484578080,RABAT,Rabat,Unnamed OSM place,artwork,34.023341,-6.8219871,OpenStreetMap
+way_484578083,RABAT,Rabat,Unnamed OSM place,artwork,34.0232465,-6.8225676,OpenStreetMap
+way_484578085,RABAT,Rabat,Unnamed OSM place,artwork,34.0228245,-6.8223356,OpenStreetMap
+way_484578087,RABAT,Rabat,Unnamed OSM place,artwork,34.0232979,-6.8221139,OpenStreetMap
+way_484578088,RABAT,Rabat,Unnamed OSM place,artwork,34.0232729,-6.8221785,OpenStreetMap
+way_484578089,RABAT,Rabat,Unnamed OSM place,artwork,34.0231102,-6.8220877,OpenStreetMap
+way_484578090,RABAT,Rabat,Unnamed OSM place,artwork,34.0229797,-6.8222677,OpenStreetMap
+way_484578091,RABAT,Rabat,Unnamed OSM place,artwork,34.0229223,-6.8219073,OpenStreetMap
+way_484578092,RABAT,Rabat,Unnamed OSM place,artwork,34.0232721,-6.8225008,OpenStreetMap
+way_484578093,RABAT,Rabat,Unnamed OSM place,artwork,34.0232123,-6.8219932,OpenStreetMap
+way_484578094,RABAT,Rabat,Unnamed OSM place,artwork,34.0231367,-6.8223537,OpenStreetMap
+way_484578095,RABAT,Rabat,Unnamed OSM place,artwork,34.0229724,-6.8217813,OpenStreetMap
+way_484578096,RABAT,Rabat,Unnamed OSM place,artwork,34.0228466,-6.8221176,OpenStreetMap
+way_484578097,RABAT,Rabat,Unnamed OSM place,artwork,34.023141,-6.8225091,OpenStreetMap
+way_484578098,RABAT,Rabat,Unnamed OSM place,artwork,34.0231081,-6.8222634,OpenStreetMap
+way_484578099,RABAT,Rabat,Unnamed OSM place,artwork,34.0230652,-6.8225445,OpenStreetMap
+way_484578100,RABAT,Rabat,Unnamed OSM place,artwork,34.0229291,-6.822064,OpenStreetMap
+way_484578101,RABAT,Rabat,Unnamed OSM place,artwork,34.0230568,-6.8222346,OpenStreetMap
+way_484578102,RABAT,Rabat,Unnamed OSM place,artwork,34.0233206,-6.8225338,OpenStreetMap
+way_484578103,RABAT,Rabat,Unnamed OSM place,artwork,34.023248,-6.8222397,OpenStreetMap
+way_484578104,RABAT,Rabat,Unnamed OSM place,artwork,34.0230382,-6.8224526,OpenStreetMap
+way_484578105,RABAT,Rabat,Unnamed OSM place,artwork,34.0230875,-6.8221518,OpenStreetMap
+way_484578106,RABAT,Rabat,Unnamed OSM place,artwork,34.0229821,-6.8220938,OpenStreetMap
+way_484578107,RABAT,Rabat,Unnamed OSM place,artwork,34.0232632,-6.8220206,OpenStreetMap
+way_484578108,RABAT,Rabat,Unnamed OSM place,artwork,34.0234023,-6.8223256,OpenStreetMap
+way_484578109,RABAT,Rabat,Unnamed OSM place,artwork,34.0230078,-6.8223611,OpenStreetMap
+way_484578110,RABAT,Rabat,Unnamed OSM place,artwork,34.0230294,-6.8219664,OpenStreetMap
+way_484578111,RABAT,Rabat,Unnamed OSM place,artwork,34.0230251,-6.8218103,OpenStreetMap
+way_484578112,RABAT,Rabat,Unnamed OSM place,artwork,34.0230889,-6.8224797,OpenStreetMap
+way_484578113,RABAT,Rabat,Unnamed OSM place,artwork,34.0229842,-6.8224232,OpenStreetMap
+way_484578114,RABAT,Rabat,Unnamed OSM place,artwork,34.0231068,-6.8219331,OpenStreetMap
+way_484578115,RABAT,Rabat,Unnamed OSM place,artwork,34.0232141,-6.8223205,OpenStreetMap
+way_484578116,RABAT,Rabat,Unnamed OSM place,artwork,34.0233503,-6.8222958,OpenStreetMap
+way_484578117,RABAT,Rabat,Unnamed OSM place,artwork,34.0231892,-6.8223836,OpenStreetMap
+way_484578118,RABAT,Rabat,Unnamed OSM place,artwork,34.0229321,-6.822394,OpenStreetMap
+way_484578119,RABAT,Rabat,Unnamed OSM place,artwork,34.022854,-6.82243,OpenStreetMap
+way_484578120,RABAT,Rabat,Unnamed OSM place,artwork,34.0231603,-6.8219611,OpenStreetMap
+way_484635568,RABAT,Rabat,Unnamed OSM place,artwork,34.0236897,-6.8224058,OpenStreetMap
+way_484635569,RABAT,Rabat,Unnamed OSM place,artwork,34.0238607,-6.8221158,OpenStreetMap
+way_484635570,RABAT,Rabat,Unnamed OSM place,artwork,34.0237389,-6.8224341,OpenStreetMap
+way_484635571,RABAT,Rabat,Unnamed OSM place,artwork,34.0232871,-6.8229694,OpenStreetMap
+way_484635572,RABAT,Rabat,Unnamed OSM place,artwork,34.0234653,-6.8231475,OpenStreetMap
+way_484635573,RABAT,Rabat,Unnamed OSM place,artwork,34.0238206,-6.8218723,OpenStreetMap
+way_484635574,RABAT,Rabat,Unnamed OSM place,artwork,34.0237613,-6.8222201,OpenStreetMap
+way_484635575,RABAT,Rabat,Unnamed OSM place,artwork,34.0239372,-6.8220912,OpenStreetMap
+way_484635576,RABAT,Rabat,Unnamed OSM place,artwork,34.0236177,-6.821741,OpenStreetMap
+way_484635577,RABAT,Rabat,Unnamed OSM place,artwork,34.0235122,-6.8216824,OpenStreetMap
+way_484635578,RABAT,Rabat,Unnamed OSM place,artwork,34.0235591,-6.822409,OpenStreetMap
+way_484635579,RABAT,Rabat,Unnamed OSM place,artwork,34.0234397,-6.8229005,OpenStreetMap
+way_484635580,RABAT,Rabat,Unnamed OSM place,artwork,34.0231998,-6.8215079,OpenStreetMap
+way_484635581,RABAT,Rabat,Unnamed OSM place,artwork,34.0235383,-6.8228021,OpenStreetMap
+way_484635582,RABAT,Rabat,Unnamed OSM place,artwork,34.0238771,-6.8219049,OpenStreetMap
+way_484635583,RABAT,Rabat,Unnamed OSM place,artwork,34.0236823,-6.8222487,OpenStreetMap
+way_484635584,RABAT,Rabat,Unnamed OSM place,artwork,34.0235581,-6.8225865,OpenStreetMap
+way_484635585,RABAT,Rabat,Unnamed OSM place,artwork,34.0235657,-6.8228981,OpenStreetMap
+way_484635587,RABAT,Rabat,Unnamed OSM place,artwork,34.0235983,-6.821972,OpenStreetMap
+way_484635588,RABAT,Rabat,Unnamed OSM place,artwork,34.0231535,-6.822976,OpenStreetMap
+way_484635589,RABAT,Rabat,Unnamed OSM place,artwork,34.0228964,-6.8228347,OpenStreetMap
+way_484635590,RABAT,Rabat,Unnamed OSM place,artwork,34.0234665,-6.8216572,OpenStreetMap
+way_484635591,RABAT,Rabat,Unnamed OSM place,artwork,34.0233895,-6.8230291,OpenStreetMap
+way_484635592,RABAT,Rabat,Unnamed OSM place,artwork,34.0235097,-6.8227129,OpenStreetMap
+way_484635593,RABAT,Rabat,Unnamed OSM place,artwork,34.0234177,-6.8231218,OpenStreetMap
+way_484635594,RABAT,Rabat,Unnamed OSM place,artwork,34.023424,-6.8224349,OpenStreetMap
+way_484635595,RABAT,Rabat,Unnamed OSM place,artwork,34.0236722,-6.8219416,OpenStreetMap
+way_484635596,RABAT,Rabat,Unnamed OSM place,artwork,34.0234418,-6.823056,OpenStreetMap
+way_484635597,RABAT,Rabat,Unnamed OSM place,artwork,34.0234306,-6.8225909,OpenStreetMap
+way_484635598,RABAT,Rabat,Unnamed OSM place,artwork,34.0235931,-6.8229888,OpenStreetMap
+way_484635599,RABAT,Rabat,Unnamed OSM place,artwork,34.023763,-6.8223715,OpenStreetMap
+way_484635600,RABAT,Rabat,Unnamed OSM place,artwork,34.0231504,-6.8214798,OpenStreetMap
+way_484635601,RABAT,Rabat,Unnamed OSM place,artwork,34.0235897,-6.8228338,OpenStreetMap
+way_484635602,RABAT,Rabat,Unnamed OSM place,artwork,34.0233039,-6.8215655,OpenStreetMap
+way_484635603,RABAT,Rabat,Unnamed OSM place,artwork,34.0235184,-6.8228656,OpenStreetMap
+way_484635604,RABAT,Rabat,Unnamed OSM place,artwork,34.0233809,-6.8227168,OpenStreetMap
+way_484635605,RABAT,Rabat,Unnamed OSM place,artwork,34.0236768,-6.8220954,OpenStreetMap
+way_484635606,RABAT,Rabat,Unnamed OSM place,artwork,34.023565,-6.8227375,OpenStreetMap
+way_484635607,RABAT,Rabat,Unnamed OSM place,artwork,34.0235803,-6.8221935,OpenStreetMap
+way_484635608,RABAT,Rabat,Unnamed OSM place,artwork,34.0233341,-6.8228421,OpenStreetMap
+way_484635609,RABAT,Rabat,Unnamed OSM place,artwork,34.0238363,-6.8221844,OpenStreetMap
+way_484635610,RABAT,Rabat,Unnamed OSM place,artwork,34.0236958,-6.8218782,OpenStreetMap
+way_484635611,RABAT,Rabat,Unnamed OSM place,artwork,34.0236534,-6.8221584,OpenStreetMap
+way_484635612,RABAT,Rabat,Unnamed OSM place,artwork,34.0232794,-6.8228145,OpenStreetMap
+way_484635613,RABAT,Rabat,Unnamed OSM place,artwork,34.0226844,-6.8227163,OpenStreetMap
+way_484635614,RABAT,Rabat,Unnamed OSM place,artwork,34.0226327,-6.822687,OpenStreetMap
+way_484635615,RABAT,Rabat,Unnamed OSM place,artwork,34.0237891,-6.8223097,OpenStreetMap
+way_484635617,RABAT,Rabat,Unnamed OSM place,artwork,34.0233092,-6.8229044,OpenStreetMap
+way_484635618,RABAT,Rabat,Unnamed OSM place,artwork,34.0238814,-6.8220586,OpenStreetMap
+way_484635620,RABAT,Rabat,Unnamed OSM place,artwork,34.0237378,-6.8222808,OpenStreetMap
+way_484635621,RABAT,Rabat,Unnamed OSM place,artwork,34.0234159,-6.8229641,OpenStreetMap
+way_484635622,RABAT,Rabat,Unnamed OSM place,artwork,34.0237474,-6.8219041,OpenStreetMap
+way_484635623,RABAT,Rabat,Unnamed OSM place,artwork,34.0239293,-6.8219334,OpenStreetMap
+way_484635624,RABAT,Rabat,Unnamed OSM place,artwork,34.0233557,-6.8215954,OpenStreetMap
+way_484635625,RABAT,Rabat,Unnamed OSM place,artwork,34.0236357,-6.8223748,OpenStreetMap
+way_484635627,RABAT,Rabat,Unnamed OSM place,artwork,34.0235328,-6.822318,OpenStreetMap
+way_484635628,RABAT,Rabat,Unnamed OSM place,artwork,34.0238289,-6.8220289,OpenStreetMap
+way_484635629,RABAT,Rabat,Unnamed OSM place,artwork,34.0232559,-6.8228776,OpenStreetMap
+way_484635630,RABAT,Rabat,Unnamed OSM place,artwork,34.0235694,-6.8230504,OpenStreetMap
+way_484635631,RABAT,Rabat,Unnamed OSM place,artwork,34.0237295,-6.8221251,OpenStreetMap
+way_484635633,RABAT,Rabat,Unnamed OSM place,artwork,34.0234319,-6.8227439,OpenStreetMap
+way_484635634,RABAT,Rabat,Unnamed OSM place,artwork,34.0232544,-6.8215388,OpenStreetMap
+way_484635635,RABAT,Rabat,Unnamed OSM place,artwork,34.0235266,-6.8221634,OpenStreetMap
+way_484635636,RABAT,Rabat,Unnamed OSM place,artwork,34.023366,-6.8230899,OpenStreetMap
+way_484635637,RABAT,Rabat,Unnamed OSM place,artwork,34.0237713,-6.821846,OpenStreetMap
+way_484635638,RABAT,Rabat,Unnamed OSM place,artwork,34.0234561,-6.8226802,OpenStreetMap
+way_484635639,RABAT,Rabat,Unnamed OSM place,artwork,34.0237853,-6.8221575,OpenStreetMap
+way_484635640,RABAT,Rabat,Unnamed OSM place,artwork,34.0236264,-6.8220672,OpenStreetMap
+way_484635641,RABAT,Rabat,Unnamed OSM place,artwork,34.0234631,-6.8228378,OpenStreetMap
+way_484635642,RABAT,Rabat,Unnamed OSM place,artwork,34.0236071,-6.8222841,OpenStreetMap
+way_484635643,RABAT,Rabat,Unnamed OSM place,artwork,34.0236588,-6.8223118,OpenStreetMap
+way_484635644,RABAT,Rabat,Unnamed OSM place,artwork,34.02321,-6.8230044,OpenStreetMap
+way_484635645,RABAT,Rabat,Unnamed OSM place,artwork,34.0236726,-6.8217706,OpenStreetMap
+way_484635646,RABAT,Rabat,Unnamed OSM place,artwork,34.0228408,-6.8228042,OpenStreetMap
+way_484635647,RABAT,Rabat,Unnamed OSM place,artwork,34.0230941,-6.8214485,OpenStreetMap
+way_484635648,RABAT,Rabat,Unnamed OSM place,artwork,34.0234059,-6.8226529,OpenStreetMap
+way_484635649,RABAT,Rabat,Unnamed OSM place,artwork,34.0239075,-6.8219901,OpenStreetMap
+way_484635650,RABAT,Rabat,Unnamed OSM place,artwork,34.0235036,-6.8222248,OpenStreetMap
+way_484635651,RABAT,Rabat,Unnamed OSM place,artwork,34.023614,-6.8227716,OpenStreetMap
+way_484635652,RABAT,Rabat,Unnamed OSM place,artwork,34.0237222,-6.8219732,OpenStreetMap
+way_484635653,RABAT,Rabat,Unnamed OSM place,artwork,34.023414,-6.8216272,OpenStreetMap
+way_484635654,RABAT,Rabat,Unnamed OSM place,artwork,34.0237746,-6.8219993,OpenStreetMap
+way_484635655,RABAT,Rabat,Unnamed OSM place,artwork,34.0237057,-6.8221869,OpenStreetMap
+way_484635656,RABAT,Rabat,Unnamed OSM place,artwork,34.0235225,-6.8231782,OpenStreetMap
+way_484635657,RABAT,Rabat,Unnamed OSM place,artwork,34.0236498,-6.8220021,OpenStreetMap
+way_484635660,RABAT,Rabat,Unnamed OSM place,artwork,34.0233044,-6.8227494,OpenStreetMap
+way_484635661,RABAT,Rabat,Unnamed OSM place,artwork,34.0238125,-6.822246,OpenStreetMap
+way_484635662,RABAT,Rabat,Unnamed OSM place,artwork,34.0235576,-6.8222562,OpenStreetMap
+way_484635663,RABAT,Rabat,Unnamed OSM place,artwork,34.0237163,-6.8224996,OpenStreetMap
+way_484635664,RABAT,Rabat,Unnamed OSM place,artwork,34.0230508,-6.8229187,OpenStreetMap
+way_484635666,RABAT,Rabat,Unnamed OSM place,artwork,34.0234775,-6.8224643,OpenStreetMap
+way_484635667,RABAT,Rabat,Unnamed OSM place,artwork,34.0233742,-6.8225605,OpenStreetMap
+way_484635668,RABAT,Rabat,Unnamed OSM place,artwork,34.02349,-6.8229292,OpenStreetMap
+way_484635669,RABAT,Rabat,Unnamed OSM place,artwork,34.0229431,-6.8228611,OpenStreetMap
+way_484635670,RABAT,Rabat,Unnamed OSM place,artwork,34.0233366,-6.8229982,OpenStreetMap
+way_484635671,RABAT,Rabat,Unnamed OSM place,artwork,34.0236458,-6.8218476,OpenStreetMap
+way_484635672,RABAT,Rabat,Unnamed OSM place,artwork,34.0238078,-6.8220883,OpenStreetMap
+way_484635673,RABAT,Rabat,Unnamed OSM place,artwork,34.0232331,-6.8229423,OpenStreetMap
+way_484635674,RABAT,Rabat,Unnamed OSM place,artwork,34.0234661,-6.8229918,OpenStreetMap
+way_484635675,RABAT,Rabat,Unnamed OSM place,artwork,34.0239635,-6.8220216,OpenStreetMap
+way_484635676,RABAT,Rabat,Unnamed OSM place,artwork,34.0236126,-6.8224372,OpenStreetMap
+way_484635678,RABAT,Rabat,Unnamed OSM place,artwork,34.0239168,-6.8221479,OpenStreetMap
+way_484635679,RABAT,Rabat,Unnamed OSM place,artwork,34.02335,-6.8226202,OpenStreetMap
+way_484635680,RABAT,Rabat,Unnamed OSM place,artwork,34.0234782,-6.8226173,OpenStreetMap
+way_484635681,RABAT,Rabat,Unnamed OSM place,artwork,34.0237136,-6.8223429,OpenStreetMap
+way_484635682,RABAT,Rabat,Unnamed OSM place,artwork,34.0235837,-6.8223463,OpenStreetMap
+way_484635683,RABAT,Rabat,Unnamed OSM place,artwork,34.0237522,-6.8220573,OpenStreetMap
+way_484635684,RABAT,Rabat,Unnamed OSM place,artwork,34.0233988,-6.8224969,OpenStreetMap
+way_484635685,RABAT,Rabat,Unnamed OSM place,artwork,34.0231056,-6.8229496,OpenStreetMap
+way_484635686,RABAT,Rabat,Unnamed OSM place,artwork,34.0239365,-6.8221952,OpenStreetMap
+way_484635687,RABAT,Rabat,Unnamed OSM place,artwork,34.0236313,-6.8222201,OpenStreetMap
+way_484635688,RABAT,Rabat,Unnamed OSM place,artwork,34.023503,-6.8225524,OpenStreetMap
+way_484635689,RABAT,Rabat,Unnamed OSM place,artwork,34.0235871,-6.8226776,OpenStreetMap
+way_484635690,RABAT,Rabat,Unnamed OSM place,artwork,34.0236614,-6.8226457,OpenStreetMap
+way_484635691,RABAT,Rabat,Unnamed OSM place,artwork,34.0235657,-6.8217118,OpenStreetMap
+way_484635692,RABAT,Rabat,Unnamed OSM place,artwork,34.0235407,-6.8229608,OpenStreetMap
+way_484635693,RABAT,Rabat,Unnamed OSM place,artwork,34.0229996,-6.8228909,OpenStreetMap
+way_484635694,RABAT,Rabat,Unnamed OSM place,artwork,34.0236856,-6.8225795,OpenStreetMap
+way_484635695,RABAT,Rabat,Unnamed OSM place,artwork,34.0236642,-6.8224685,OpenStreetMap
+way_484635696,RABAT,Rabat,Unnamed OSM place,artwork,34.0236102,-6.8226116,OpenStreetMap
+way_484635698,RABAT,Rabat,Unnamed OSM place,artwork,34.0235509,-6.8221005,OpenStreetMap
+way_484635699,RABAT,Rabat,Unnamed OSM place,artwork,34.0233117,-6.8230627,OpenStreetMap
+way_484635700,RABAT,Rabat,Unnamed OSM place,artwork,34.0234922,-6.8230867,OpenStreetMap
+way_484635702,RABAT,Rabat,Unnamed OSM place,artwork,34.0233848,-6.8228696,OpenStreetMap
+way_484635703,RABAT,Rabat,Unnamed OSM place,artwork,34.0235461,-6.8231127,OpenStreetMap
+way_484635704,RABAT,Rabat,Unnamed OSM place,artwork,34.0235831,-6.8225219,OpenStreetMap
+way_484635705,RABAT,Rabat,Unnamed OSM place,artwork,34.0236032,-6.8221304,OpenStreetMap
+way_484635706,RABAT,Rabat,Unnamed OSM place,artwork,34.0233584,-6.8227788,OpenStreetMap
+way_484635707,RABAT,Rabat,Unnamed OSM place,artwork,34.0238532,-6.8219646,OpenStreetMap
+way_484635708,RABAT,Rabat,Unnamed OSM place,artwork,34.0234794,-6.8222891,OpenStreetMap
+way_484635709,RABAT,Rabat,Unnamed OSM place,artwork,34.0234868,-6.8227763,OpenStreetMap
+way_484635710,RABAT,Rabat,Unnamed OSM place,artwork,34.0234552,-6.8223504,OpenStreetMap
+way_484635711,RABAT,Rabat,Unnamed OSM place,artwork,34.0227358,-6.8227454,OpenStreetMap
+way_484635712,RABAT,Rabat,Unnamed OSM place,artwork,34.0237989,-6.8219335,OpenStreetMap
+way_484635713,RABAT,Rabat,Unnamed OSM place,artwork,34.0235284,-6.8224928,OpenStreetMap
+way_484635715,RABAT,Rabat,Unnamed OSM place,artwork,34.023516,-6.8230237,OpenStreetMap
+way_484635716,RABAT,Rabat,Unnamed OSM place,artwork,34.0234085,-6.8228056,OpenStreetMap
+way_484635717,RABAT,Rabat,Unnamed OSM place,artwork,34.0227873,-6.8227733,OpenStreetMap
+way_484635718,RABAT,Rabat,Unnamed OSM place,artwork,34.0236354,-6.8227084,OpenStreetMap
+way_484635719,RABAT,Rabat,Unnamed OSM place,artwork,34.0237038,-6.8220313,OpenStreetMap
+way_484635720,RABAT,Rabat,Unnamed OSM place,artwork,34.0235101,-6.8223808,OpenStreetMap
+way_484635721,RABAT,Rabat,Unnamed OSM place,artwork,34.0233274,-6.8226837,OpenStreetMap
+way_484635722,RABAT,Rabat,Unnamed OSM place,artwork,34.023985,-6.8219643,OpenStreetMap
+way_484635723,RABAT,Rabat,Unnamed OSM place,artwork,34.0234545,-6.8225264,OpenStreetMap
+way_484635724,RABAT,Rabat,Unnamed OSM place,artwork,34.0235329,-6.822652,OpenStreetMap
+way_484635725,RABAT,Rabat,Unnamed OSM place,artwork,34.0236217,-6.8219129,OpenStreetMap
+way_484635726,RABAT,Rabat,Unnamed OSM place,artwork,34.0235736,-6.822038,OpenStreetMap
+way_484635727,RABAT,Rabat,Unnamed OSM place,artwork,34.0236331,-6.8225518,OpenStreetMap
+way_484635728,RABAT,Rabat,Unnamed OSM place,artwork,34.0232643,-6.8230343,OpenStreetMap
+way_484635729,RABAT,Rabat,Unnamed OSM place,artwork,34.0237199,-6.8218156,OpenStreetMap
+way_484635730,RABAT,Rabat,Unnamed OSM place,artwork,34.0233602,-6.8229331,OpenStreetMap
+way_564924293,RABAT,Rabat,Fort Rottembourg - Fort Hervé,castle,34.0249856,-6.8509845,OpenStreetMap
+way_608744801,RABAT,Rabat,Hotel Lemusee,hotel,34.0157454,-6.8322145,OpenStreetMap
+way_608744805,RABAT,Rabat,ONOMO Hôtel Rabat Médina,hotel,34.0200527,-6.8347147,OpenStreetMap
+way_609552697,RABAT,Rabat,Hôtel Lutece,hotel,34.0255958,-6.8430986,OpenStreetMap
+way_609574302,RABAT,Rabat,Hôtel Paris,hotel,34.0208341,-6.8413435,OpenStreetMap
+way_611644498,RABAT,Rabat,Villa Diyafa Boutique Hotel and Spa,hotel,33.9442392,-6.815758,OpenStreetMap
+way_633651324,RABAT,Rabat,Hôtel de la Paix,hotel,34.0210736,-6.83664,OpenStreetMap
+way_634153081,RABAT,Rabat,Sidi Lahsan al Imam,tomb,34.006604,-6.8208493,OpenStreetMap
+way_654506454,RABAT,Rabat,Ibis Hotel Agdal,hotel,33.9986523,-6.8588737,OpenStreetMap
+way_687090169,RABAT,Rabat,Riad El Bir,guest_house,34.0255589,-6.8407036,OpenStreetMap
+way_754253683,RABAT,Rabat,Sidi Moulay Abdallah al Iabouri,tomb,34.0326814,-6.8371613,OpenStreetMap
+way_754399830,RABAT,Rabat,Sidi Chouada,tomb,34.0305792,-6.8374909,OpenStreetMap
+way_755519925,RABAT,Rabat,Sidi Yahya bin Younous,tomb,34.0063075,-6.8207889,OpenStreetMap
+way_755519926,RABAT,Rabat,"Lalla Fatima al Rakrakya, Lalla Chama",tomb,34.006378,-6.8209773,OpenStreetMap
+way_755519927,RABAT,Rabat,Sidi Amer al Masnawi,tomb,34.0061141,-6.8207198,OpenStreetMap
+way_757879626,RABAT,Rabat,Sidi Abderrahim,tomb,34.0296021,-6.836132,OpenStreetMap
+way_757879627,RABAT,Rabat,Sidi Hâdî,tomb,34.0295927,-6.8433162,OpenStreetMap
+way_757879628,RABAT,Rabat,Sidi Torki,tomb,34.0323554,-6.8382507,OpenStreetMap
+way_757879629,RABAT,Rabat,Unnamed OSM place,tomb,34.0390126,-6.8307773,OpenStreetMap
+way_757879630,RABAT,Rabat,Sidi Hadî,tomb,34.0397956,-6.830071,OpenStreetMap
+way_757879631,RABAT,Rabat,Sidi Abdelkader al Harrati,tomb,34.0416768,-6.830265,OpenStreetMap
+way_757879632,RABAT,Rabat,Sidi Ali Bouchkaoui,tomb,34.004489,-6.8159395,OpenStreetMap
+way_757879633,RABAT,Rabat,Sidi Boumnina,tomb,34.004379,-6.8157214,OpenStreetMap
+way_757879634,RABAT,Rabat,Sidi Ahmed Tarih,tomb,34.0038898,-6.8160384,OpenStreetMap
+way_757879635,RABAT,Rabat,Mérinides,tomb,34.0064626,-6.8210653,OpenStreetMap
+way_758397362,RABAT,Rabat,Sidi Mouhammad,tomb,34.0285625,-6.8396934,OpenStreetMap
+way_758397363,RABAT,Rabat,Unnamed OSM place,tomb,34.0275425,-6.8368908,OpenStreetMap
+way_758397364,RABAT,Rabat,Sidi Kadiria,tomb,34.0280801,-6.8360985,OpenStreetMap
+way_804207219,RABAT,Rabat,Association Terre des Femmes,guest_house,34.0320795,-6.8354125,OpenStreetMap
+way_971637063,RABAT,Rabat,Bab Lakhmiss,city_gate,34.0364332,-6.8179514,OpenStreetMap
+way_972563775,RABAT,Rabat,Hôtel Bouregreg,hotel,34.0240367,-6.8319427,OpenStreetMap
+way_1003164743,RABAT,Rabat,Médina Surfing,hostel,34.0277844,-6.8353984,OpenStreetMap
+way_1066143494,RABAT,Rabat,Sidi Bou Samir,tomb,34.0233803,-6.8375623,OpenStreetMap
+way_1102721650,RABAT,Rabat,Bab Maalga,attraction,34.0384231,-6.8287955,OpenStreetMap
+way_1102721651,RABAT,Rabat,Borj Ilkibir,attraction,34.0469739,-6.8288494,OpenStreetMap
+way_1102721655,RABAT,Rabat,Unnamed OSM place,citywalls,34.0371941,-6.8173495,OpenStreetMap
+way_1102721665,RABAT,Rabat,Borj Mellah,attraction,34.0325844,-6.8205681,OpenStreetMap
+way_1102721680,RABAT,Rabat,"Borj Adoumoue, Bastion des Larmes",attraction,34.0424356,-6.8324177,OpenStreetMap
+way_1102721685,RABAT,Rabat,Unnamed OSM place,citywalls,34.0465462,-6.8286627,OpenStreetMap
+way_1102721687,RABAT,Rabat,Unnamed OSM place,citywalls,34.0459292,-6.8298707,OpenStreetMap
+way_1104952581,RABAT,Rabat,Capitolium of Sala,archaeological_site,34.0071767,-6.8209034,OpenStreetMap
+way_1105321069,RABAT,Rabat,Unnamed OSM place,hotel,33.9646263,-6.8478226,OpenStreetMap
+way_1105321070,RABAT,Rabat,Unnamed OSM place,hotel,33.9648272,-6.8477387,OpenStreetMap
+way_1227237653,RABAT,Rabat,Dar Ayoub,hotel,34.0267452,-6.8384873,OpenStreetMap
+way_1237587636,RABAT,Rabat,PALAIS DES CONGRÈS Rabat- BOUREGRAG,castle,34.0224124,-6.7986607,OpenStreetMap
+way_1274935449,RABAT,Rabat,Sofitel,hotel,33.9901069,-6.8376767,OpenStreetMap
+way_1278419683,RABAT,Rabat,Bab El Had باب الحد,city_gate,34.0219423,-6.8403887,OpenStreetMap
+way_1279288266,RABAT,Rabat,Executie Hotel,hotel,33.9981727,-6.8454609,OpenStreetMap
+way_1353412625,RABAT,Rabat,Sidi Abelaziz,tomb,34.0278194,-6.8398823,OpenStreetMap
+way_1356886207,RABAT,Rabat,Sidi al Mangoud,tomb,34.0228202,-6.8370933,OpenStreetMap
+way_1356886208,RABAT,Rabat,Unnamed OSM place,tomb,34.0258426,-6.8332336,OpenStreetMap
+way_1356886209,RABAT,Rabat,Sidi Bou Sidra,tomb,34.0257106,-6.8078489,OpenStreetMap
+way_1356886210,RABAT,Rabat,Unnamed OSM place,tomb,34.0275127,-6.8429471,OpenStreetMap
+way_1356886213,RABAT,Rabat,Sidi al Khabbaz,tomb,34.0342532,-6.8244283,OpenStreetMap
+way_1356886214,RABAT,Rabat,Sidi Bouhâjâ,tomb,34.0342814,-6.8243992,OpenStreetMap
+way_1356886215,RABAT,Rabat,Sidi Lahcen al Âydî,tomb,34.0372991,-6.8199558,OpenStreetMap
+way_1356916023,RABAT,Rabat,Sidi Moussa bin Ali,tomb,34.0421192,-6.8309989,OpenStreetMap
+way_1356916024,RABAT,Rabat,Sidi Mimoun,tomb,34.0437558,-6.8299018,OpenStreetMap
+way_1357215015,RABAT,Rabat,Sidi Bouazza bin Malik,tomb,34.0229008,-6.838166,OpenStreetMap
+way_1357215016,RABAT,Rabat,Moulay Brahim,tomb,34.0266892,-6.8341071,OpenStreetMap
+way_1357215017,RABAT,Rabat,Sidi al Gharbia,tomb,34.0270084,-6.8342344,OpenStreetMap
+way_1361559339,RABAT,Rabat,Unnamed OSM place,attraction,34.0256727,-6.8387313,OpenStreetMap
+way_1364217293,RABAT,Rabat,Unnamed OSM place,lavoir,34.0268771,-6.8311445,OpenStreetMap
+way_1364217294,RABAT,Rabat,Unnamed OSM place,lavoir,34.0269607,-6.8312856,OpenStreetMap
+way_1370363709,RABAT,Rabat,Fairmont La Marina,hotel,34.0326482,-6.8289308,OpenStreetMap
+way_1383706700,RABAT,Rabat,Palais Royal Rabat,castle,34.0010437,-6.8407907,OpenStreetMap
+way_1384362541,RABAT,Rabat,Hôtel Marriott Rabat فندق ماريوت الرباط,hotel,34.0038645,-6.8448617,OpenStreetMap
+way_1410908813,RABAT,Rabat,Unnamed OSM place,ruins,34.0075072,-6.8183207,OpenStreetMap
+way_1410908814,RABAT,Rabat,The Marinid Necropolis,ruins,34.0066198,-6.8203626,OpenStreetMap
+way_1410908815,RABAT,Rabat,Unnamed OSM place,ruins,34.007418,-6.8199952,OpenStreetMap
+way_1410908816,RABAT,Rabat,Forum,ruins,34.00762,-6.8201326,OpenStreetMap
+way_1410908817,RABAT,Rabat,Unnamed OSM place,ruins,34.0075439,-6.8206235,OpenStreetMap
+way_1410908818,RABAT,Rabat,Unnamed OSM place,ruins,34.0069096,-6.8204948,OpenStreetMap
+way_1410908819,RABAT,Rabat,Unnamed OSM place,ruins,34.0071493,-6.8215144,OpenStreetMap
+way_1410908820,RABAT,Rabat,Unnamed OSM place,ruins,34.0073043,-6.821226,OpenStreetMap
+way_1410908821,RABAT,Rabat,Unnamed OSM place,ruins,34.0073908,-6.8209671,OpenStreetMap
+way_1410908822,RABAT,Rabat,Capitolium of Sala,archaeological_site,34.0068647,-6.8208398,OpenStreetMap
+way_1445725520,RABAT,Rabat,Riad L'Alcazar,hotel,34.0271452,-6.8404789,OpenStreetMap
+way_1446092690,RABAT,Rabat,Unnamed OSM place,ruins,34.0074069,-6.8196229,OpenStreetMap
+way_1446092691,RABAT,Rabat,Unnamed OSM place,ruins,34.0071606,-6.8199646,OpenStreetMap
+way_1503473325,RABAT,Rabat,Bab Lamrissa,city_gate,34.0331173,-6.8202779,OpenStreetMap
+way_1504216094,RABAT,Rabat,STORY Le Carrousel Rabat,hotel,33.980676,-6.8965889,OpenStreetMap
+way_1557292718,RABAT,Rabat,Unnamed OSM place,city_gate,34.0078422,-6.8199841,OpenStreetMap
+way_1557576004,RABAT,Rabat,Unnamed OSM place,city_gate,34.0310527,-6.8366941,OpenStreetMap
+way_1557959890,RABAT,Rabat,Unnamed OSM place,city_gate,34.0417131,-6.8209939,OpenStreetMap
+way_1557959893,RABAT,Rabat,Unnamed OSM place,city_gate,34.0439253,-6.8250258,OpenStreetMap
+way_1559406278,RABAT,Rabat,Unnamed OSM place,city_gate,34.0333422,-6.8215634,OpenStreetMap
+way_1559901336,RABAT,Rabat,Unnamed OSM place,artwork,34.0010987,-6.8551307,OpenStreetMap
+way_1561051255,RABAT,Rabat,Unnamed OSM place,artwork,33.9961091,-6.8510989,OpenStreetMap
+way_1562964992,RABAT,Rabat,Unnamed OSM place,cannon,34.0251806,-6.8505233,OpenStreetMap
+way_1562964993,RABAT,Rabat,Unnamed OSM place,cannon,34.0250892,-6.8505216,OpenStreetMap
+way_1573203932,RABAT,Rabat,Unnamed OSM place,ruins,34.0002201,-6.869433,OpenStreetMap
+way_1573224529,RABAT,Rabat,Unnamed OSM place,ruins,34.0004756,-6.8705375,OpenStreetMap
+way_1578553248,RABAT,Rabat,Bab Laalou,city_gate,34.0268851,-6.8419391,OpenStreetMap
+way_1579971132,RABAT,Rabat,Unnamed OSM place,artwork,33.9890224,-6.854909,OpenStreetMap
+way_1579974063,RABAT,Rabat,Unnamed OSM place,city_gate,34.003535,-6.8407294,OpenStreetMap
+way_1581626627,RABAT,Rabat,Bab Rahba,city_gate,34.0275779,-6.8319845,OpenStreetMap
+relation_13446747,RABAT,Rabat,Riad Kalaa,hotel,34.0279017,-6.8374696,OpenStreetMap
+relation_21379229,RABAT,Rabat,Unnamed OSM place,museum,34.0398828,-6.8272252,OpenStreetMap
+node_372641574,AGADIR,Agadir,Unnamed OSM place,hotel,30.4229104,-9.6017927,OpenStreetMap
+node_1108875395,AGADIR,Agadir,Odyssee,hotel,30.4188019,-9.6021098,OpenStreetMap
+node_1398485812,AGADIR,Agadir,New Farah Hotel,hotel,30.4179965,-9.5948106,OpenStreetMap
+node_1398492630,AGADIR,Agadir,Hotel Atlas,hotel,30.4214681,-9.5951843,OpenStreetMap
+node_1535860276,AGADIR,Agadir,ANNA HOTEL AGADIR,hotel,30.4103149,-9.5829455,OpenStreetMap
+node_1596709463,AGADIR,Agadir,Residence Isni,hotel,30.4182796,-9.5941731,OpenStreetMap
+node_1834029313,AGADIR,Agadir,Ahl Souss Motel,motel,30.391149,-9.5165585,OpenStreetMap
+node_1834292584,AGADIR,Agadir,Bo Hotel & Spa,hotel,30.3960472,-9.5938251,OpenStreetMap
+node_1834292585,AGADIR,Agadir,Golden Beach Apart,hotel,30.4006017,-9.5971014,OpenStreetMap
+node_1834292587,AGADIR,Agadir,Hotel Timoulay,hotel,30.3967183,-9.5939441,OpenStreetMap
+node_1834313769,AGADIR,Agadir,Hotel Adrar Sahara Agadir,hotel,30.4125552,-9.5975228,OpenStreetMap
+node_1834313770,AGADIR,Agadir,Hotel Coralia Club Agadir La Kasbah,hotel,30.4116233,-9.5981061,OpenStreetMap
+node_1834313771,AGADIR,Agadir,Hotel Mabrouk,hotel,30.4129843,-9.5987884,OpenStreetMap
+node_1834313772,AGADIR,Agadir,Hotel Royal,hotel,30.4119857,-9.5969341,OpenStreetMap
+node_1834313829,AGADIR,Agadir,Boutique Hotel Tagadirt,hotel,30.4150193,-9.6009618,OpenStreetMap
+node_1910170290,AGADIR,Agadir,Hotel Itrane,hotel,30.4220464,-9.5958884,OpenStreetMap
+node_2015683006,AGADIR,Agadir,Beach Albatros,hotel,30.4195366,-9.6036817,OpenStreetMap
+node_2080858900,AGADIR,Agadir,Hôtel Argana,hotel,30.4134319,-9.5982131,OpenStreetMap
+node_2080858901,AGADIR,Agadir,Hotel Hagounia,hotel,30.3602852,-9.5277453,OpenStreetMap
+node_2080858903,AGADIR,Agadir,Jardin Botanique,attraction,30.5081471,-9.5919861,OpenStreetMap
+node_2131150276,AGADIR,Agadir,Unnamed OSM place,hotel,30.3572703,-9.5317776,OpenStreetMap
+node_2131150277,AGADIR,Agadir,Hotel TAZEROUAT,hotel,30.3572425,-9.5332045,OpenStreetMap
+node_2131150278,AGADIR,Agadir,Hotel AL MAHATA,hotel,30.3575225,-9.5323489,OpenStreetMap
+node_2131150279,AGADIR,Agadir,Hotel SAFOUA,hotel,30.3573374,-9.532829,OpenStreetMap
+node_2131150280,AGADIR,Agadir,Hotel TAFRAOUT,hotel,30.3570411,-9.5337088,OpenStreetMap
+node_2131150281,AGADIR,Agadir,Hotel EL MORJANE,hotel,30.3574739,-9.5322309,OpenStreetMap
+node_2131150282,AGADIR,Agadir,Hotel HOLLANDA,hotel,30.3573721,-9.5320109,OpenStreetMap
+node_2131150283,AGADIR,Agadir,Hotel SAFEY,hotel,30.357342,-9.5319412,OpenStreetMap
+node_2131150284,AGADIR,Agadir,Hotel ALQODS,hotel,30.3574276,-9.5321128,OpenStreetMap
+node_2131150285,AGADIR,Agadir,Unnamed OSM place,hotel,30.3581567,-9.5319412,OpenStreetMap
+node_2131227022,AGADIR,Agadir,Unnamed OSM place,hotel,30.35926,-9.5288594,OpenStreetMap
+node_2159594484,AGADIR,Agadir,Kasbah Agadir Oufellah,ruins,30.42974,-9.6247621,OpenStreetMap
+node_2179659617,AGADIR,Agadir,Riad Les Chtis d'Agadir,hotel,30.4171173,-9.588974,OpenStreetMap
+node_2398447625,AGADIR,Agadir,Hotel Ait Laayoune,hotel,30.4251476,-9.5928217,OpenStreetMap
+node_2398447626,AGADIR,Agadir,Hotel Excelsior,hotel,30.4253141,-9.5930872,OpenStreetMap
+node_3050243988,AGADIR,Agadir,El Pueblo Tamlelt,hotel,30.4077973,-9.5982125,OpenStreetMap
+node_3350182889,AGADIR,Agadir,Agadir Oufellah,viewpoint,30.4291375,-9.6250812,OpenStreetMap
+node_3412608605,AGADIR,Agadir,La Porte Des Etoiles,hotel,30.4098401,-9.5521292,OpenStreetMap
+node_3864953977,AGADIR,Agadir,تزرزيت و الرباب,monument,30.3714333,-9.5319586,OpenStreetMap
+node_4005984365,AGADIR,Agadir,Unnamed OSM place,hotel,30.4240248,-9.6062596,OpenStreetMap
+node_4005984366,AGADIR,Agadir,Oasis,hotel,30.4228614,-9.6069114,OpenStreetMap
+node_4172654092,AGADIR,Agadir,Hotel Massa,hotel,30.424663,-9.5927274,OpenStreetMap
+node_4348299790,AGADIR,Agadir,Hotel Tiznine,hotel,30.4216329,-9.5950584,OpenStreetMap
+node_4400454792,AGADIR,Agadir,siham,guest_house,30.3891965,-9.5596712,OpenStreetMap
+node_4494189493,AGADIR,Agadir,Hotel Sindibad,hotel,30.4246962,-9.5929787,OpenStreetMap
+node_4498254545,AGADIR,Agadir,Hotel Tilado,hotel,30.4092152,-9.5582144,OpenStreetMap
+node_4567032589,AGADIR,Agadir,Unnamed OSM place,guest_house,30.3979241,-9.5474861,OpenStreetMap
+node_4607803147,AGADIR,Agadir,La Médina d'Agadir,museum,30.3784915,-9.572454,OpenStreetMap
+node_4715845629,AGADIR,Agadir,Hotel Petite Suede,hotel,30.4231807,-9.6036677,OpenStreetMap
+node_4814051722,AGADIR,Agadir,Dar Agadir,hotel,30.40069,-9.5524067,OpenStreetMap
+node_4839531521,AGADIR,Agadir,Unnamed OSM place,hostel,30.4362222,-9.5946429,OpenStreetMap
+node_4852103227,AGADIR,Agadir,Unnamed OSM place,picnic_site,30.4171805,-9.6064232,OpenStreetMap
+node_4968605521,AGADIR,Agadir,lieu plongeur,attraction,30.4176269,-9.6413516,OpenStreetMap
+node_5321934477,AGADIR,Agadir,Anezi Tower,hotel,30.4169263,-9.6001617,OpenStreetMap
+node_5328039039,AGADIR,Agadir,Jacaranda,hotel,30.3795,-9.5665661,OpenStreetMap
+node_5328044205,AGADIR,Agadir,Maison Marocaine,hotel,30.3802751,-9.5666057,OpenStreetMap
+node_5331097221,AGADIR,Agadir,Hotel Tamri,hotel,30.4234456,-9.595754,OpenStreetMap
+node_5337604422,AGADIR,Agadir,Assaka,hotel,30.4191566,-9.5982837,OpenStreetMap
+node_5599243921,AGADIR,Agadir,Hotel Diaf,hotel,30.4233112,-9.5940788,OpenStreetMap
+node_5613719175,AGADIR,Agadir,La Villa Blanche,hotel,30.3899131,-9.5941366,OpenStreetMap
+node_5618093922,AGADIR,Agadir,Aga 1102,apartment,30.4333889,-9.5633889,OpenStreetMap
+node_5618495921,AGADIR,Agadir,Aga 1083,apartment,30.3951111,-9.5608611,OpenStreetMap
+node_5619214021,AGADIR,Agadir,Unnamed OSM place,attraction,30.4604138,-9.6356976,OpenStreetMap
+node_5619381422,AGADIR,Agadir,Aga 1090 az,apartment,30.392842,-9.542842,OpenStreetMap
+node_5830917385,AGADIR,Agadir,Centre de vacance BP.CHAABI مركز الاصطياف للبنك الشعبي,apartment,30.4002101,-9.5954413,OpenStreetMap
+node_6121144874,AGADIR,Agadir,Kenzi Europa,hotel,30.4171556,-9.6028382,OpenStreetMap
+node_6130499586,AGADIR,Agadir,Unnamed OSM place,guest_house,30.3938477,-9.5537569,OpenStreetMap
+node_6135564435,AGADIR,Agadir,Hôtel & Restaurant de Paris,hotel,30.3575046,-9.5332352,OpenStreetMap
+node_6135625735,AGADIR,Agadir,Orient Hôtel,hotel,30.3572147,-9.5343773,OpenStreetMap
+node_6135625736,AGADIR,Agadir,Hôtel Central,hotel,30.3575464,-9.5343574,OpenStreetMap
+node_6160969584,AGADIR,Agadir,Kenzi Europa,hotel,30.4170836,-9.6029334,OpenStreetMap
+node_6181789585,AGADIR,Agadir,Unnamed OSM place,hotel,30.357777,-9.5322458,OpenStreetMap
+node_6184608020,AGADIR,Agadir,Marmara Les Jardins,hotel,30.4059388,-9.5974836,OpenStreetMap
+node_6432226323,AGADIR,Agadir,Residence Yasmina,hotel,30.418691,-9.5982691,OpenStreetMap
+node_6442168991,AGADIR,Agadir,Appart Hotel Fleurie,hotel,30.4183115,-9.5945311,OpenStreetMap
+node_6631491395,AGADIR,Agadir,Unnamed OSM place,apartment,30.3995118,-9.5706752,OpenStreetMap
+node_6700193416,AGADIR,Agadir,Bianca Beach,attraction,30.4209263,-9.6169652,OpenStreetMap
+node_6705366706,AGADIR,Agadir,Hotel Transatlantique,hotel,30.4144713,-9.5990065,OpenStreetMap
+node_6705366707,AGADIR,Agadir,Appart-Hôtel Igoudar,apartment,30.4140734,-9.5997226,OpenStreetMap
+node_6705366708,AGADIR,Agadir,Sahara Hotel,hotel,30.4116816,-9.5962331,OpenStreetMap
+node_6707715845,AGADIR,Agadir,Souk El Had,attraction,30.4125105,-9.5797504,OpenStreetMap
+node_7021246785,AGADIR,Agadir,Agadirinou House,hotel,30.4222655,-9.5899952,OpenStreetMap
+node_7143286215,AGADIR,Agadir,Unnamed OSM place,viewpoint,30.4922266,-9.629175,OpenStreetMap
+node_8454025417,AGADIR,Agadir,Rida CS,apartment,30.4197276,-9.5597107,OpenStreetMap
+node_9132320441,AGADIR,Agadir,Location Appartement Marina Agadir,apartment,30.4241152,-9.6171704,OpenStreetMap
+node_9260376918,AGADIR,Agadir,Unnamed OSM place,information,30.4208895,-9.600245,OpenStreetMap
+node_9429088917,AGADIR,Agadir,Unnamed OSM place,apartment,30.4245391,-9.5903939,OpenStreetMap
+node_10114163068,AGADIR,Agadir,Zephyr Agadir,hotel,30.4006044,-9.5877769,OpenStreetMap
+node_10114976010,AGADIR,Agadir,Suite Hotel Tilila,hotel,30.422126,-9.605306,OpenStreetMap
+node_10119174043,AGADIR,Agadir,Kasbat souss,attraction,30.3846123,-9.5726284,OpenStreetMap
+node_10215994817,AGADIR,Agadir,Chez Christian Et Rachida,guest_house,30.4333687,-9.5855772,OpenStreetMap
+node_10269312700,AGADIR,Agadir,Unnamed OSM place,viewpoint,30.4977424,-9.5466259,OpenStreetMap
+node_10685436905,AGADIR,Agadir,Unnamed OSM place,caravan_site,30.4251016,-9.5791811,OpenStreetMap
+node_10707534105,AGADIR,Agadir,Unnamed OSM place,apartment,30.3737052,-9.5495096,OpenStreetMap
+node_11064062033,AGADIR,Agadir,Caribbean Village Agador,hotel,30.4101527,-9.5976292,OpenStreetMap
+node_11403864569,AGADIR,Agadir,Unnamed OSM place,attraction,30.4064173,-9.551043,OpenStreetMap
+node_11653099008,AGADIR,Agadir,Hotel el Bahia,hotel,30.4236651,-9.5931401,OpenStreetMap
+node_11653099015,AGADIR,Agadir,Hotel Canaria,hotel,30.4244269,-9.5924558,OpenStreetMap
+node_11737520990,AGADIR,Agadir,ALHAMRA,hotel,30.4133035,-9.5723173,OpenStreetMap
+node_11758682269,AGADIR,Agadir,Unnamed OSM place,apartment,30.4249319,-9.6125299,OpenStreetMap
+node_11783992369,AGADIR,Agadir,Unnamed OSM place,hotel,30.387761,-9.5938494,OpenStreetMap
+node_12051835069,AGADIR,Agadir,Unnamed OSM place,hostel,30.3986621,-9.5931426,OpenStreetMap
+node_12051835169,AGADIR,Agadir,Hotel Residence RIHAB,hotel,30.3983065,-9.5943353,OpenStreetMap
+node_12444500804,AGADIR,Agadir,Kamal city center,hotel,30.4196126,-9.5987772,OpenStreetMap
+node_12466865836,AGADIR,Agadir,Dinosaur's Footprints ANZA,information,30.4460358,-9.6608579,OpenStreetMap
+node_12466883805,AGADIR,Agadir,Dinosaur's Footprints ANZA,attraction,30.4461302,-9.6610329,OpenStreetMap
+node_12489779447,AGADIR,Agadir,Geopark,archaeological_site,30.4458535,-9.6607119,OpenStreetMap
+node_12652197401,AGADIR,Agadir,Tamount Surf Hostel,hostel,30.4474586,-9.6586992,OpenStreetMap
+node_12762319101,AGADIR,Agadir,Unnamed OSM place,viewpoint,30.5012717,-9.581553,OpenStreetMap
+node_12762351001,AGADIR,Agadir,ديناصور أنزا,attraction,30.4462521,-9.6611686,OpenStreetMap
+node_13181256273,AGADIR,Agadir,Sofitel Agadir Royal Bay,hotel,30.3932497,-9.5970754,OpenStreetMap
+node_13181256274,AGADIR,Agadir,Sofitel Agadir Thalassa Sea & Spa,hotel,30.3916119,-9.5981923,OpenStreetMap
+node_13181256275,AGADIR,Agadir,Hôtel Palais des Roses,hotel,30.3949504,-9.5966503,OpenStreetMap
+node_13181256276,AGADIR,Agadir,Iberostar Waves Founty Beach,hotel,30.3967259,-9.5972277,OpenStreetMap
+node_13181266297,AGADIR,Agadir,Hotel Riu Tikida Beach,hotel,30.4024942,-9.5994291,OpenStreetMap
+node_13181266298,AGADIR,Agadir,Labranda Amadil Beach,hotel,30.4033609,-9.6001834,OpenStreetMap
+node_13181266299,AGADIR,Agadir,Les Dunes d'Or,hotel,30.4052157,-9.5999171,OpenStreetMap
+node_13181284901,AGADIR,Agadir,Residence Rihab,hotel,30.4098177,-9.6013925,OpenStreetMap
+node_13181284902,AGADIR,Agadir,Club Med Agadir,hotel,30.4133,-9.6027198,OpenStreetMap
+node_13181284903,AGADIR,Agadir,The View Agadir,hotel,30.415524,-9.6035291,OpenStreetMap
+node_13181284904,AGADIR,Agadir,Royal Decameron Tafoukt Beach Resort,hotel,30.4166309,-9.6042715,OpenStreetMap
+node_13258284501,AGADIR,Agadir,Hotel Aferni,hotel,30.4245429,-9.601552,OpenStreetMap
+node_13300251955,AGADIR,Agadir,Unnamed OSM place,information,30.4191803,-9.6065347,OpenStreetMap
+node_13340095663,AGADIR,Agadir,Hotel Riu Palace Tikida Agadir,hotel,30.4079552,-9.6003929,OpenStreetMap
+node_13342717475,AGADIR,Agadir,Hotel Riu Tikida Dunas,hotel,30.3989533,-9.5986285,OpenStreetMap
+node_13438129060,AGADIR,Agadir,Musée de Géologie,museum,30.4443476,-9.6551752,OpenStreetMap
+node_13499095801,AGADIR,Agadir,Unnamed OSM place,apartment,30.3712664,-9.512421,OpenStreetMap
+node_13499095901,AGADIR,Agadir,Unnamed OSM place,apartment,30.3712368,-9.5123985,OpenStreetMap
+node_13647341439,AGADIR,Agadir,Sweethome,apartment,30.4379762,-9.5623591,OpenStreetMap
+node_13787006606,AGADIR,Agadir,Résidence Étudiante La Teranga,hotel,30.402697,-9.549956,OpenStreetMap
+node_13787461502,AGADIR,Agadir,Atlas Marina Beach,hotel,30.4223857,-9.6187986,OpenStreetMap
+node_13787461504,AGADIR,Agadir,Marina Agadir Morocco,hotel,30.4240076,-9.618312,OpenStreetMap
+node_13787461505,AGADIR,Agadir,إقامة مارينا أكادير,hotel,30.4235303,-9.6175775,OpenStreetMap
+node_13787470701,AGADIR,Agadir,Amanar Marina By Vacaloc,hotel,30.4239733,-9.618311,OpenStreetMap
+node_13888686561,AGADIR,Agadir,Unnamed OSM place,artwork,30.3609281,-9.5276068,OpenStreetMap
+node_14053780103,AGADIR,Agadir,Khayr Parc خير بارك,theme_park,30.346861,-9.5275779,OpenStreetMap
+node_14208019186,AGADIR,Agadir,Résidence Diyar,hotel,30.4109848,-9.5611657,OpenStreetMap
+node_14229668990,AGADIR,Agadir,الإقامة الجامعية للطالبات - إقامة مرحبا,guest_house,30.4132223,-9.5464057,OpenStreetMap
+node_14319475507,AGADIR,Agadir,Hotel Sud Bahia,hotel,30.4224535,-9.6027394,OpenStreetMap
+way_50192615,AGADIR,Agadir,Vallée des Oiseaux,zoo,30.4196334,-9.6021256,OpenStreetMap
+way_93902044,AGADIR,Agadir,Al Moggar,hotel,30.4224423,-9.6093658,OpenStreetMap
+way_93962445,AGADIR,Agadir,Unnamed OSM place,hotel,30.4654035,-9.6670662,OpenStreetMap
+way_93962467,AGADIR,Agadir,Unnamed OSM place,hotel,30.4677219,-9.666265,OpenStreetMap
+way_93962625,AGADIR,Agadir,Unnamed OSM place,hotel,30.4658004,-9.6668004,OpenStreetMap
+way_94138139,AGADIR,Agadir,Tikida Golf Palace,hotel,30.3584144,-9.5614847,OpenStreetMap
+way_98436639,AGADIR,Agadir,Atlantic,hotel,30.4193518,-9.5976166,OpenStreetMap
+way_150787694,AGADIR,Agadir,Atlantic Palace Casino & Resort,hotel,30.4050064,-9.5958211,OpenStreetMap
+way_249121819,AGADIR,Agadir,Unnamed OSM place,hotel,30.3996586,-9.5986843,OpenStreetMap
+way_257016091,AGADIR,Agadir,Tildi Hotel & Spa,hotel,30.4233971,-9.6065322,OpenStreetMap
+way_356644902,AGADIR,Agadir,Hotel Marhaba,hotel,30.4222393,-9.6059843,OpenStreetMap
+way_362660313,AGADIR,Agadir,Souq El Had,yes,30.4127814,-9.5795902,OpenStreetMap
+way_399342593,AGADIR,Agadir,Camping Aourir,camp_site,30.495019,-9.6229684,OpenStreetMap
+way_405220138,AGADIR,Agadir,Hotel Anezi,hotel,30.4167451,-9.6011863,OpenStreetMap
+way_419823715,AGADIR,Agadir,Résidence sacha,hotel,30.4188102,-9.5988834,OpenStreetMap
+way_423654798,AGADIR,Agadir,Hotel La Pergola,hotel,30.3722814,-9.5517679,OpenStreetMap
+way_473881119,AGADIR,Agadir,Rofaida Appart'Hôtel,apartment,30.4002384,-9.5903907,OpenStreetMap
+way_473881121,AGADIR,Agadir,Appart Hôtel Founty Beach,apartment,30.4017241,-9.5889383,OpenStreetMap
+way_487162101,AGADIR,Agadir,Blue Sea Le Tivoli,hotel,30.4081166,-9.5963041,OpenStreetMap
+way_654740962,AGADIR,Agadir,Sofitel Apart Hotel,motel,30.4024815,-9.5887833,OpenStreetMap
+way_668156361,AGADIR,Agadir,Unnamed OSM place,hotel,30.3973805,-9.5987817,OpenStreetMap
+way_709285036,AGADIR,Agadir,Borjs Hotel Suites & SPA,hotel,30.3972799,-9.5943254,OpenStreetMap
+way_709305317,AGADIR,Agadir,Boutique Khalij,hotel,30.4032579,-9.5976236,OpenStreetMap
+way_709500538,AGADIR,Agadir,Museum of Amazigh Culture,museum,30.4160405,-9.5971326,OpenStreetMap
+way_710531638,AGADIR,Agadir,Unnamed OSM place,apartment,30.4187061,-9.6000867,OpenStreetMap
+way_710531639,AGADIR,Agadir,Hotel Résidence Louban,hotel,30.4192253,-9.5995962,OpenStreetMap
+way_710531640,AGADIR,Agadir,Hotel les palmiers,hotel,30.419012,-9.5998109,OpenStreetMap
+way_710678887,AGADIR,Agadir,Omega Hotel,hotel,30.398843,-9.5917451,OpenStreetMap
+way_710678891,AGADIR,Agadir,Résidence Intouriste,apartment,30.4004164,-9.5913206,OpenStreetMap
+way_710678896,AGADIR,Agadir,Atlantic Palm Beach,hotel,30.4016343,-9.5912588,OpenStreetMap
+way_712279932,AGADIR,Agadir,Hotel Solman,hotel,30.4117063,-9.5915616,OpenStreetMap
+way_712628820,AGADIR,Agadir,Studiotel Afoud,hotel,30.4176833,-9.5959958,OpenStreetMap
+way_715841954,AGADIR,Agadir,Unnamed OSM place,hotel,30.4032313,-9.5997888,OpenStreetMap
+way_715841956,AGADIR,Agadir,Unnamed OSM place,hotel,30.402716,-9.6003852,OpenStreetMap
+way_715841957,AGADIR,Agadir,Unnamed OSM place,hotel,30.4036704,-9.5998262,OpenStreetMap
+way_718407352,AGADIR,Agadir,Agadir Dolfin World,theme_park,30.4593166,-9.6654488,OpenStreetMap
+way_755673557,AGADIR,Agadir,Sidi Bou al Qnadil (Boulknadel),tomb,30.4263091,-9.6245705,OpenStreetMap
+way_755673558,AGADIR,Agadir,Sidi Abdallah ou al Haj,tomb,30.4251521,-9.6293212,OpenStreetMap
+way_1137939905,AGADIR,Agadir,Hôtel Zahrat Souss,hotel,30.3589388,-9.5294932,OpenStreetMap
+way_1263304545,AGADIR,Agadir,Unnamed OSM place,hotel,30.4132393,-9.5722552,OpenStreetMap
+way_1361837087,AGADIR,Agadir,Xtreme Park,theme_park,30.4107213,-9.5388429,OpenStreetMap
+way_1579182812,AGADIR,Agadir,Unnamed OSM place,hotel,30.3991411,-9.5985436,OpenStreetMap
+way_1579183619,AGADIR,Agadir,Unnamed OSM place,hotel,30.407933,-9.6003656,OpenStreetMap
+relation_1365176,AGADIR,Agadir,Unnamed OSM place,hotel,30.3584144,-9.5614847,OpenStreetMap
+relation_2529624,AGADIR,Agadir,Agadir ⴰⴳⴰⴷⵉⵔ أكادير,yes,30.4220393,-9.5803276,OpenStreetMap
+relation_5672581,AGADIR,Agadir,Robinson Club Agadir,hotel,30.3876269,-9.5941906,OpenStreetMap
+relation_9972521,AGADIR,Agadir,الله الوطن الملك,artwork,30.4283662,-9.6235876,OpenStreetMap
+relation_17510587,AGADIR,Agadir,Residence Intouriste,hotel,30.412909,-9.6005941,OpenStreetMap
+relation_20732835,AGADIR,Agadir,Unnamed OSM place,artwork,30.4151912,-9.5978261,OpenStreetMap
+node_1461626044,TETOUAN,Tetouan,Dar Rehla,guest_house,35.5727808,-5.3709446,OpenStreetMap
+node_1834830778,TETOUAN,Tetouan,El Yacout,hotel,35.5996025,-5.338332,OpenStreetMap
+node_2197267036,TETOUAN,Tetouan,Tamuda,ruins,35.5593337,-5.410943,OpenStreetMap
+node_2197267043,TETOUAN,Tetouan,Musée Archéologique,museum,35.5706357,-5.370667,OpenStreetMap
+node_3687866027,TETOUAN,Tetouan,Blanco Riad Hotel&Restaurante,guest_house,35.5707534,-5.3701323,OpenStreetMap
+node_4015037762,TETOUAN,Tetouan,Hotel Dream,hotel,35.5820157,-5.3352189,OpenStreetMap
+node_4015037763,TETOUAN,Tetouan,Hotel Chams,hotel,35.5811387,-5.3364849,OpenStreetMap
+node_4026734002,TETOUAN,Tetouan,Bab er Rouah,castle,35.5702795,-5.3683044,OpenStreetMap
+node_4026734005,TETOUAN,Tetouan,Bab El-Okla,city_gate,35.5706545,-5.3636194,OpenStreetMap
+node_4026734049,TETOUAN,Tetouan,Guersa el Kebira,artwork,35.571467,-5.3676694,OpenStreetMap
+node_4026734052,TETOUAN,Tetouan,Médina المدينة العتيقة,attraction,35.5710625,-5.3664659,OpenStreetMap
+node_4026742697,TETOUAN,Tetouan,Musée d’Art Marocain,museum,35.570332,-5.3638334,OpenStreetMap
+node_4306387589,TETOUAN,Tetouan,Hotel Afrika,hotel,35.5701908,-5.3696121,OpenStreetMap
+node_4598396691,TETOUAN,Tetouan,Dar Targha,guest_house,35.567952,-5.3663477,OpenStreetMap
+node_4656529290,TETOUAN,Tetouan,Bab Rmouz,monument,35.5676004,-5.3669886,OpenStreetMap
+node_4906878022,TETOUAN,Tetouan,Unnamed OSM place,picnic_site,35.5420287,-5.3860661,OpenStreetMap
+node_4906878023,TETOUAN,Tetouan,حي كرة السبع,attraction,35.5513019,-5.3867234,OpenStreetMap
+node_4906881622,TETOUAN,Tetouan,Unnamed OSM place,information,35.5647557,-5.3927341,OpenStreetMap
+node_5519451384,TETOUAN,Tetouan,Lebbadi Hause,building,35.5728711,-5.3635931,OpenStreetMap
+node_5519451385,TETOUAN,Tetouan,Bab Saida,city_gate,35.5732485,-5.3633396,OpenStreetMap
+node_5519451393,TETOUAN,Tetouan,Bab Jiaf,city_gate,35.5738227,-5.3652481,OpenStreetMap
+node_5519451394,TETOUAN,Tetouan,Bab Sefli,gate,35.5734476,-5.3647247,OpenStreetMap
+node_5532843860,TETOUAN,Tetouan,Bab Nouaber Bastion,archaeological_site,35.573084,-5.3752182,OpenStreetMap
+node_5532843870,TETOUAN,Tetouan,Sidi Isa Al-Haj Mausoleum,tomb,35.5738706,-5.3727705,OpenStreetMap
+node_5532843882,TETOUAN,Tetouan,El-Fasi Zaouia,archaeological_site,35.5720272,-5.3696362,OpenStreetMap
+node_5537740706,TETOUAN,Tetouan,Hammam El-Tub,yes,35.5697494,-5.3641301,OpenStreetMap
+node_6238331287,TETOUAN,Tetouan,Unnamed OSM place,guest_house,35.5569437,-5.4162422,OpenStreetMap
+node_6392030985,TETOUAN,Tetouan,وفاء اسم على مسمى,memorial,35.5795138,-5.358759,OpenStreetMap
+node_6392031085,TETOUAN,Tetouan,وفاء اسم على مسمى,museum,35.5794557,-5.3587541,OpenStreetMap
+node_6535202378,TETOUAN,Tetouan,Riad Khmisa,guest_house,35.5717445,-5.3666424,OpenStreetMap
+node_6545419185,TETOUAN,Tetouan,Unnamed OSM place,viewpoint,35.5718408,-5.373281,OpenStreetMap
+node_6966416485,TETOUAN,Tetouan,Unnamed OSM place,viewpoint,35.5740739,-5.3703827,OpenStreetMap
+node_6966416585,TETOUAN,Tetouan,Unnamed OSM place,viewpoint,35.5761036,-5.3712582,OpenStreetMap
+node_6966416785,TETOUAN,Tetouan,Unnamed OSM place,viewpoint,35.5800814,-5.3722354,OpenStreetMap
+node_7105378286,TETOUAN,Tetouan,Kasbah,castle,35.5743413,-5.3719913,OpenStreetMap
+node_7263713587,TETOUAN,Tetouan,Unnamed OSM place,museum,35.5715688,-5.3678857,OpenStreetMap
+node_7264250834,TETOUAN,Tetouan,Unnamed OSM place,attraction,35.5738702,-5.3653178,OpenStreetMap
+node_7264268885,TETOUAN,Tetouan,Unnamed OSM place,attraction,35.5713586,-5.3719206,OpenStreetMap
+node_7294536186,TETOUAN,Tetouan,Unnamed OSM place,attraction,35.5693553,-5.3704002,OpenStreetMap
+node_7294804301,TETOUAN,Tetouan,Unnamed OSM place,attraction,35.5718017,-5.3656143,OpenStreetMap
+node_7294804593,TETOUAN,Tetouan,Unnamed OSM place,attraction,35.5726193,-5.3648846,OpenStreetMap
+node_7294863188,TETOUAN,Tetouan,Unnamed OSM place,attraction,35.5700559,-5.3650656,OpenStreetMap
+node_7294868386,TETOUAN,Tetouan,Unnamed OSM place,attraction,35.5705908,-5.3641887,OpenStreetMap
+node_7294891985,TETOUAN,Tetouan,Unnamed OSM place,attraction,35.5694795,-5.3649182,OpenStreetMap
+node_7294945986,TETOUAN,Tetouan,Unnamed OSM place,attraction,35.569987,-5.36575,OpenStreetMap
+node_7299032785,TETOUAN,Tetouan,الحمامة البيضاء,artwork,35.5701035,-5.3857908,OpenStreetMap
+node_7299044885,TETOUAN,Tetouan,Unnamed OSM place,viewpoint,35.5682137,-5.3889499,OpenStreetMap
+node_7299143085,TETOUAN,Tetouan,Unnamed OSM place,viewpoint,35.5646613,-5.3818042,OpenStreetMap
+node_7299250386,TETOUAN,Tetouan,Unnamed OSM place,hotel,35.5626175,-5.3685636,OpenStreetMap
+node_7299934985,TETOUAN,Tetouan,Unnamed OSM place,viewpoint,35.5681325,-5.3718437,OpenStreetMap
+node_7302127685,TETOUAN,Tetouan,Unnamed OSM place,attraction,35.5724125,-5.3722153,OpenStreetMap
+node_7302224187,TETOUAN,Tetouan,Unnamed OSM place,artwork,35.5730077,-5.3747669,OpenStreetMap
+node_7302247986,TETOUAN,Tetouan,Unnamed OSM place,information,35.5725621,-5.3728476,OpenStreetMap
+node_7302279486,TETOUAN,Tetouan,Sidi Ali Bin Massoud al Joua'idi,tomb,35.5727677,-5.3716663,OpenStreetMap
+node_7302293685,TETOUAN,Tetouan,Unnamed OSM place,attraction,35.5728561,-5.3720731,OpenStreetMap
+node_7302371886,TETOUAN,Tetouan,Unnamed OSM place,attraction,35.5716096,-5.3682517,OpenStreetMap
+node_8832065218,TETOUAN,Tetouan,جبل غرغيز الإذاعة,artwork,35.4853464,-5.3614758,OpenStreetMap
+node_8832065619,TETOUAN,Tetouan,Unnamed OSM place,picnic_site,35.4853859,-5.3614153,OpenStreetMap
+node_8832172617,TETOUAN,Tetouan,قمة جبل بوزيتون,artwork,35.4904744,-5.3329514,OpenStreetMap
+node_9741836017,TETOUAN,Tetouan,Oued Martil Viewpoint of Riff Mountains,viewpoint,35.5577416,-5.3698059,OpenStreetMap
+node_9831854017,TETOUAN,Tetouan,Abroedies,hotel,35.6154084,-5.3014172,OpenStreetMap
+node_10197205518,TETOUAN,Tetouan,Hotel Trebol,hotel,35.5689475,-5.3732438,OpenStreetMap
+node_10274558610,TETOUAN,Tetouan,Unnamed OSM place,viewpoint,35.5729867,-5.3675389,OpenStreetMap
+node_11281586788,TETOUAN,Tetouan,Unnamed OSM place,information,35.5751573,-5.3720589,OpenStreetMap
+node_11284458257,TETOUAN,Tetouan,Unnamed OSM place,information,35.5730497,-5.3639005,OpenStreetMap
+node_11285018002,TETOUAN,Tetouan,Unnamed OSM place,information,35.5717232,-5.3733201,OpenStreetMap
+node_11285018004,TETOUAN,Tetouan,Unnamed OSM place,information,35.5717252,-5.3731905,OpenStreetMap
+node_11286322791,TETOUAN,Tetouan,Unnamed OSM place,artwork,35.5700662,-5.3690883,OpenStreetMap
+node_11286322792,TETOUAN,Tetouan,Unnamed OSM place,artwork,35.5703163,-5.3686162,OpenStreetMap
+node_11287178454,TETOUAN,Tetouan,Bilbao,hotel,35.5699217,-5.3709803,OpenStreetMap
+node_11291276255,TETOUAN,Tetouan,Ain Zarqa,attraction,35.520034,-5.3412095,OpenStreetMap
+node_11300954888,TETOUAN,Tetouan,Riad Soul of Tetouan,hotel,35.571881,-5.3713057,OpenStreetMap
+node_12522998792,TETOUAN,Tetouan,Sidi Ali al Yousfi,tomb,35.5702731,-5.3650611,OpenStreetMap
+node_12543519201,TETOUAN,Tetouan,Hôtel Africa,hotel,35.570737,-5.3696314,OpenStreetMap
+node_12612928757,TETOUAN,Tetouan,Riad Darna,hotel,35.5692318,-5.3652197,OpenStreetMap
+node_13190098601,TETOUAN,Tetouan,Dar El Oddi,museum,35.5706879,-5.3660941,OpenStreetMap
+node_13401950809,TETOUAN,Tetouan,Los Matadores Graffiti,artwork,35.5765208,-5.380231,OpenStreetMap
+node_13688437991,TETOUAN,Tetouan,Unnamed OSM place,monument,35.5712245,-5.3761015,OpenStreetMap
+node_13690671026,TETOUAN,Tetouan,Riad Al Borj,hotel,35.5686612,-5.3654492,OpenStreetMap
+node_13702744819,TETOUAN,Tetouan,Unnamed OSM place,monument,35.5754059,-5.3720149,OpenStreetMap
+node_13767425403,TETOUAN,Tetouan,اسماعيل بنعياد,hotel,35.520386,-5.340534,OpenStreetMap
+node_13779781505,TETOUAN,Tetouan,Martil Oasis de Lujo,hotel,35.6131016,-5.2867145,OpenStreetMap
+node_13779781506,TETOUAN,Tetouan,Résidence palmera,hotel,35.616084,-5.287691,OpenStreetMap
+node_13779782504,TETOUAN,Tetouan,Résidence Laurena,hotel,35.617885,-5.288857,OpenStreetMap
+node_13788053008,TETOUAN,Tetouan,مشروع تطوان مدينة سهل وادي مرتيل قريبا,hotel,35.584794,-5.302745,OpenStreetMap
+node_13791184901,TETOUAN,Tetouan,فندق مكارم تطوان,hotel,35.567843,-5.408301,OpenStreetMap
+node_13791919708,TETOUAN,Tetouan,Diars Tamouda,hotel,35.568431,-5.412596,OpenStreetMap
+node_13791931005,TETOUAN,Tetouan,فندق پالوما,hotel,35.565005,-5.412149,OpenStreetMap
+node_13791943402,TETOUAN,Tetouan,Casa mima,hotel,35.5729266,-5.36026,OpenStreetMap
+node_13793843105,TETOUAN,Tetouan,NB Appartements,hotel,35.612475,-5.300068,OpenStreetMap
+node_13802274733,TETOUAN,Tetouan,Dar Hanae,guest_house,35.5718282,-5.3662552,OpenStreetMap
+node_13806701424,TETOUAN,Tetouan,Pension Camas,hotel,35.5688633,-5.3683964,OpenStreetMap
+node_13806740952,TETOUAN,Tetouan,Regina,hotel,35.5705265,-5.3722409,OpenStreetMap
+node_13806832850,TETOUAN,Tetouan,Hôtel Sevillana,hotel,35.5691139,-5.3694197,OpenStreetMap
+node_13806833542,TETOUAN,Tetouan,Hôtel Nairobi,hotel,35.5690989,-5.3702232,OpenStreetMap
+node_13821121203,TETOUAN,Tetouan,Sakina martil,hotel,35.616876,-5.291179,OpenStreetMap
+node_13825491801,TETOUAN,Tetouan,فندق پالوما,hotel,35.565025,-5.41215,OpenStreetMap
+node_13830695303,TETOUAN,Tetouan,إقامة ناردينا كولدن,hotel,35.625976,-5.329873,OpenStreetMap
+node_13830695402,TETOUAN,Tetouan,Hôtel Mandy,hotel,35.628036,-5.338149,OpenStreetMap
+way_150999532,TETOUAN,Tetouan,Unnamed OSM place,museum,35.5664416,-5.3669618,OpenStreetMap
+way_151003624,TETOUAN,Tetouan,Royal Palace - القصر الملكي,castle,35.5709422,-5.3682214,OpenStreetMap
+way_242936014,TETOUAN,Tetouan,La Paloma,hotel,35.5650179,-5.4120129,OpenStreetMap
+way_266418574,TETOUAN,Tetouan,Tétouan,archaeological_site,35.5590407,-5.4107157,OpenStreetMap
+way_469939824,TETOUAN,Tetouan,Antiguos Cuarteles Gómez Jordana,barracks,35.5685413,-5.3704179,OpenStreetMap
+way_575107799,TETOUAN,Tetouan,Hostelling International Youth Hostel,hostel,35.5898325,-5.3216286,OpenStreetMap
+way_575111650,TETOUAN,Tetouan,Casa Medina Sanaa,guest_house,35.5710348,-5.3654332,OpenStreetMap
+way_575146166,TETOUAN,Tetouan,Sidi Saidi Mausoleum,tomb,35.5729977,-5.3638271,OpenStreetMap
+way_583391074,TETOUAN,Tetouan,Hotel Prestige,hotel,35.5659882,-5.3822703,OpenStreetMap
+way_758439834,TETOUAN,Tetouan,Sidi Ali Baraka,tomb,35.5732484,-5.3681439,OpenStreetMap
+way_758439835,TETOUAN,Tetouan,Unnamed OSM place,tomb,35.575435,-5.3681387,OpenStreetMap
+way_758439836,TETOUAN,Tetouan,Unnamed OSM place,tomb,35.5748324,-5.3682814,OpenStreetMap
+way_758439837,TETOUAN,Tetouan,Unnamed OSM place,tomb,35.5744015,-5.3698109,OpenStreetMap
+way_758442647,TETOUAN,Tetouan,Unnamed OSM place,tomb,35.575644,-5.3696332,OpenStreetMap
+way_758442648,TETOUAN,Tetouan,Unnamed OSM place,tomb,35.5758475,-5.3687375,OpenStreetMap
+way_758442649,TETOUAN,Tetouan,Sidi Ben Marzuk,tomb,35.5722808,-5.3679547,OpenStreetMap
+way_758442650,TETOUAN,Tetouan,"Zawiat Naseria, Sidi Bohammed Ben Nasar El-Dari",tomb,35.572123,-5.3679022,OpenStreetMap
+way_758442651,TETOUAN,Tetouan,Unnamed OSM place,tomb,35.5717587,-5.370957,OpenStreetMap
+way_1169295049,TETOUAN,Tetouan,Centro de Arte Moderno de Tetuan CAMT,museum,35.5663355,-5.3669548,OpenStreetMap
+way_1352040694,TETOUAN,Tetouan,Unnamed OSM place,tomb,35.5745193,-5.3687343,OpenStreetMap
+way_1353129854,TETOUAN,Tetouan,Sidi bin Kiran,tomb,35.5778408,-5.3640468,OpenStreetMap
+way_1497418686,TETOUAN,Tetouan,Unnamed OSM place,house,35.5719604,-5.3658832,OpenStreetMap
+way_1497418689,TETOUAN,Tetouan,Unnamed OSM place,house,35.5723194,-5.3661869,OpenStreetMap
+way_1497418690,TETOUAN,Tetouan,Unnamed OSM place,house,35.5721874,-5.3671385,OpenStreetMap
+way_1497418701,TETOUAN,Tetouan,Casa Aragon,house,35.5728645,-5.3674864,OpenStreetMap
+way_1497418706,TETOUAN,Tetouan,Casa García,house,35.5727715,-5.3662491,OpenStreetMap
+way_1497418715,TETOUAN,Tetouan,Unnamed OSM place,house,35.5726393,-5.3656382,OpenStreetMap
+way_1497793707,TETOUAN,Tetouan,Unnamed OSM place,house,35.5709662,-5.3644194,OpenStreetMap
+way_1497793711,TETOUAN,Tetouan,Unnamed OSM place,house,35.5707693,-5.3647506,OpenStreetMap
+way_1497793712,TETOUAN,Tetouan,Unnamed OSM place,house,35.570862,-5.3650906,OpenStreetMap
+way_1497793713,TETOUAN,Tetouan,Unnamed OSM place,house,35.5710461,-5.3656331,OpenStreetMap
+way_1497793717,TETOUAN,Tetouan,Unnamed OSM place,house,35.5716497,-5.3644895,OpenStreetMap
+way_1497793735,TETOUAN,Tetouan,Unnamed OSM place,house,35.5716539,-5.3659663,OpenStreetMap
+way_1498172905,TETOUAN,Tetouan,Unnamed OSM place,house,35.57188,-5.3683283,OpenStreetMap
+way_1498172906,TETOUAN,Tetouan,Unnamed OSM place,house,35.5718787,-5.3684443,OpenStreetMap
+way_1498172907,TETOUAN,Tetouan,Unnamed OSM place,house,35.5718279,-5.3685383,OpenStreetMap
+way_1498172908,TETOUAN,Tetouan,Unnamed OSM place,house,35.5717717,-5.3686697,OpenStreetMap
+way_1498172909,TETOUAN,Tetouan,Unnamed OSM place,house,35.5716316,-5.3685418,OpenStreetMap
+way_1498172910,TETOUAN,Tetouan,Unnamed OSM place,house,35.5715874,-5.3686472,OpenStreetMap
+way_1498172920,TETOUAN,Tetouan,Unnamed OSM place,house,35.5710799,-5.3669668,OpenStreetMap
+way_1498225560,TETOUAN,Tetouan,Unnamed OSM place,house,35.5715067,-5.3694881,OpenStreetMap
+way_1498225566,TETOUAN,Tetouan,Unnamed OSM place,house,35.5721947,-5.3722531,OpenStreetMap
+way_1551603496,TETOUAN,Tetouan,Unnamed OSM place,viewpoint,35.583641,-5.3761488,OpenStreetMap
+way_1551603497,TETOUAN,Tetouan,Unnamed OSM place,viewpoint,35.5818882,-5.3759701,OpenStreetMap
+node_1357564957,EL_JADIDA,El Jadida,Hotel Le Palais Andalous,hotel,33.2516714,-8.5097191,OpenStreetMap
+node_1581744104,EL_JADIDA,El Jadida,Unnamed OSM place,viewpoint,33.2567938,-8.4953574,OpenStreetMap
+node_1680291811,EL_JADIDA,El Jadida,Riad La VIlla & SPA,guest_house,33.2589196,-8.5059665,OpenStreetMap
+node_2429660011,EL_JADIDA,El Jadida,Pullman Mazagan Royal Golf & Spa Hotel El Jadida,hotel,33.25934,-8.4229495,OpenStreetMap
+node_3062681312,EL_JADIDA,El Jadida,Riad Soleil D'Orient,guest_house,33.2567576,-8.5092751,OpenStreetMap
+node_4103134381,EL_JADIDA,El Jadida,Hôtel La Place,hotel,33.2513354,-8.5035402,OpenStreetMap
+node_4428785193,EL_JADIDA,El Jadida,Hotel El Jadida فندق الجديدة,hotel,33.2549349,-8.5056874,OpenStreetMap
+node_4565745047,EL_JADIDA,El Jadida,Riad La Maison des Épices à El Jadida,guest_house,33.2534475,-8.5051557,OpenStreetMap
+node_4594384399,EL_JADIDA,El Jadida,Jawad,attraction,33.2526478,-8.5125358,OpenStreetMap
+node_4937352221,EL_JADIDA,El Jadida,Hôtel Bordeaux,hotel,33.2539559,-8.5053543,OpenStreetMap
+node_5514939024,EL_JADIDA,El Jadida,Bastion de l'Anges,viewpoint,33.2559138,-8.5003963,OpenStreetMap
+node_5514939025,EL_JADIDA,El Jadida,Unnamed OSM place,viewpoint,33.2554282,-8.503273,OpenStreetMap
+node_5514939027,EL_JADIDA,El Jadida,Unnamed OSM place,viewpoint,33.2583608,-8.5013698,OpenStreetMap
+node_5514939028,EL_JADIDA,El Jadida,Unnamed OSM place,viewpoint,33.2571035,-8.5045903,OpenStreetMap
+node_5613170517,EL_JADIDA,El Jadida,B&B Dar El Jadida,guest_house,33.2574832,-8.5022245,OpenStreetMap
+node_5830942885,EL_JADIDA,El Jadida,Burn out,guest_house,33.2539013,-8.5127491,OpenStreetMap
+node_5980836143,EL_JADIDA,El Jadida,Maison D'Hôtes Cité Portugaise,hotel,33.2561339,-8.5020073,OpenStreetMap
+node_6045110104,EL_JADIDA,El Jadida,Bab El Mellah (1925),city_gate,33.2560168,-8.5035198,OpenStreetMap
+node_6224994986,EL_JADIDA,El Jadida,Unnamed OSM place,guest_house,33.2306602,-8.5292669,OpenStreetMap
+node_6431526288,EL_JADIDA,El Jadida,Unnamed OSM place,hotel,33.2540048,-8.5082318,OpenStreetMap
+node_7098821585,EL_JADIDA,El Jadida,Citerne Portugaise,attraction,33.2565611,-8.5024821,OpenStreetMap
+node_11390745557,EL_JADIDA,El Jadida,Cadran Solaire,artwork,33.2542641,-8.5019971,OpenStreetMap
+node_11394274212,EL_JADIDA,El Jadida,Le Cheval,artwork,33.244272,-8.4661231,OpenStreetMap
+node_11398909853,EL_JADIDA,El Jadida,Unnamed OSM place,viewpoint,33.2477694,-8.4954417,OpenStreetMap
+node_11398909854,EL_JADIDA,El Jadida,Unnamed OSM place,viewpoint,33.2479758,-8.4958011,OpenStreetMap
+node_11403481059,EL_JADIDA,El Jadida,Big Foot,artwork,33.2480928,-8.4966905,OpenStreetMap
+node_11403481060,EL_JADIDA,El Jadida,Mohammed V,artwork,33.2478146,-8.4964455,OpenStreetMap
+node_11403481061,EL_JADIDA,El Jadida,La Femme,artwork,33.2478311,-8.4965939,OpenStreetMap
+node_11491738942,EL_JADIDA,El Jadida,Infos Tourisme El Jadida,information,33.2447816,-8.4951361,OpenStreetMap
+node_11492108870,EL_JADIDA,El Jadida,Unnamed OSM place,artwork,33.2420495,-8.4982018,OpenStreetMap
+node_11635454203,EL_JADIDA,El Jadida,Sidi El Baïne,tomb,33.2122465,-8.5144687,OpenStreetMap
+node_11768619209,EL_JADIDA,El Jadida,Bab Bastion de l'Anges,city_gate,33.2561172,-8.5005932,OpenStreetMap
+node_11768619227,EL_JADIDA,El Jadida,Unnamed OSM place,cannon,33.2561427,-8.5004855,OpenStreetMap
+node_11768619228,EL_JADIDA,El Jadida,Unnamed OSM place,cannon,33.2561072,-8.5004511,OpenStreetMap
+node_11768619229,EL_JADIDA,El Jadida,Unnamed OSM place,cannon,33.2560687,-8.5004117,OpenStreetMap
+node_11768619230,EL_JADIDA,El Jadida,Unnamed OSM place,cannon,33.2560108,-8.5003616,OpenStreetMap
+node_11768619231,EL_JADIDA,El Jadida,Unnamed OSM place,cannon,33.2559741,-8.5003254,OpenStreetMap
+node_11768619232,EL_JADIDA,El Jadida,Unnamed OSM place,cannon,33.2559315,-8.5003067,OpenStreetMap
+node_11768619233,EL_JADIDA,El Jadida,Unnamed OSM place,cannon,33.2559005,-8.5002919,OpenStreetMap
+node_11768619234,EL_JADIDA,El Jadida,Unnamed OSM place,cannon,33.255881,-8.5003616,OpenStreetMap
+node_11768619235,EL_JADIDA,El Jadida,Unnamed OSM place,cannon,33.2558926,-8.5004457,OpenStreetMap
+node_11768619236,EL_JADIDA,El Jadida,Unnamed OSM place,viewpoint,33.256145,-8.5005199,OpenStreetMap
+node_11768619256,EL_JADIDA,El Jadida,Unnamed OSM place,viewpoint,33.2558489,-8.5006815,OpenStreetMap
+node_11769465509,EL_JADIDA,El Jadida,Unnamed OSM place,city_gate,33.2566273,-8.5013925,OpenStreetMap
+node_11769465516,EL_JADIDA,El Jadida,Bab El Bhar,city_gate,33.2567095,-8.5013589,OpenStreetMap
+node_11771721938,EL_JADIDA,El Jadida,Bab Dar Narzareth,city_gate,33.2564256,-8.5014908,OpenStreetMap
+node_11771730919,EL_JADIDA,El Jadida,Unnamed OSM place,viewpoint,33.2564309,-8.5022215,OpenStreetMap
+node_11771730983,EL_JADIDA,El Jadida,Riad Ksar El Jadida,hotel,33.2560776,-8.5019743,OpenStreetMap
+node_11771731062,EL_JADIDA,El Jadida,Unnamed OSM place,city_gate,33.2560518,-8.5023578,OpenStreetMap
+node_11772770075,EL_JADIDA,El Jadida,Art House,hotel,33.2561551,-8.5030016,OpenStreetMap
+node_11772770229,EL_JADIDA,El Jadida,Bab Saint-Esprit,city_gate,33.2558272,-8.5033696,OpenStreetMap
+node_11773512720,EL_JADIDA,El Jadida,Arc de la Prison,city_gate,33.2563931,-8.5028836,OpenStreetMap
+node_11773512774,EL_JADIDA,El Jadida,Bab Ribate,city_gate,33.2566903,-8.5030368,OpenStreetMap
+node_11773745365,EL_JADIDA,El Jadida,Bab La Citerne,city_gate,33.2564529,-8.5023759,OpenStreetMap
+node_11773838734,EL_JADIDA,El Jadida,Porta da Terra,city_gate,33.2563762,-8.5037141,OpenStreetMap
+node_11773838738,EL_JADIDA,El Jadida,Porta da Terra,city_gate,33.2563333,-8.5036892,OpenStreetMap
+node_11773891089,EL_JADIDA,El Jadida,Bab Saint-Antoine,city_gate,33.2568975,-8.5041992,OpenStreetMap
+node_11773891133,EL_JADIDA,El Jadida,Porte de Trahison,city_gate,33.2571027,-8.5042275,OpenStreetMap
+node_11773891142,EL_JADIDA,El Jadida,Unnamed OSM place,viewpoint,33.257181,-8.5043163,OpenStreetMap
+node_11773902565,EL_JADIDA,El Jadida,Bab Poço,city_gate,33.2570333,-8.5040741,OpenStreetMap
+node_11774285413,EL_JADIDA,El Jadida,Unnamed OSM place,city_gate,33.2572668,-8.5030404,OpenStreetMap
+node_11774285416,EL_JADIDA,El Jadida,Bab Des Boeufs,city_gate,33.2573955,-8.5030774,OpenStreetMap
+node_11774367764,EL_JADIDA,El Jadida,Unnamed OSM place,viewpoint,33.2569528,-8.5019308,OpenStreetMap
+node_11774398250,EL_JADIDA,El Jadida,Bab Couraça,city_gate,33.2567482,-8.5009818,OpenStreetMap
+node_11774398252,EL_JADIDA,El Jadida,Unnamed OSM place,viewpoint,33.2567109,-8.5009764,OpenStreetMap
+node_11774398254,EL_JADIDA,El Jadida,Bab La Ribeira,city_gate,33.2568627,-8.5011129,OpenStreetMap
+node_11774398255,EL_JADIDA,El Jadida,Porta Secreta (Poterne),city_gate,33.2567715,-8.5010707,OpenStreetMap
+node_11775370137,EL_JADIDA,El Jadida,Unnamed OSM place,city_gate,33.2568108,-8.5012698,OpenStreetMap
+node_11775613303,EL_JADIDA,El Jadida,Bab Qobbat Lkhiyattine,city_gate,33.2581236,-8.5015064,OpenStreetMap
+node_11775613314,EL_JADIDA,El Jadida,Unnamed OSM place,viewpoint,33.2581972,-8.5017346,OpenStreetMap
+node_11775613322,EL_JADIDA,El Jadida,Bab Saint-Sébastien,city_gate,33.2581864,-8.5014985,OpenStreetMap
+node_11777197463,EL_JADIDA,El Jadida,Ribate Lamjahdines,castle,33.2413104,-8.4308966,OpenStreetMap
+node_11777224241,EL_JADIDA,El Jadida,Unnamed OSM place,city_gate,33.1766809,-8.5099975,OpenStreetMap
+node_11777224242,EL_JADIDA,El Jadida,Fahs Ed Dwib,castle,33.1766656,-8.510002,OpenStreetMap
+node_11777228371,EL_JADIDA,El Jadida,Bab Jdida,city_gate,33.2018957,-8.5863627,OpenStreetMap
+node_11777228413,EL_JADIDA,El Jadida,Bab El Bhar,city_gate,33.1984573,-8.5897464,OpenStreetMap
+node_11778640857,EL_JADIDA,El Jadida,Bab El Qabli,city_gate,33.1949854,-8.5839644,OpenStreetMap
+node_11778683362,EL_JADIDA,El Jadida,Unnamed OSM place,city_gate,33.1997474,-8.5863945,OpenStreetMap
+node_11781463588,EL_JADIDA,El Jadida,Tit Ribat,archaeological_site,33.1950547,-8.587473,OpenStreetMap
+node_11805205168,EL_JADIDA,El Jadida,Unnamed OSM place,yes,33.2512441,-8.505998,OpenStreetMap
+node_11811726760,EL_JADIDA,El Jadida,Poterne,yes,33.2558879,-8.5006828,OpenStreetMap
+node_11811980164,EL_JADIDA,El Jadida,Bab Derb Lhajjar,yes,33.2562354,-8.5046338,OpenStreetMap
+node_11812007625,EL_JADIDA,El Jadida,Bab Kissariat Tazi,yes,33.2557012,-8.5047121,OpenStreetMap
+node_11812994957,EL_JADIDA,El Jadida,Nes Qaws,city_gate,33.2540146,-8.5043649,OpenStreetMap
+node_11889263352,EL_JADIDA,El Jadida,Al Kaws,yes,33.2537087,-8.5058391,OpenStreetMap
+node_12118692837,EL_JADIDA,El Jadida,Unnamed OSM place,artwork,33.2476232,-8.4967623,OpenStreetMap
+node_12118692945,EL_JADIDA,El Jadida,Unnamed OSM place,artwork,33.2480692,-8.4964793,OpenStreetMap
+node_12118692946,EL_JADIDA,El Jadida,Unnamed OSM place,artwork,33.2473245,-8.4964436,OpenStreetMap
+node_12118692947,EL_JADIDA,El Jadida,Unnamed OSM place,artwork,33.2480745,-8.4970292,OpenStreetMap
+node_12118754723,EL_JADIDA,El Jadida,Unnamed OSM place,artwork,33.2440989,-8.4874589,OpenStreetMap
+node_12128609229,EL_JADIDA,El Jadida,Sidi Abd Er Rahmane,tomb,33.2321663,-8.4680047,OpenStreetMap
+node_12132983057,EL_JADIDA,El Jadida,Oceana Mazagan,hotel,33.2437949,-8.4833002,OpenStreetMap
+node_12142292285,EL_JADIDA,El Jadida,Tayana,viewpoint,33.2543298,-8.5074988,OpenStreetMap
+node_12144935643,EL_JADIDA,El Jadida,Hôtel Suisse,hotel,33.2538331,-8.5081889,OpenStreetMap
+node_12162535909,EL_JADIDA,El Jadida,Zephyr Mazagan,hotel,33.2542044,-8.4368547,OpenStreetMap
+node_12162535910,EL_JADIDA,El Jadida,Centre d'Estivage FM6,hotel,33.2536497,-8.4378954,OpenStreetMap
+node_12164115476,EL_JADIDA,El Jadida,Unnamed OSM place,viewpoint,33.2593958,-8.4255271,OpenStreetMap
+node_12164412868,EL_JADIDA,El Jadida,Unnamed OSM place,picnic_site,33.2669808,-8.4113275,OpenStreetMap
+node_12164412869,EL_JADIDA,El Jadida,Unnamed OSM place,picnic_site,33.2673172,-8.4116225,OpenStreetMap
+node_12164412870,EL_JADIDA,El Jadida,Unnamed OSM place,picnic_site,33.2674024,-8.4113096,OpenStreetMap
+node_12164412871,EL_JADIDA,El Jadida,Unnamed OSM place,picnic_site,33.2672245,-8.4106659,OpenStreetMap
+node_12164412872,EL_JADIDA,El Jadida,Unnamed OSM place,picnic_site,33.2672036,-8.4110915,OpenStreetMap
+node_12164412873,EL_JADIDA,El Jadida,Unnamed OSM place,picnic_site,33.2664882,-8.4110521,OpenStreetMap
+node_12164412874,EL_JADIDA,El Jadida,Unnamed OSM place,picnic_site,33.2661884,-8.4106963,OpenStreetMap
+node_12164412875,EL_JADIDA,El Jadida,Unnamed OSM place,picnic_site,33.2664022,-8.4100973,OpenStreetMap
+node_12164413084,EL_JADIDA,El Jadida,Unnamed OSM place,picnic_site,33.2710115,-8.4031539,OpenStreetMap
+node_12164413085,EL_JADIDA,El Jadida,Unnamed OSM place,picnic_site,33.2712777,-8.4038781,OpenStreetMap
+node_12164413086,EL_JADIDA,El Jadida,Unnamed OSM place,picnic_site,33.2707424,-8.4029572,OpenStreetMap
+node_12164413087,EL_JADIDA,El Jadida,Unnamed OSM place,picnic_site,33.2705107,-8.402993,OpenStreetMap
+node_12164413088,EL_JADIDA,El Jadida,Unnamed OSM place,picnic_site,33.2706871,-8.4026729,OpenStreetMap
+node_12164413717,EL_JADIDA,El Jadida,Unnamed OSM place,picnic_site,33.2743417,-8.3980636,OpenStreetMap
+node_12164413718,EL_JADIDA,El Jadida,Unnamed OSM place,picnic_site,33.2741556,-8.3978687,OpenStreetMap
+node_12164413719,EL_JADIDA,El Jadida,Unnamed OSM place,picnic_site,33.2738753,-8.3980448,OpenStreetMap
+node_12164413720,EL_JADIDA,El Jadida,Unnamed OSM place,picnic_site,33.2738282,-8.3985607,OpenStreetMap
+node_12164413721,EL_JADIDA,El Jadida,Unnamed OSM place,picnic_site,33.2738372,-8.3983416,OpenStreetMap
+node_12164413722,EL_JADIDA,El Jadida,Unnamed OSM place,picnic_site,33.2737699,-8.3978687,OpenStreetMap
+node_12164413723,EL_JADIDA,El Jadida,Unnamed OSM place,picnic_site,33.27456,-8.3980564,OpenStreetMap
+node_12164413724,EL_JADIDA,El Jadida,Unnamed OSM place,picnic_site,33.2747357,-8.3984793,OpenStreetMap
+node_12164413725,EL_JADIDA,El Jadida,Unnamed OSM place,picnic_site,33.2746153,-8.3985348,OpenStreetMap
+node_12165850076,EL_JADIDA,El Jadida,Bab Golf Royal,yes,33.2559655,-8.4151616,OpenStreetMap
+node_12167508581,EL_JADIDA,El Jadida,Bab Golf Royal,yes,33.2559436,-8.4152015,OpenStreetMap
+node_12244395614,EL_JADIDA,El Jadida,Dar Ettaki Workation Riad Cité Portugaise Mazagan,guest_house,33.2570726,-8.5020647,OpenStreetMap
+node_12309589499,EL_JADIDA,El Jadida,Unnamed OSM place,yes,33.2625962,-8.5092239,OpenStreetMap
+node_13184120126,EL_JADIDA,El Jadida,Wizone Mazagan,hotel,33.2578885,-8.4231587,OpenStreetMap
+node_13773572301,EL_JADIDA,El Jadida,Hôtel Aboulanwar,hotel,33.2421717,-8.5130568,OpenStreetMap
+node_14339415685,EL_JADIDA,El Jadida,Unnamed OSM place,viewpoint,33.2398329,-8.4966172,OpenStreetMap
+node_14339553669,EL_JADIDA,El Jadida,Mia Mazagan,hotel,33.2444706,-8.4892999,OpenStreetMap
+node_14339553675,EL_JADIDA,El Jadida,Ibis,hotel,33.2449412,-8.4903975,OpenStreetMap
+node_14339553676,EL_JADIDA,El Jadida,Pyramides,hotel,33.2436061,-8.4888586,OpenStreetMap
+way_128034984,EL_JADIDA,El Jadida,Ville portugaise de Mazagan مدينة مازاكان البرتغالية,castle,33.2568895,-8.502479,OpenStreetMap
+way_196935857,EL_JADIDA,El Jadida,Dar Al Manar,guest_house,33.2438916,-8.436638,OpenStreetMap
+way_320782224,EL_JADIDA,El Jadida,Club Vacance Sodep Marsa Maroc,chalet,33.2435302,-8.4791978,OpenStreetMap
+way_320825215,EL_JADIDA,El Jadida,Camping International,camp_site,33.2404707,-8.487534,OpenStreetMap
+way_320825217,EL_JADIDA,El Jadida,Club de l'Ormvad,chalet,33.2430049,-8.4866506,OpenStreetMap
+way_320833364,EL_JADIDA,El Jadida,Centre Estival FAR,chalet,33.2434107,-8.4908114,OpenStreetMap
+way_320839657,EL_JADIDA,El Jadida,Ragazzi,hotel,33.2435419,-8.4963274,OpenStreetMap
+way_322205090,EL_JADIDA,El Jadida,Le Palais Andalous,hotel,33.2516792,-8.5097204,OpenStreetMap
+way_528193161,EL_JADIDA,El Jadida,L'Iglesia,hotel,33.2562652,-8.5012348,OpenStreetMap
+way_642015116,EL_JADIDA,El Jadida,Unnamed OSM place,citywalls,33.2568895,-8.502479,OpenStreetMap
+way_756080916,EL_JADIDA,El Jadida,Sidi Bouzid,tomb,33.219282,-8.5609312,OpenStreetMap
+way_757409118,EL_JADIDA,El Jadida,Unnamed OSM place,tomb,33.26063,-8.5037099,OpenStreetMap
+way_797692415,EL_JADIDA,El Jadida,Sidi Ali,tomb,33.1928478,-8.567289,OpenStreetMap
+way_1228460047,EL_JADIDA,El Jadida,Hotel Amwaj,hotel,33.2439817,-8.4787844,OpenStreetMap
+way_1228511373,EL_JADIDA,El Jadida,Del Mar Hotel,hotel,33.2436998,-8.4833209,OpenStreetMap
+way_1228537397,EL_JADIDA,El Jadida,Peace Camps,camp_site,33.2424776,-8.4940962,OpenStreetMap
+way_1228537408,EL_JADIDA,El Jadida,Hotel Yahya,hotel,33.2425336,-8.4964888,OpenStreetMap
+way_1228959939,EL_JADIDA,El Jadida,Villa Amira,hotel,33.233306,-8.5000263,OpenStreetMap
+way_1229015463,EL_JADIDA,El Jadida,Hotel El Morabitine,hotel,33.2443623,-8.4952286,OpenStreetMap
+way_1229154216,EL_JADIDA,El Jadida,Unnamed OSM place,viewpoint,33.2474475,-8.4948775,OpenStreetMap
+way_1229175426,EL_JADIDA,El Jadida,Titanic Al Haouzia,wreck,33.2531696,-8.4523979,OpenStreetMap
+way_1229705021,EL_JADIDA,El Jadida,Unnamed OSM place,city_gate,33.2483926,-8.4976922,OpenStreetMap
+way_1229707000,EL_JADIDA,El Jadida,Musée de la Résistance,museum,33.2515834,-8.501024,OpenStreetMap
+way_1237272074,EL_JADIDA,El Jadida,Al Khansaa,hotel,33.2449208,-8.4979461,OpenStreetMap
+way_1237508431,EL_JADIDA,El Jadida,Centre Ville,hotel,33.2482845,-8.4984573,OpenStreetMap
+way_1237553300,EL_JADIDA,El Jadida,Dar El Breija,hotel,33.2487715,-8.4995141,OpenStreetMap
+way_1237816193,EL_JADIDA,El Jadida,Unnamed OSM place,ruins,33.2476414,-8.5013067,OpenStreetMap
+way_1238128174,EL_JADIDA,El Jadida,Hotel Royal,hotel,33.2486984,-8.5016173,OpenStreetMap
+way_1238153918,EL_JADIDA,El Jadida,Art Suites El Jadida,hotel,33.25067,-8.5026803,OpenStreetMap
+way_1238294356,EL_JADIDA,El Jadida,PalmTree,hotel,33.2422306,-8.49036,OpenStreetMap
+way_1238838600,EL_JADIDA,El Jadida,Hotel Cristour,hotel,33.2515907,-8.5029521,OpenStreetMap
+way_1238856666,EL_JADIDA,El Jadida,Hotel France ( Ex Atlantis ),hotel,33.2529548,-8.5024774,OpenStreetMap
+way_1238856667,EL_JADIDA,El Jadida,Hotel Maghreb,hotel,33.2531458,-8.5025822,OpenStreetMap
+way_1238856671,EL_JADIDA,El Jadida,Immeuble Cohen,yes,33.2533181,-8.5028432,OpenStreetMap
+way_1238900542,EL_JADIDA,El Jadida,Dar Dariba,yes,33.2533,-8.5037552,OpenStreetMap
+way_1239599718,EL_JADIDA,El Jadida,Hotel Verdi,hotel,33.2463164,-8.5062374,OpenStreetMap
+way_1239651945,EL_JADIDA,El Jadida,Palais du Gouverneur,castle,33.2479131,-8.5048175,OpenStreetMap
+way_1240262059,EL_JADIDA,El Jadida,Unnamed OSM place,building,33.2503811,-8.5034622,OpenStreetMap
+way_1267180376,EL_JADIDA,El Jadida,Unnamed OSM place,city_gate,33.2563901,-8.5014787,OpenStreetMap
+way_1267462564,EL_JADIDA,El Jadida,La Cité Portugaise,hotel,33.2561532,-8.501965,OpenStreetMap
+way_1267462565,EL_JADIDA,El Jadida,Riad Ksar El Jadida,hotel,33.2560974,-8.5019212,OpenStreetMap
+way_1267594923,EL_JADIDA,El Jadida,Marabout Sid Albattach,tomb,33.2559082,-8.502954,OpenStreetMap
+way_1267677361,EL_JADIDA,El Jadida,Galerie Chaïbia Tallal,museum,33.2567365,-8.5024574,OpenStreetMap
+way_1267677362,EL_JADIDA,El Jadida,Cadeia,building,33.2568046,-8.5028347,OpenStreetMap
+way_1267677363,EL_JADIDA,El Jadida,Cellier,building,33.2568635,-8.5026819,OpenStreetMap
+way_1267677367,EL_JADIDA,El Jadida,Borj Rebate,heritage,33.2567178,-8.5029387,OpenStreetMap
+way_1267677368,EL_JADIDA,El Jadida,Galerie Abdelkebir Khatibi,museum,33.2564244,-8.5025633,OpenStreetMap
+way_1267677369,EL_JADIDA,El Jadida,La Citadelle de Mazagan,castle,33.2566362,-8.5026244,OpenStreetMap
+way_1267679454,EL_JADIDA,El Jadida,Dar Yasmina,hotel,33.2564292,-8.5033501,OpenStreetMap
+way_1267679455,EL_JADIDA,El Jadida,Palais du Gouverneur,castle,33.256359,-8.5034018,OpenStreetMap
+way_1267679456,EL_JADIDA,El Jadida,Unnamed OSM place,building,33.2565115,-8.503509,OpenStreetMap
+way_1267721218,EL_JADIDA,El Jadida,Unnamed OSM place,building,33.2564663,-8.5036858,OpenStreetMap
+way_1267721219,EL_JADIDA,El Jadida,Unnamed OSM place,building,33.2564703,-8.5037766,OpenStreetMap
+way_1267721220,EL_JADIDA,El Jadida,Unnamed OSM place,building,33.2565527,-8.5037726,OpenStreetMap
+way_1267721221,EL_JADIDA,El Jadida,Unnamed OSM place,building,33.2565794,-8.5038675,OpenStreetMap
+way_1267721222,EL_JADIDA,El Jadida,Unnamed OSM place,building,33.2565766,-8.5038161,OpenStreetMap
+way_1267721223,EL_JADIDA,El Jadida,Unnamed OSM place,building,33.2563531,-8.5036784,OpenStreetMap
+way_1267721232,EL_JADIDA,El Jadida,Unnamed OSM place,building,33.2567912,-8.5040734,OpenStreetMap
+way_1267721233,EL_JADIDA,El Jadida,Unnamed OSM place,building,33.2568502,-8.5041221,OpenStreetMap
+way_1267721234,EL_JADIDA,El Jadida,Unnamed OSM place,building,33.2568508,-8.5040325,OpenStreetMap
+way_1267741645,EL_JADIDA,El Jadida,Dar Fatima,hotel,33.2569824,-8.503513,OpenStreetMap
+way_1267780551,EL_JADIDA,El Jadida,Dar Statia,hotel,33.2569986,-8.5024068,OpenStreetMap
+way_1267924124,EL_JADIDA,El Jadida,B&B Dar El Jadida,hotel,33.2574792,-8.5022164,OpenStreetMap
+way_1267924143,EL_JADIDA,El Jadida,Art Riad,hotel,33.2575547,-8.5018114,OpenStreetMap
+way_1267924154,EL_JADIDA,El Jadida,A Casa Da Maré,hotel,33.2577165,-8.5014859,OpenStreetMap
+way_1268037947,EL_JADIDA,El Jadida,Fahs Lamjahdines,archaeological_site,33.2413351,-8.4312002,OpenStreetMap
+way_1268040639,EL_JADIDA,El Jadida,Fahs Ed Dwib,archaeological_site,33.1766667,-8.51,OpenStreetMap
+way_1268194678,EL_JADIDA,El Jadida,Qoubba de Moulay Ismaeil,tomb,33.1998149,-8.5864959,OpenStreetMap
+way_1268194686,EL_JADIDA,El Jadida,Tombeau de Moulay Abdellah,tomb,33.1977669,-8.5887619,OpenStreetMap
+way_1268229146,EL_JADIDA,El Jadida,Qoubba Sidi Jaafar,tomb,33.1977272,-8.589123,OpenStreetMap
+way_1268229147,EL_JADIDA,El Jadida,Moulay Abdallah Amghar,tomb,33.1977386,-8.5892651,OpenStreetMap
+way_1268244888,EL_JADIDA,El Jadida,T19 Bab El Qabli,castle,33.1950797,-8.5838913,OpenStreetMap
+way_1271723156,EL_JADIDA,El Jadida,Sidi Daoui,tomb,33.2603459,-8.5032436,OpenStreetMap
+way_1272016559,EL_JADIDA,El Jadida,Riad Le Mazagao,hotel,33.2562886,-8.5045917,OpenStreetMap
+way_1272034832,EL_JADIDA,El Jadida,Hotel En Ruine,hotel,33.2545235,-8.5046121,OpenStreetMap
+way_1272129739,EL_JADIDA,El Jadida,Maison des Epices,hotel,33.2534837,-8.5052648,OpenStreetMap
+way_1272129759,EL_JADIDA,El Jadida,Hotel Bordeaux,hotel,33.2539328,-8.5053416,OpenStreetMap
+way_1272129809,EL_JADIDA,El Jadida,Hotel De Nice,hotel,33.2545206,-8.5049173,OpenStreetMap
+way_1272396574,EL_JADIDA,El Jadida,Hotel El Jadida,hotel,33.2549224,-8.5056638,OpenStreetMap
+way_1280909576,EL_JADIDA,El Jadida,Dar Edaw Lakdim,castle,33.2539925,-8.506522,OpenStreetMap
+way_1291792906,EL_JADIDA,El Jadida,Hotel de La Place,hotel,33.2512971,-8.5035112,OpenStreetMap
+way_1296439725,EL_JADIDA,El Jadida,Unnamed OSM place,city_gate,33.245027,-8.5133435,OpenStreetMap
+way_1296439739,EL_JADIDA,El Jadida,Unnamed OSM place,city_gate,33.2446355,-8.5133332,OpenStreetMap
+way_1296618432,EL_JADIDA,El Jadida,Foundouk El Bacha,hotel,33.2536748,-8.5095868,OpenStreetMap
+way_1308880321,EL_JADIDA,El Jadida,Hotel Jahwara El Jadida,hotel,33.2429225,-8.4784871,OpenStreetMap
+way_1310746354,EL_JADIDA,El Jadida,Unnamed OSM place,hotel,33.2453682,-8.4581574,OpenStreetMap
+way_1313537212,EL_JADIDA,El Jadida,Unnamed OSM place,city_gate,33.2282141,-8.487073,OpenStreetMap
+way_1314051100,EL_JADIDA,El Jadida,Unnamed OSM place,archaeological_site,33.2414562,-8.4312965,OpenStreetMap
+way_1314051101,EL_JADIDA,El Jadida,Unnamed OSM place,archaeological_site,33.2414214,-8.4306961,OpenStreetMap
+way_1314051102,EL_JADIDA,El Jadida,Unnamed OSM place,archaeological_site,33.2408406,-8.4314443,OpenStreetMap
+way_1314245912,EL_JADIDA,El Jadida,Forêt Haouzia,picnic_site,33.2669522,-8.4108957,OpenStreetMap
+way_1330421967,EL_JADIDA,El Jadida,Château Rouge,castle,33.2627365,-8.5095059,OpenStreetMap
+way_1334350701,EL_JADIDA,El Jadida,Unnamed OSM place,artwork,33.2455602,-8.5065054,OpenStreetMap
+way_1334848834,EL_JADIDA,El Jadida,Unnamed OSM place,building,33.2530755,-8.5095136,OpenStreetMap
+way_1353196062,EL_JADIDA,El Jadida,Sidi Bouafi,tomb,33.250543,-8.5162179,OpenStreetMap
+node_1345857521,SAFI,Safi,boussenta,information,32.305225,-9.2306836,OpenStreetMap
+node_1354003926,SAFI,Safi,ben moussa,information,32.2929955,-9.2221968,OpenStreetMap
+node_1363063180,SAFI,Safi,Tajine,attraction,32.2948733,-9.2339044,OpenStreetMap
+node_1366773031,SAFI,Safi,Bab Agrou ( Porte de Agrou) باب آكرو,monument,32.2985878,-9.2381703,OpenStreetMap
+node_1366796881,SAFI,Safi,abda,hotel,32.2866377,-9.230962,OpenStreetMap
+node_1371203049,SAFI,Safi,Bab Shaaba باب الشعبة,monument,32.2998243,-9.2398283,OpenStreetMap
+node_1423386281,SAFI,Safi,Majestic,hotel,32.2976709,-9.2431681,OpenStreetMap
+node_1423699317,SAFI,Safi,Bab Alkhadid باب الخديد,monument,32.2975823,-9.2418163,OpenStreetMap
+node_1423699333,SAFI,Safi,باب الجديد,monument,32.2976365,-9.2405489,OpenStreetMap
+node_1424089144,SAFI,Safi,Unnamed OSM place,museum,32.2990033,-9.2423963,OpenStreetMap
+node_1425338662,SAFI,Safi,Bab Almaesara باب المعصرة,monument,32.2988209,-9.2430708,OpenStreetMap
+node_2113552781,SAFI,Safi,Riad Le Cheval Blanc,guest_house,32.29822,-9.2429025,OpenStreetMap
+node_4331765093,SAFI,Safi,Unnamed OSM place,viewpoint,32.3114756,-9.2435739,OpenStreetMap
+node_5253601221,SAFI,Safi,Souk Medina,attraction,32.2986454,-9.2426592,OpenStreetMap
+node_5325785821,SAFI,Safi,Unnamed OSM place,viewpoint,32.3443004,-9.2777184,OpenStreetMap
+node_6960806485,SAFI,Safi,Ali’s Family,attraction,32.2688409,-9.2410503,OpenStreetMap
+node_8910920137,SAFI,Safi,Hotel Riad Asif,hotel,32.2963242,-9.2434586,OpenStreetMap
+node_10571425711,SAFI,Safi,فندق الصويرة,hotel,32.2981488,-9.2431248,OpenStreetMap
+node_12522998771,SAFI,Safi,Lalla Oum Ali,tomb,32.2981251,-9.2429484,OpenStreetMap
+node_13248341901,SAFI,Safi,Unnamed OSM place,hotel,32.2990884,-9.2398307,OpenStreetMap
+node_13690950893,SAFI,Safi,Unnamed OSM place,viewpoint,32.336703,-9.2786409,OpenStreetMap
+node_13690951285,SAFI,Safi,Unnamed OSM place,hotel,32.2982663,-9.2432545,OpenStreetMap
+node_13690966252,SAFI,Safi,Hotel d'Honneur,hotel,32.2985251,-9.2428822,OpenStreetMap
+node_13690981353,SAFI,Safi,Unnamed OSM place,viewpoint,32.3375191,-9.2789902,OpenStreetMap
+node_13690992536,SAFI,Safi,Hotel de Paris,hotel,32.2980441,-9.2430835,OpenStreetMap
+node_13690999390,SAFI,Safi,Unnamed OSM place,viewpoint,32.305973,-9.2255204,OpenStreetMap
+way_119926365,SAFI,Safi,Hôtel Atlantide,hotel,32.2946096,-9.2396795,OpenStreetMap
+way_119926371,SAFI,Safi,Golden Tulip Farah Safi,hotel,32.2955745,-9.2389402,OpenStreetMap
+way_119926373,SAFI,Safi,Cité des Arts مديمة الفنون,gallery,32.2966232,-9.2370939,OpenStreetMap
+way_119935028,SAFI,Safi,assif,hotel,32.2940003,-9.2330517,OpenStreetMap
+way_119936624,SAFI,Safi,les mimousas (Safi ),hotel,32.2913733,-9.2333227,OpenStreetMap
+way_120026678,SAFI,Safi,Camp International de Safi Amun,camp_site,32.3170109,-9.2379298,OpenStreetMap
+way_121855888,SAFI,Safi,Château de Mer قصر البحر,heritage,32.2973644,-9.2442405,OpenStreetMap
+way_129199311,SAFI,Safi,Cathédrale Portugaise,ruins,32.2985073,-9.2416003,OpenStreetMap
+way_129241250,SAFI,Safi,Sidi Bou Dahab,tomb,32.2986704,-9.2431301,OpenStreetMap
+way_182854825,SAFI,Safi,قصر البحر,castle,32.2971551,-9.2440624,OpenStreetMap
+way_323022470,SAFI,Safi,Darih Sidi Bouzid,tomb,32.321923,-9.2551617,OpenStreetMap
+way_323024301,SAFI,Safi,Hotel Atlantique,hotel,32.3229746,-9.2566523,OpenStreetMap
+way_323033228,SAFI,Safi,Unnamed OSM place,hotel,32.3308287,-9.273081,OpenStreetMap
+way_756021759,SAFI,Safi,Sidi Khlil,tomb,32.3516313,-9.2811467,OpenStreetMap
+way_756021760,SAFI,Safi,Sidi Binkrara سيدي بنكرارة,tomb,32.3745687,-9.284316,OpenStreetMap
+way_756080913,SAFI,Safi,Sidi Abdelkrim,tomb,32.3091705,-9.2236781,OpenStreetMap
+way_757409125,SAFI,Safi,Sidi Ahmad bin Mouman,tomb,32.2967942,-9.2438667,OpenStreetMap
+way_758397367,SAFI,Safi,Sidi Bih,tomb,32.3034985,-9.2415498,OpenStreetMap
+way_758397368,SAFI,Safi,Sidi Mohammed Charif,tomb,32.3009623,-9.2391593,OpenStreetMap
+way_758397369,SAFI,Safi,Sidi Mohamed al Chariq,tomb,32.3006805,-9.2396366,OpenStreetMap
+way_758397370,SAFI,Safi,Sidi Ali al Gaila,tomb,32.3000514,-9.2386825,OpenStreetMap
+way_758404789,SAFI,Safi,Sidi Mansour,tomb,32.3003365,-9.23859,OpenStreetMap
+way_758404790,SAFI,Safi,Sidi Ghazi Bin Kacim,tomb,32.299445,-9.2388843,OpenStreetMap
+way_758404791,SAFI,Safi,Lalla Aicha Oum al Knabich,tomb,32.2986309,-9.2401817,OpenStreetMap
+way_1353196064,SAFI,Safi,Unnamed OSM place,tomb,32.2936726,-9.2441686,OpenStreetMap
+node_1660576901,IFRANE,Ifrane,Unnamed OSM place,artwork,33.5284915,-5.1059101,OpenStreetMap
+node_1698451237,IFRANE,Ifrane,Grand Hotel,hotel,33.5278961,-5.1087156,OpenStreetMap
+node_1698451250,IFRANE,Ifrane,Unnamed OSM place,hotel,33.5293506,-5.1087156,OpenStreetMap
+node_2464563023,IFRANE,Ifrane,centre de Vacance Marsa Maroc,camp_site,33.5237603,-5.1302573,OpenStreetMap
+node_3206571368,IFRANE,Ifrane,Chamonix ⵛⴰⵎⵓⵏⵉ شاموني,hotel,33.5285296,-5.1067029,OpenStreetMap
+node_3304408877,IFRANE,Ifrane,Camping ARZ (Complexe touristique),camp_site,33.514355,-5.1346928,OpenStreetMap
+node_3323950478,IFRANE,Ifrane,Farah Inn ifrane فرح ان افران,hotel,33.5183819,-5.1330747,OpenStreetMap
+node_4433787791,IFRANE,Ifrane,Unnamed OSM place,attraction,33.4944875,-5.1235743,OpenStreetMap
+node_5876473288,IFRANE,Ifrane,Statue de Lion تمثال الأسد,monument,33.5284243,-5.1058876,OpenStreetMap
+node_5885873685,IFRANE,Ifrane,Centre Estivage ONCF,camp_site,33.5279758,-5.1304768,OpenStreetMap
+node_6612005587,IFRANE,Ifrane,Unnamed OSM place,picnic_site,33.492857,-5.0763014,OpenStreetMap
+node_6781564141,IFRANE,Ifrane,Parque de jeux enfants,theme_park,33.5253152,-5.1142573,OpenStreetMap
+node_6781564183,IFRANE,Ifrane,Unnamed OSM place,picnic_site,33.5616235,-5.1238598,OpenStreetMap
+node_6896951986,IFRANE,Ifrane,Unnamed OSM place,viewpoint,33.4786663,-5.1555706,OpenStreetMap
+node_10775021006,IFRANE,Ifrane,Unnamed OSM place,caravan_site,33.543063,-5.0949424,OpenStreetMap
+node_11125734205,IFRANE,Ifrane,Unnamed OSM place,hotel,33.528516,-5.1065314,OpenStreetMap
+node_11632367169,IFRANE,Ifrane,Unnamed OSM place,alpine_hut,33.4661683,-5.1603611,OpenStreetMap
+node_12046923722,IFRANE,Ifrane,Unnamed OSM place,viewpoint,33.4953818,-5.1597567,OpenStreetMap
+node_12046952678,IFRANE,Ifrane,Unnamed OSM place,viewpoint,33.4655506,-5.1636551,OpenStreetMap
+node_12058037869,IFRANE,Ifrane,Station de Pisciculture Ras El Ma,attraction,33.464258,-5.1485279,OpenStreetMap
+node_12058037871,IFRANE,Ifrane,Camping Ras El Ma,camp_site,33.4793429,-5.1347722,OpenStreetMap
+node_12818236806,IFRANE,Ifrane,Wild Monkeys,zoo,33.4793507,-5.1354266,OpenStreetMap
+node_13230677301,IFRANE,Ifrane,L’Empreinte d’Ifrane,hotel,33.5293628,-5.1075532,OpenStreetMap
+node_13779781605,IFRANE,Ifrane,Lemsieh Appartements Meublés,hotel,33.543594,-5.118199,OpenStreetMap
+node_13779782004,IFRANE,Ifrane,Arz Village Appart Hotel,hotel,33.517476,-5.134125,OpenStreetMap
+node_13779782411,IFRANE,Ifrane,فندق فرح ان,hotel,33.517835,-5.135989,OpenStreetMap
+way_325551843,IFRANE,Ifrane,Hotel Michliffen,hotel,33.534537,-5.107741,OpenStreetMap
+way_482573036,IFRANE,Ifrane,Unnamed OSM place,hotel,33.5294016,-5.108777,OpenStreetMap
+way_482573191,IFRANE,Ifrane,Grand Hotel,hotel,33.5281177,-5.1088026,OpenStreetMap
+way_553062288,IFRANE,Ifrane,Atlas house,guest_house,33.5058283,-5.1679775,OpenStreetMap
+way_757950319,IFRANE,Ifrane,Unnamed OSM place,tomb,33.4625094,-5.1705509,OpenStreetMap
