@@ -1,69 +1,40 @@
-# algorithms/member5/backward_chaining.py
-"""
-Chaînage arrière : part du but et cherche les prémisses.
-CORRECTION : visited est maintenant partagé entre appels récursifs
-pour éviter les boucles infinies.
-"""
+"""Backward chaining with branch-local traces and successful-goal caching."""
 
 
 def backward_chaining(goal, facts, rules, _visited=None):
-    """
-    Chaînage arrière (récursif).
+    """Prove ``goal`` from facts and Horn-style rules."""
+    known = set(facts)
+    active = set(_visited or ())
+    cache = {}
 
-    Paramètres
-    ----------
-    goal : str
-        Fait à prouver.
-    facts : set[str]
-        Faits connus.
-    rules : list[tuple[set[str], str]]
-        Liste de (conditions, conclusion).
-    _visited : set[str] | None
-        Ensemble partagé des objectifs déjà traités (évite les cycles).
+    def prove(target):
+        if target in known:
+            return True, [f"Fait connu : {target}"]
+        if target in cache:
+            return cache[target]
+        if target in active:
+            return False, []
 
-    Retour
-    ------
-    dict
-        {"success": bool,
-         "explanations": list[str]}
-    """
-    if _visited is None:
-        _visited = set()
+        active.add(target)
+        try:
+            for conditions, conclusion in rules:
+                if conclusion != target:
+                    continue
+                trace = []
+                for condition in conditions:
+                    success, subtrace = prove(condition)
+                    if not success:
+                        break
+                    trace.extend(subtrace)
+                else:
+                    trace.append(f"Règle : {set(conditions)} → {conclusion}")
+                    known.add(target)
+                    cache[target] = (True, trace)
+                    return cache[target]
+        finally:
+            active.remove(target)
 
-    facts = set(facts)
-    explanations = []
+        return False, []
 
-    def _prove(target, visited):
-        # Cas 1 : fait déjà connu
-        if target in facts:
-            explanations.append(f"Fait connu : {target}")
-            return True
-
-        # Cas 2 : déjà en cours → cycle, on échoue
-        if target in visited:
-            return False
-
-        visited.add(target)
-
-        # Cas 3 : chercher une règle qui conclut target
-        for conditions, conclusion in rules:
-            if conclusion != target:
-                continue
-
-            # Tenter de prouver toutes les conditions
-            all_ok = True
-            for cond in conditions:
-                if not _prove(cond, visited):
-                    all_ok = False
-                    break
-
-            if all_ok:
-                explanations.append(
-                    f"Règle : {set(conditions)} → {conclusion}"
-                )
-                return True
-
-        return False
-
-    success = _prove(goal, set(_visited))
-    return {"success": success, "explanations": explanations}
+    success, explanations = prove(goal)
+    return {"success": success, "explanations": explanations if success else []}

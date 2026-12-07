@@ -1,7 +1,7 @@
 # core/itinerary.py
-"""
-Utilitaires communs pour manipuler les circuits (routes).
-"""
+"""Common utilities for manipulating routes."""
+
+import math
 
 
 def route_length(graph, route, weight="distance_km"):
@@ -29,5 +29,11 @@ def route_length(graph, route, weight="distance_km"):
         if not graph.has_edge(a, b):
             return float("inf")
         # Récupère le poids (ou 1 par défaut)
-        total += float(graph[a][b].get(weight, 1))
+        try:
+            edge_weight = float(graph[a][b].get(weight, 1))
+        except (TypeError, ValueError):
+            return float("inf")
+        if not math.isfinite(edge_weight) or edge_weight < 0:
+            return float("inf")
+        total += edge_weight
     return total

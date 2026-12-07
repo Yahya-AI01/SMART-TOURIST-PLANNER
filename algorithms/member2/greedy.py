@@ -21,15 +21,16 @@ def greedy(graph, start, goal, weight="distance_km"):
          "explored": int}
     """
     if start not in graph or goal not in graph:
-        return {"path": None, "cost": float("inf"), "explored": 0}
+        return {"path": None, "cost": float("inf"), "explored": 0, "visited_nodes": []}
 
     if start == goal:
-        return {"path": [start], "cost": 0.0, "explored": 1}
+        return {"path": [start], "cost": 0.0, "explored": 1, "visited_nodes": [start]}
 
-    h = make_heuristic(graph, goal)
+    h = make_heuristic(graph, goal, weight)
     serial = count()
     heap = [(h(start), next(serial), start, [start])]
     seen = set()
+    visited_nodes = []
     explored = 0
 
     while heap:
@@ -38,6 +39,7 @@ def greedy(graph, start, goal, weight="distance_km"):
         if node in seen:
             continue
         seen.add(node)
+        visited_nodes.append(node)
         explored += 1
 
         if node == goal:
@@ -45,7 +47,7 @@ def greedy(graph, start, goal, weight="distance_km"):
             cost = 0.0
             for a, b in zip(path, path[1:]):
                 cost += float(graph[a][b].get(weight, 1))
-            return {"path": path, "cost": cost, "explored": explored}
+            return {"path": path, "cost": cost, "explored": explored, "visited_nodes": visited_nodes}
 
         for nb in graph.neighbors(node):
             if nb not in seen:
@@ -54,4 +56,4 @@ def greedy(graph, start, goal, weight="distance_km"):
                     (h(nb), next(serial), nb, path + [nb]),
                 )
 
-    return {"path": None, "cost": float("inf"), "explored": explored}
+    return {"path": None, "cost": float("inf"), "explored": explored, "visited_nodes": visited_nodes}

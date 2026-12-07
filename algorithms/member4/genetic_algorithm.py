@@ -82,9 +82,18 @@ def genetic_algorithm(
             child = p1[:]
             if len(child) > 3:
                 i, j = sorted(rng.sample(range(1, len(child) - 1), 2))
-                segment = p2[i:j]
-                rest = [x for x in child[1:-1] if x not in segment]
-                child = [start] + segment + rest + [end]
+                lo, hi = i - 1, j - 1
+                parent_one, parent_two = p1[1:-1], p2[1:-1]
+                interior = [None] * len(parent_one)
+                segment = parent_one[lo:hi]
+                interior[lo:hi] = segment
+                remaining = [city for offset in range(len(parent_two))
+                             for city in [parent_two[(hi + offset) % len(parent_two)]]
+                             if city not in segment]
+                slots = list(range(hi, len(interior))) + list(range(0, lo))
+                for slot, city in zip(slots, remaining):
+                    interior[slot] = city
+                child = [start] + interior + [end]
 
                 # Mutation par échange
                 if rng.random() < mutation_rate:

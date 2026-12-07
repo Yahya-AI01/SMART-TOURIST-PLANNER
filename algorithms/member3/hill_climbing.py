@@ -31,13 +31,16 @@ def hill_climbing(graph, route, max_iterations=300, weight="distance_km"):
     explored = 0
     history = [cost]
 
+    if len(current) < 4:
+        return {"path": current, "cost": cost, "explored": explored, "history": history}
+
     for _ in range(max_iterations):
         best = current
         best_cost = cost
 
         # Évaluation de tous les échanges (i, j)
         for i in range(1, len(current) - 1):
-            for j in range(i + 1, len(current)):
+            for j in range(i + 1, len(current) - 1):
                 cand = current[:]
                 cand[i], cand[j] = cand[j], cand[i]
                 c = route_length(graph, cand, weight)

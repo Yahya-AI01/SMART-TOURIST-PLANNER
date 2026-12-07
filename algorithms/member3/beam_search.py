@@ -5,6 +5,7 @@ Conserve uniquement les k meilleurs candidats à chaque niveau.
 """
 
 from core.itinerary import route_length
+from algorithms.member2.astar import make_heuristic
 
 
 def beam_search(graph, start, goal, beam_width=3, max_depth=10, weight="distance_km"):
@@ -31,8 +32,12 @@ def beam_search(graph, start, goal, beam_width=3, max_depth=10, weight="distance
     if start == goal:
         return {"path": [start], "cost": 0.0, "explored": 1}
 
+    if beam_width <= 0 or max_depth <= 0:
+        return {"path": None, "cost": float("inf"), "explored": 0}
+
     beam = [[start]]
     explored = 0
+    heuristic = make_heuristic(graph, goal, weight)
 
     for _ in range(max_depth):
         candidates = []
@@ -51,7 +56,8 @@ def beam_search(graph, start, goal, beam_width=3, max_depth=10, weight="distance
             for nb in graph.neighbors(node):
                 if nb not in path:
                     p = path + [nb]
-                    candidates.append((route_length(graph, p, weight), p))
+                    cost = route_length(graph, p, weight)
+                    candidates.append((cost + heuristic(nb), cost, p))
                     explored += 1
 
         if not candidates:
@@ -59,7 +65,7 @@ def beam_search(graph, start, goal, beam_width=3, max_depth=10, weight="distance
 
         # Trier et garder les k meilleurs
         candidates.sort(key=lambda x: x[0])
-        beam = [p for _, p in candidates[:beam_width]]
+        beam = [p for _, _, p in candidates[:beam_width]]
 
     # Vérification finale
     goals = [p for p in beam if p[-1] == goal]

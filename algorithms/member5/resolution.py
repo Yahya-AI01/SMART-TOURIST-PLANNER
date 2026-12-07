@@ -1,72 +1,58 @@
-# algorithms/member5/resolution.py
-"""
-Résolution logique propositionnelle.
-Vérifie qu'un circuit respecte les contraintes.
-CORRECTION : resolve() retourne maintenant un set de frozensets (une clause par élément).
-"""
+"""Propositional resolution with normalized literals and tautology filtering."""
+
+
+def normalize_literal(literal):
+    """Collapse repeated negation markers (``~~A`` becomes ``A``)."""
+    count = 0
+    while literal.startswith("~"):
+        count += 1
+        literal = literal[1:]
+    return ("~" if count % 2 else "") + literal
+
+
+def negate_literal(literal):
+    literal = normalize_literal(literal)
+    return literal[1:] if literal.startswith("~") else "~" + literal
+
+
+def _is_tautology(clause):
+    return any(negate_literal(literal) in clause for literal in clause)
 
 
 def resolve(clause_a, clause_b):
-    """
-    Résout deux clauses sur leurs littéraux opposés.
-
-    Exemple : {A, B} et {~A, C} → {B, C}.
-
-    Retour
-    ------
-    set[frozenset[str]]
-        Ensemble de clauses résolvantes.
-    """
+    """Return every non-tautological resolvent of two clauses."""
+    clause_a = {normalize_literal(literal) for literal in clause_a}
+    clause_b = {normalize_literal(literal) for literal in clause_b}
     resolvents = set()
-    for lit in clause_a:
-        # Littéral opposé
-        opposite = lit[1:] if lit.startswith("~") else "~" + lit
+    for literal in clause_a:
+        opposite = negate_literal(literal)
         if opposite in clause_b:
-            # Nouvelle clause = union des deux sans les littéraux résolus
-            new_clause = (set(clause_a) - {lit}) | (set(clause_b) - {opposite})
-            resolvents.add(frozenset(new_clause))
+            clause = (clause_a - {literal}) | (clause_b - {opposite})
+            if not _is_tautology(clause):
+                resolvents.add(frozenset(clause))
     return resolvents
 
 
 def resolution_entails(clauses, query, max_rounds=500):
-    """
-    Vérifie si l'ensemble de clauses implique la requête (par réfutation).
-
-    Paramètres
-    ----------
-    clauses : list[set[str]]
-        Clauses de la base de connaissances.
-    query : str
-        Fait atomique à prouver.
-    max_rounds : int
-        Limite d'itérations.
-
-    Retour
-    ------
-    bool
-        True si la requête est prouvée.
-    """
-    # Base + négation de la requête
-    known = {frozenset(c) for c in clauses}
-    known.add(frozenset({"~" + query}))
+    """Return whether the clauses entail a (possibly negated) literal."""
+    known = {
+        normalized for clause in clauses
+        if not _is_tautology(normalized := frozenset(normalize_literal(lit) for lit in clause))
+    }
+    known.add(frozenset({negate_literal(query)}))
+    if any(not _is_tautology(clause) for clause in known if not clause):
+        return True
 
     for _ in range(max_rounds):
         current = list(known)
         new_resolvents = set()
-
-        # Résoudre toutes les paires
         for i in range(len(current)):
             for j in range(i + 1, len(current)):
-                new_resolvents |= resolve(current[i], current[j])
-
-        # Clause vide → contradiction → requête prouvée
+                new_resolvents.update(resolve(current[i], current[j]))
         if frozenset() in new_resolvents:
             return True
-
-        # Pas de progrès → on arrête
-        if not new_resolvents or new_resolvents.issubset(known):
+        new_resolvents -= known
+        if not new_resolvents:
             return False
-
-        known |= new_resolvents
-
+        known.update(new_resolvents)
     return False

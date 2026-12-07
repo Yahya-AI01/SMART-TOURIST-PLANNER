@@ -20,13 +20,14 @@ def ida_star(graph, start, goal, weight="distance_km"):
          "explored": int}
     """
     if start not in graph or goal not in graph:
-        return {"path": None, "cost": float("inf"), "explored": 0}
+        return {"path": None, "cost": float("inf"), "explored": 0, "visited_nodes": []}
 
     if start == goal:
-        return {"path": [start], "cost": 0.0, "explored": 1}
+        return {"path": [start], "cost": 0.0, "explored": 1, "visited_nodes": [start]}
 
-    h = make_heuristic(graph, goal)
+    h = make_heuristic(graph, goal, weight)
     total_explored = 0
+    visited_nodes = []
     FOUND = object()
 
     def visit(node, g, bound, path):
@@ -39,6 +40,7 @@ def ida_star(graph, start, goal, weight="distance_km"):
         if f > bound:
             return f
         total_explored += 1
+        visited_nodes.append(node)
         if node == goal:
             return FOUND
 
@@ -65,7 +67,9 @@ def ida_star(graph, start, goal, weight="distance_km"):
             cost = 0.0
             for a, b in zip(path, path[1:]):
                 cost += float(graph[a][b].get(weight, 1))
-            return {"path": path[:], "cost": cost, "explored": total_explored}
+            return {"path": path[:], "cost": cost, "explored": total_explored,
+                    "visited_nodes": visited_nodes}
         if result == float("inf"):
-            return {"path": None, "cost": float("inf"), "explored": total_explored}
+            return {"path": None, "cost": float("inf"), "explored": total_explored,
+                    "visited_nodes": visited_nodes}
         bound = result

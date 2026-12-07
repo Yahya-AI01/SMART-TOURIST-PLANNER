@@ -5,6 +5,9 @@ import plotly.express as px
 import folium
 import streamlit as st
 from streamlit_folium import st_folium
+import math
+from functools import lru_cache
+import requests
 
 # --- PALETTE MOROCCAN MODERN ---
 COLORS = {
@@ -125,51 +128,88 @@ def plot_member5_logic_graph():
     return fig
 
 # --- CARTE ---
+def _node_coordinate(graph, node):
+    attrs = graph.nodes[node]
+    lat = attrs.get("lat")
+    lon = attrs.get("lon")
+    if lat is None: lat = attrs.get("latitude")
+    if lon is None: lon = attrs.get("longitude")
+    try:
+        lat, lon = float(lat), float(lon)
+    except (TypeError, ValueError):
+        return None
+    if not (math.isfinite(lat) and math.isfinite(lon) and -90 <= lat <= 90 and -180 <= lon <= 180):
+        return None
+    return lat, lon
+
+
+@lru_cache(maxsize=2048)
+def _osrm_edge_geometry(start, end):
+    """Return an OSRM road geometry in Folium's (lat, lon) order, if available."""
+    lat1, lon1 = start
+    lat2, lon2 = end
+    url = (f"https://router.project-osrm.org/route/v1/driving/"
+           f"{lon1},{lat1};{lon2},{lat2}?overview=full&geometries=geojson")
+    try:
+        response = requests.get(url, timeout=2.5)
+        response.raise_for_status()
+        coordinates = response.json()["routes"][0]["geometry"]["coordinates"]
+        geometry = [(float(lat), float(lon)) for lon, lat in coordinates]
+        if len(geometry) >= 2 and all(math.isfinite(a) and math.isfinite(b) for a, b in geometry):
+            return tuple(geometry)
+    except (requests.RequestException, ValueError, KeyError, IndexError, TypeError):
+        pass
+    return None
+
+
 def show_path_comparison_map(graph, paths_dict, visited_dict=None):
     all_coords = []
     for path in paths_dict.values():
         if path:
             for n in path:
-                lat = graph.nodes[n].get("lat") or graph.nodes[n].get("latitude")
-                lon = graph.nodes[n].get("lon") or graph.nodes[n].get("longitude")
-                if lat is not None and lon is not None:
-                    all_coords.append([float(lat), float(lon)])
+                coordinate = _node_coordinate(graph, n) if n in graph else None
+                if coordinate:
+                    all_coords.append(list(coordinate))
     if not all_coords:
         st.warning("Coordonnées GPS introuvables.")
         return
     center_lat = sum(c[0] for c in all_coords) / len(all_coords)
     center_lon = sum(c[1] for c in all_coords) / len(all_coords)
     m = folium.Map(location=[center_lat, center_lon], zoom_start=6, tiles="OpenStreetMap")
-    offsets = {name: (i - len(paths_dict)/2) * 0.01 for i, name in enumerate(paths_dict.keys())}
-    markers_added = set()
+    route_items = [(name, path) for name, path in paths_dict.items() if path and len(path) >= 2]
     if visited_dict:
         for name, visited_nodes in visited_dict.items():
             for n in visited_nodes:
-                lat = graph.nodes[n].get("lat") or graph.nodes[n].get("latitude")
-                lon = graph.nodes[n].get("lon") or graph.nodes[n].get("longitude")
-                if lat and lon:
-                    folium.CircleMarker([float(lat), float(lon)], radius=3, color="gray",
-                                        fill=True, fill_opacity=0.3,
+                coordinate = _node_coordinate(graph, n) if n in graph else None
+                if coordinate:
+                    folium.CircleMarker(coordinate, radius=2, color="gray",
+                                        weight=1, fill=True, fill_opacity=0.15,
                                         tooltip=f"Exploré par {name}").add_to(m)
-    for name, path in paths_dict.items():
-        if not path or len(path) < 2: continue
+    for name, path in route_items:
         coords = []
-        for n in path:
-            lat = graph.nodes[n].get("lat") or graph.nodes[n].get("latitude")
-            lon = graph.nodes[n].get("lon") or graph.nodes[n].get("longitude")
-            if lat is not None and lon is not None:
-                coords.append([float(lat) + offsets.get(name, 0), float(lon) + offsets.get(name, 0)])
+        for a, b in zip(path, path[1:]):
+            if a not in graph or b not in graph:
+                continue
+            start, end = _node_coordinate(graph, a), _node_coordinate(graph, b)
+            if not start or not end:
+                continue
+            geometry = _osrm_edge_geometry(start, end) or (start, end)
+            if coords and coords[-1] == geometry[0]:
+                coords.extend(geometry[1:])
+            else:
+                coords.extend(geometry)
         if len(coords) >= 2:
+            layer = folium.FeatureGroup(name=name, show=True).add_to(m)
             folium.PolyLine(coords, color=MEMBER_COLORS.get(name, "gray"),
-                            weight=6, opacity=0.9, tooltip=f"{name}").add_to(m)
-            for i, n in enumerate(path):
-                real_lat = graph.nodes[n].get("lat") or graph.nodes[n].get("latitude")
-                real_lon = graph.nodes[n].get("lon") or graph.nodes[n].get("longitude")
-                if real_lat and real_lon:
-                    coord_tuple = (float(real_lat), float(real_lon))
-                    if coord_tuple not in markers_added:
-                        folium.CircleMarker(coord_tuple, radius=5, color="black",
-                                            fill=True, fill_color="white", fill_opacity=1,
-                                            popup=f"{graph.nodes[n].get('name', n)}").add_to(m)
-                        markers_added.add(coord_tuple)
+                            weight=4, opacity=0.9, tooltip=name).add_to(layer)
+            for n in (path[0], path[-1]):
+                coordinate = _node_coordinate(graph, n) if n in graph else None
+                if coordinate:
+                    folium.CircleMarker(
+                        coordinate, radius=4, color=MEMBER_COLORS.get(name, "gray"),
+                        weight=2, fill=True, fill_color="white", fill_opacity=1,
+                        tooltip=f"{name}: {graph.nodes[n].get('name', n)}",
+                    ).add_to(layer)
+    if route_items:
+        folium.LayerControl(collapsed=False).add_to(m)
     st_folium(m, width=None, height=500, returned_objects=[])
