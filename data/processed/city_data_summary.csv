@@ -1,0 +1,15 @@
+﻿city_id,name,latitude,longitude,attraction_records,visit_candidates,eligible_named_visit_candidates,accommodation_records,has_attraction_data
+CASABLANCA,Casablanca,33.5945144,-7.6200284,0,0,0,0,False
+RABAT,Rabat,34.0218454,-6.8408929,786,549,155,169,True
+MARRAKECH,Marrakech,31.6258257,-7.9891608,0,0,0,0,False
+FES,Fes,34.0346534,-5.0161926,0,0,0,0,False
+TANGIER,Tangier,35.7694908,-5.8044679,0,0,0,0,False
+AGADIR,Agadir,30.4205162,-9.5838532,188,29,21,154,True
+ESSAOUIRA,Essaouira,31.5118281,-9.7620903,0,0,0,0,False
+OUARZAZATE,Ouarzazate,30.920193,-6.910923,0,0,0,0,False
+MEKNES,Meknes,33.8984131,-5.5321582,0,0,0,0,False
+CHEFCHAOUEN,Chefchaouen,35.1687748,-5.2683454,0,0,0,0,False
+TETOUAN,Tetouan,35.5696561,-5.3758075,143,72,34,40,True
+EL_JADIDA,El Jadida,33.2433309,-8.49884,224,122,60,67,True
+SAFI,Safi,32.299424,-9.239533,51,33,26,16,True
+IFRANE,Ifrane,33.527605,-5.107408,31,12,4,19,True
