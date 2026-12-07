@@ -31,7 +31,7 @@ def ucs(graph, start, goal, weight="distance_km"):
     heap = [(0.0, next(serial), start, [start])]
     best = {start: 0.0}
     explored = 0
-    visited_nodes = [start]  # NOUVEAU
+    visited_nodes = []
 
     while heap:
         cost, _, node, path = heapq.heappop(heap)

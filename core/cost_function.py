@@ -1,8 +1,7 @@
 # core/cost_function.py
-"""
-Fonction de coût globale du projet.
-Combine distance, durée, budget et pénalité de préférences.
-"""
+"""Global weighted itinerary cost function."""
+
+import math
 
 
 def normalize(value, scale):
@@ -11,9 +10,13 @@ def normalize(value, scale):
 
     Exemple : normalize(250, 2000) = 0.125
     """
-    if scale <= 0:
+    try:
+        value, scale = float(value), float(scale)
+    except (TypeError, ValueError):
         return 0.0
-    return min(max(float(value) / scale, 0.0), 1.0)
+    if not math.isfinite(value) or not math.isfinite(scale) or scale <= 0:
+        return 0.0
+    return min(max(value / scale, 0.0), 1.0)
 
 
 def itinerary_cost(
@@ -48,15 +51,19 @@ def itinerary_cost(
         Coût pondéré dans [0, 1].
     """
     # Vérification : les poids doivent sommer à 1
+    if len(weights) != 4 or any(not math.isfinite(float(weight)) or float(weight) < 0 for weight in weights):
+        raise ValueError("Les poids doivent être quatre valeurs finies positives ou nulles.")
     if abs(sum(weights) - 1) > 1e-8:
         raise ValueError("Les poids doivent totaliser 1.")
+    if len(scales) != 3:
+        raise ValueError("Trois échelles de normalisation sont requises.")
 
     # Normalisation de chaque critère
     vals = (
         normalize(distance_km, scales[0]),
         normalize(duration_hours, scales[1]),
         normalize(budget_mad, scales[2]),
-        min(max(preference_penalty, 0), 1),
+        normalize(preference_penalty, 1),
     )
 
     # Somme pondérée

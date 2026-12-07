@@ -31,6 +31,8 @@ def filter_attractions(df):
     """
     if df is None or df.empty:
         return df
+    if not {"category", "name"}.issubset(df.columns):
+        return df.iloc[0:0].copy()
 
     # 1. Filtrer les catégories
     df = df[df["category"].isin(TOURIST_CATEGORIES)]
@@ -39,7 +41,8 @@ def filter_attractions(df):
     df = df[~df["name"].str.contains("Unnamed", case=False, na=False)]
 
     # 3. Supprimer les doublons (même ville + même nom)
-    df = df.drop_duplicates(subset=["city_id", "name"])
+    duplicate_columns = [column for column in ("city_id", "name") if column in df.columns]
+    df = df.drop_duplicates(subset=duplicate_columns)
 
     # 4. Réinitialiser l'index
     return df.reset_index(drop=True)

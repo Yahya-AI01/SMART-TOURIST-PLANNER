@@ -1,10 +1,11 @@
 # pages/2_Create_Itinerary.py
+import math
 import streamlit as st
 
 from core.data_loader import safe_read_csv
 from core.graph_builder import load_graph
 from core.cost_function import itinerary_cost
-from core.itinerary import route_length
+from core.itinerary import route_length, build_itinerary_route, search_via_waypoints
 from core.ui import setup, header, section, result, footer
 
 from algorithms.member1.bfs import bfs
@@ -82,10 +83,10 @@ if st.button("Lancer le calcul", type="primary", use_container_width=True):
 
     # --- Recherche de chemin ---
     with st.spinner("Recherche des chemins..."):
-        res_bfs = bfs(graph, start, destination)
-        res_ucs = ucs(graph, start, destination)
-        res_astar = astar(graph, start, destination)
-        res_greedy = greedy(graph, start, destination)
+        res_bfs = search_via_waypoints(bfs, graph, start, destination, selected)
+        res_ucs = search_via_waypoints(ucs, graph, start, destination, selected)
+        res_astar = search_via_waypoints(astar, graph, start, destination, selected)
+        res_greedy = search_via_waypoints(greedy, graph, start, destination, selected)
 
     st.divider()
     section("Chemins entre les deux villes", "Quatre algorithmes de recherche, comparés sur le même trajet.")
@@ -125,7 +126,7 @@ if st.button("Lancer le calcul", type="primary", use_container_width=True):
 
     section("Circuit optimisé", f"Méthode utilisée : {algorithm}.")
 
-    initial_route = [start] + selected + [start]
+    initial_route = build_itinerary_route(start, destination, selected)
     with st.spinner(f"Optimisation avec {algorithm}..."):
         if algorithm == "Simulated Annealing":
             res = simulated_annealing(graph, initial_route)
@@ -135,6 +136,13 @@ if st.button("Lancer le calcul", type="primary", use_container_width=True):
             res = pso(graph, initial_route)
 
     best = res["path"]
+    if not best or not math.isfinite(res["cost"]):
+        st.error("Aucun ordre de visite ne relie toutes les étapes au départ et à l’arrivée.")
+        st.stop()
+
+    st.markdown("#### Circuit optimisé sur la carte")
+    show_path_comparison_map(graph, {f"{algorithm} optimisé": best})
+
     result("Meilleur ordre trouvé", " → ".join(city_names[c] for c in best), color="#9c4a2f")
     st.write("")
 

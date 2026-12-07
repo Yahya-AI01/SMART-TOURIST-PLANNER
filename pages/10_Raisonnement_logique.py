@@ -10,11 +10,11 @@ from algorithms.member5.backward_chaining import backward_chaining
 from algorithms.member5.resolution import resolution_entails
 from visualization.charts import plot_member5_logic_graph
 
-setup("Membre 5")
+setup("Logical Reasoning")
 header(
-    "Membre 5 : logique et système expert",
+    "Logical Reasoning : logique et système expert",
     "Chaînage avant, chaînage arrière et résolution : le programme raisonne à partir de faits et de règles.",
-    kicker="Membre 5",
+    kicker="Logical Reasoning",
 )
 
 # --- Données ---

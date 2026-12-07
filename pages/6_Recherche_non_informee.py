@@ -9,11 +9,11 @@ from algorithms.member1.dfs import dfs
 from algorithms.member1.ucs import ucs
 from visualization.charts import show_path_comparison_map, plot_3d_benchmark, plot_member1_search_space
 
-setup("Membre 1")
+setup("Uninformed Search")
 header(
-    "Membre 1 : recherche non informée",
+    "Uninformed Search : recherche non informée",
     "BFS, DFS et UCS cherchent un chemin sans connaître la position de l'arrivée.",
-    kicker="Membre 1",
+    kicker="Uninformed Search",
 )
 
 cities = safe_read_csv("data/processed/cities_enriched.csv")

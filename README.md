@@ -29,3 +29,5 @@ Les prix des hôtels et transports ne sont pas fournis par OSRM. Ne les traitez
 pas comme des prix réels sans source. Les trajets OSRM utilisent le profil
 routier driving et sont des estimations.
 Attribution OSM : https://www.openstreetmap.org/copyright
+
+Meski dar lina khedma 

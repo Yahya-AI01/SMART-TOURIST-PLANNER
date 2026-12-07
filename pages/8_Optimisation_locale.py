@@ -9,12 +9,12 @@ from algorithms.member3.stochastic_hill_climbing import stochastic_hill_climbing
 from algorithms.member3.beam_search import beam_search
 from visualization.charts import plot_3d_benchmark, plot_member3_convergence, plot_benchmark_bars
 
-setup("Membre 3")
+setup("Local Search")
 header(
-    "Membre 3 : recherche locale",
+    "Local Search : recherche locale",
     "Hill Climbing, Stochastic Hill Climbing et Beam Search améliorent une solution pas à pas, "
     "sans explorer tout le graphe.",
-    kicker="Membre 3",
+    kicker="Local Search",
 )
 
 cities = safe_read_csv("data/processed/cities_enriched.csv")

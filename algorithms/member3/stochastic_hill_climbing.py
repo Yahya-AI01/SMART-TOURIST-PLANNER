@@ -28,12 +28,15 @@ def stochastic_hill_climbing(
     explored = 0
     history = [cost]
 
+    if len(current) < 4:
+        return {"path": current, "cost": cost, "explored": explored, "history": history}
+
     for _ in range(max_iterations):
         better = []
 
         # Collecte des voisins améliorants
         for i in range(1, len(current) - 1):
-            for j in range(i + 1, len(current)):
+            for j in range(i + 1, len(current) - 1):
                 cand = current[:]
                 cand[i], cand[j] = cand[j], cand[i]
                 c = route_length(graph, cand, weight)

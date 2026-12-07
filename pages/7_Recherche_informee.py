@@ -9,11 +9,11 @@ from algorithms.member2.greedy import greedy
 from algorithms.member2.ida_star import ida_star
 from visualization.charts import show_path_comparison_map, plot_3d_benchmark, plot_member2_heuristic_comparison
 
-setup("Membre 2")
+setup("Informed Search")
 header(
-    "Membre 2 : recherche informée",
+    "Informed Search : recherche informée",
     "A*, Greedy et IDA* utilisent une heuristique, ici la distance à vol d'oiseau, pour avancer vers l'arrivée.",
-    kicker="Membre 2",
+    kicker="Informed Search",
 )
 
 cities = safe_read_csv("data/processed/cities_enriched.csv")

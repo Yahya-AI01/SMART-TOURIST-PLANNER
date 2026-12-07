@@ -18,14 +18,17 @@ from algorithms.member3.beam_search import beam_search
 from algorithms.member4.simulated_annealing import simulated_annealing
 from algorithms.member4.genetic_algorithm import genetic_algorithm
 from algorithms.member4.pso import pso
+from algorithms.member5.forward_chaining import forward_chaining
+from algorithms.member5.backward_chaining import backward_chaining
+from algorithms.member5.resolution import resolution_entails
 
 from visualization.charts import plot_benchmark_bars, plot_3d_benchmark
 
 setup("Comparaison des algorithmes")
 header(
     "Comparaison des algorithmes",
-    "On lance les 12 algorithmes sur le même problème et on mesure trois choses : "
-    "le temps de calcul, le nombre de villes explorées et la longueur du résultat.",
+    "On compare les 15 algorithmes par famille : recherche de chemin, circuits et raisonnement."
+    " The same inputs are used within each family.",
     kicker="Mesures",
 )
 
@@ -131,7 +134,41 @@ if st.button("Lancer la comparaison", type="primary", use_container_width=True):
             "parce qu'ils s'appuient sur la distance à vol d'oiseau pour avancer vers l'arrivée."
         )
 
-    # ===== 2. Optimisation de circuit =====
+    # ===== 2. Reasoning algorithms =====
+    st.divider()
+    section("2. Raisonnement logique", "Trois algorithmes évalués sur la même base de règles.")
+    logic_facts = {"aime_la_culture", "budget_limite"}
+    if graph.has_edge(start, destination):
+        logic_facts.add("trajet_direct")
+    logic_rules = [
+        ({"aime_la_culture"}, "recommander_visite_musee"),
+        ({"budget_limite", "aime_la_culture"}, "recommander_marrakech"),
+        ({"trajet_direct"}, "proposer_itineraire_rapide"),
+        ({"recommander_visite_musee", "proposer_itineraire_rapide"}, "voyage_parfait"),
+    ]
+    logic_clauses = [{"trajet_possible"} if graph.has_edge(start, destination)
+                     else {"~trajet_possible"}, {"~trajet_possible", "reservation_ok"}]
+    logic_runs = [
+        ("Forward Chaining", lambda: forward_chaining(logic_facts, logic_rules)),
+        ("Backward Chaining", lambda: backward_chaining("voyage_parfait", logic_facts, logic_rules)),
+        ("Resolution", lambda: resolution_entails(logic_clauses, "reservation_ok")),
+    ]
+    logic_rows = []
+    for name, function in logic_runs:
+        started = time.perf_counter()
+        try:
+            outcome = function()
+            status = ("Oui" if outcome.get("success") else "Non") if isinstance(outcome, dict) else (
+                "Oui" if outcome else "Non")
+            error = ""
+        except Exception as exc:
+            status, error = "Erreur", str(exc)
+        logic_rows.append({"Algorithme": name, "Résultat": status,
+                           "Temps (ms)": round((time.perf_counter() - started) * 1000, 3),
+                           "Erreur": error})
+    st.dataframe(logic_rows, use_container_width=True, hide_index=True)
+
+    # ===== 3. Optimisation de circuit =====
     st.divider()
     if not selected:
         st.info("Ajoutez des étapes plus haut pour comparer aussi les algorithmes d'optimisation de circuit.")

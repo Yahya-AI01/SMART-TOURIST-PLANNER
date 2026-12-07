@@ -9,12 +9,12 @@ from algorithms.member4.simulated_annealing import simulated_annealing
 from algorithms.member4.pso import pso
 from visualization.charts import plot_3d_benchmark, plot_member4_optimization_box
 
-setup("Membre 4")
+setup("Metaheuristics")
 header(
-    "Membre 4 : métaheuristiques",
+    "Metaheuristics : métaheuristiques",
     "Le recuit simulé (SA), l'algorithme génétique (GA) et l'essaim de particules (PSO) "
     "cherchent le meilleur ordre de visite d'un circuit.",
-    kicker="Membre 4",
+    kicker="Metaheuristics",
 )
 
 cities = safe_read_csv("data/processed/cities_enriched.csv")
