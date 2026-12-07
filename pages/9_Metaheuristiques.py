@@ -7,7 +7,8 @@ from core.ui import setup, header, section, footer
 from algorithms.member4.genetic_algorithm import genetic_algorithm
 from algorithms.member4.simulated_annealing import simulated_annealing
 from algorithms.member4.pso import pso
-from visualization.charts import plot_3d_benchmark, plot_member4_optimization_box
+# AJOUT de l'import de la carte
+from visualization.charts import plot_3d_benchmark, plot_member4_optimization_box, show_path_comparison_map
 
 setup("Metaheuristics")
 header(
@@ -50,6 +51,24 @@ results = [
     {"Algorithme": "GA", "Temps (ms)": t_ga, "Nœuds explorés": res_ga["explored"], "Coût": res_ga["cost"]},
     {"Algorithme": "PSO", "Temps (ms)": t_pso, "Nœuds explorés": res_pso["explored"], "Coût": res_pso["cost"]},
 ]
+
+# --- AJOUT DE LA CARTE AVEC LES 3 ALGORITHMES ---
+st.divider()
+section("Carte des circuits optimisés", "Affichage des 3 circuits trouvés par les métaheuristiques.")
+try:
+    # On passe un dictionnaire avec les 3 chemins
+    show_path_comparison_map(
+        graph,
+        {
+            "Simulated Annealing": res_sa["path"],
+            "Genetic Algorithm": res_ga["path"],
+            "PSO": res_pso["path"]
+        },
+        # On peut aussi passer les nœuds visités si tes algos les retournent
+        None 
+    )
+except Exception as e:
+    st.error(f"Carte indisponible : {e}")
 
 st.divider()
 section("Courbes de convergence", "Plus la courbe descend, meilleur est le circuit.")

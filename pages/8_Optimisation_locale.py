@@ -7,7 +7,8 @@ from core.ui import setup, header, section, note
 from algorithms.member3.hill_climbing import hill_climbing
 from algorithms.member3.stochastic_hill_climbing import stochastic_hill_climbing
 from algorithms.member3.beam_search import beam_search
-from visualization.charts import plot_3d_benchmark, plot_member3_convergence, plot_benchmark_bars
+# AJOUT de l'import de la carte
+from visualization.charts import plot_3d_benchmark, plot_member3_convergence, plot_benchmark_bars, show_path_comparison_map
 
 setup("Local Search")
 header(
@@ -56,6 +57,19 @@ results = [
     {"Algorithme": "Stochastic HC", "Temps (ms)": t_shc, "Nœuds explorés": res_shc["explored"], "Coût": res_shc["cost"]},
     {"Algorithme": "Beam Search", "Temps (ms)": t_beam, "Nœuds explorés": res_beam["explored"], "Coût": res_beam["cost"]},
 ]
+
+# --- AJOUT DE LA CARTE ICI ---
+st.divider()
+section("Carte du trajet (Beam Search)", "Affichage du chemin trouvé entre la ville de départ et la ville d'arrivée.")
+try:
+    # On affiche le chemin trouvé par Beam Search
+    show_path_comparison_map(
+        graph,
+        {"Beam Search": res_beam["path"]},
+        {"Beam Search": res_beam["visited_nodes"]} if "visited_nodes" in res_beam else None
+    )
+except Exception as e:
+    st.error(f"Carte indisponible : {e}")
 
 st.divider()
 section("Courbe de convergence", "Le coût du circuit au fil des itérations.")
