@@ -19,6 +19,7 @@ from algorithms.member5.backward_chaining import backward_chaining
 from algorithms.member5.forward_chaining import forward_chaining
 from algorithms.member5.resolution import resolution_entails, resolve
 from evaluation.benchmark import benchmark_all
+from core.itinerary import build_itinerary_route, search_via_waypoints
 
 
 def sample_graph():
@@ -63,6 +64,13 @@ class SearchTests(unittest.TestCase):
         self.assertEqual(make_heuristic(self.graph, "D", "other")("A"), 0.0)
         self.assertEqual(astar(self.graph, "A", "D", weight="duration_min")["cost"], 12)
 
+    def test_search_algorithms_include_selected_waypoints(self):
+        result = search_via_waypoints(bfs, self.graph, "A", "D", ["B"])
+        self.assertEqual(result["path"], ["A", "B", "D"])
+        self.assertEqual(result["cost"], 2)
+        failed = search_via_waypoints(bfs, self.graph, "A", "D", ["missing"])
+        self.assertIsNone(failed["path"])
+
 
 class CircuitTests(unittest.TestCase):
     def setUp(self):
@@ -90,6 +98,20 @@ class CircuitTests(unittest.TestCase):
         short = ["A", "B", "A"]
         for function in (hill_climbing, stochastic_hill_climbing):
             self.assertEqual(function(self.graph, short)["path"], short)
+
+    def test_itinerary_optimization_keeps_requested_destination(self):
+        route = build_itinerary_route("A", "D", ["A", "B", "C", "D"])
+        self.assertEqual(route, ["A", "B", "C", "D"])
+        results = [
+            hill_climbing(self.graph, route),
+            stochastic_hill_climbing(self.graph, route),
+            simulated_annealing(self.graph, route, iterations=20),
+            genetic_algorithm(self.graph, route, population_size=8, generations=2),
+            pso(self.graph, route, particles=8, iterations=2),
+        ]
+        for result in results:
+            self.assertEqual(result["path"][0], "A")
+            self.assertEqual(result["path"][-1], "D")
 
 
 class LogicTests(unittest.TestCase):

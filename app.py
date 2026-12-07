@@ -37,10 +37,10 @@ with col2:
 st.divider()
 
 # --- 2. Les algorithmes ---
-section("2. Les cinq membres et leurs algorithmes")
+section("2. Algorithmes par famille")
 
 tab1, tab2, tab3, tab4, tab5 = st.tabs(
-    ["Membre 1", "Membre 2", "Membre 3", "Membre 4", "Membre 5"]
+    ["Recherche non informée", "Recherche informée", "Optimisation locale", "Métaheuristiques", "Raisonnement logique"]
 )
 
 with tab1:
@@ -151,11 +151,11 @@ with col_a:
 with col_b:
     st.markdown("**Pages par membre**")
     st.markdown("""
-- **Membre 1** : BFS, DFS, UCS.
-- **Membre 2** : A\\*, Greedy, IDA\\*.
-- **Membre 3** : Hill Climbing, Stochastic HC, Beam Search.
-- **Membre 4** : GA, SA, PSO.
-- **Membre 5** : système expert.
+- **Uninformed Search** : BFS, DFS, UCS.
+- **Informed Search** : A\\*, Greedy, IDA\\*.
+- **Local Search** : Hill Climbing, Stochastic HC, Beam Search.
+- **Metaheuristics** : GA, SA, PSO.
+- **Logical Reasoning** : système expert.
 """)
 
 footer(

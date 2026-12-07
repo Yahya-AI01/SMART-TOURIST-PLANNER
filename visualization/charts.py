@@ -176,6 +176,11 @@ def show_path_comparison_map(graph, paths_dict, visited_dict=None):
     center_lat = sum(c[0] for c in all_coords) / len(all_coords)
     center_lon = sum(c[1] for c in all_coords) / len(all_coords)
     m = folium.Map(location=[center_lat, center_lon], zoom_start=6, tiles="OpenStreetMap")
+    m.fit_bounds(
+        [[min(c[0] for c in all_coords), min(c[1] for c in all_coords)],
+         [max(c[0] for c in all_coords), max(c[1] for c in all_coords)]],
+        padding=(24, 24),
+    )
     route_items = [(name, path) for name, path in paths_dict.items() if path and len(path) >= 2]
     if visited_dict:
         for name, visited_nodes in visited_dict.items():
